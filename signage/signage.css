@@ -1,0 +1,65 @@
+:root {
+  color: #0a1f5c;
+  background: #eef2fb;
+  font-family: "DM Sans", "Noto Sans JP", "Hiragino Sans", Meiryo, sans-serif;
+  --ink: #0a1f5c;
+  --blue: #0033ad;
+  --paper: #eef2fb;
+  --line: #bfc8e0;
+  --accent: #e7744c;
+  --gutter: clamp(16px, 4vw, 72px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { min-height: 100svh; margin: 0; display: grid; grid-template-rows: auto 1fr auto; }
+.mast { min-width: 0; padding: 14px var(--gutter); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; border-bottom: 1px solid var(--line); }
+.mast img { width: clamp(78px, 9vw, 164px); height: auto; }
+.mast-label, .edition, .eyebrow { font-size: clamp(.75rem, 1.2vw, 1.3rem); font-weight: 650; letter-spacing: .06em; }
+.edition { margin-left: auto; color: var(--blue); }
+.stage {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.24fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-areas: "reading art" "notes notes";
+  gap: clamp(8px, 1.4vmin, 28px) 3vw;
+  padding: clamp(16px, 3vmin, 45px) var(--gutter) clamp(12px, 2vmin, 25px);
+  min-width: 0; align-items: center;
+}
+.reading { grid-area: reading; min-width: 0; }
+.art { grid-area: art; width: 100%; margin: 0; min-width: 0; align-self: stretch; display: grid; place-items: center; min-height: 0; }
+.art > svg { width: 100%; height: 100%; max-height: min(54svh, 700px); max-width: 950px; display: block; }
+.eyebrow { color: var(--blue); margin: 0 0 .7rem; }
+h1 { font-size: clamp(1.8rem, 4.5vmin, 6rem); line-height: 1.38; margin: 0; overflow-wrap: anywhere; }
+.description { font-size: clamp(1rem, 2.2vmin, 2.1rem); line-height: 1.65; margin: .9em 0 0; }
+.measure {
+  display: flex; gap: .2em .34em; flex-wrap: wrap; align-items: baseline;
+  margin: .18em 0 0; color: var(--blue); font-size: clamp(3.5rem, 12vmin, 10rem);
+  font-family: "DM Sans", system-ui, sans-serif; font-variant-numeric: tabular-nums; line-height: .98; letter-spacing: -.055em; font-weight: 650;
+}
+.measure .unit { font-size: .34em; letter-spacing: 0; }
+.measure .qualifier { font-family: inherit; font-size: .19em; letter-spacing: 0; }
+.work-notes { grid-area: notes; display: flex; align-items: center; gap: 12px 24px; justify-content: space-between; border-top: 1px solid var(--line); }
+.context { font-size: clamp(.875rem, 1.7vmin, 1.4rem); line-height: 1.6; margin: .5em 0; }
+.work-link { display: flex; align-items: center; gap: .65em; color: inherit; font-size: clamp(.75rem, 1.35vmin, 1.25rem); line-height: 1.55; white-space: nowrap; }
+.work-link img { width: clamp(76px, 10vmin, 176px); height: auto; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 9px var(--gutter); border-top: 1px solid var(--line); }
+.controls label { display: inline-flex; align-items: center; gap: .5em; font-size: .875rem; }
+.controls button, .controls select { min-height: 42px; padding: 6px 14px; color: var(--ink); background: white; border: 1px solid var(--line); border-radius: 3px; font: inherit; cursor: pointer; }
+.controls :disabled { cursor: default; opacity: .55; }
+.controls [aria-pressed="true"] { color: white; background: var(--blue); border-color: var(--blue); }
+.status { margin-left: auto; min-width: 0; font-size: .875rem; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.no-script { padding-inline: var(--gutter); }
+@media (orientation: portrait), (max-width: 660px) {
+  .stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "reading" "art" "notes"; align-items: stretch; }
+  .reading { align-self: end; }
+  .art > svg { max-height: min(50svh, 950px); }
+}
+@media (max-width: 420px) {
+  .mast-label { display: none; }
+  .controls label { flex: 1 0 100%; }
+  .status { margin-left: 0; }
+  .work-link { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#EEF2FB">
+  <title>会場展示 | Earth Number</title>
+  <link rel="stylesheet" href="signage.css">
+</head>
+<body>
+  <header class="mast">
+    <img src="../assets/earth-number-logo.svg" width="360" height="154" alt="Earth Number">
+    <span class="mast-label">EARTH NUMBER / EXHIBITION</span>
+    <span id="edition" class="edition">準備中</span>
+  </header>
+  <main id="stage" class="stage" aria-label="展示画面">
+    <div class="reading">
+      <p class="eyebrow" id="number">展示準備</p>
+      <h1 id="title">数字と造形をひとつの画面に。</h1>
+      <p class="description" id="caption">本番で確認済みの作品だけを再生します。</p>
+      <p class="measure" id="measure" hidden></p>
+    </div>
+    <figure class="art" id="art" hidden></figure>
+    <footer class="work-notes">
+      <p class="context" id="context"></p>
+      <a id="work-link" class="work-link" hidden><img id="qr" width="176" height="176" alt=""><span>スマートフォンで<br>作品を開く ↗</span></a>
+    </footer>
+  </main>
+  <nav class="controls" aria-label="展示操作">
+    <label>作品を固定 <select id="select" aria-label="作品を固定" disabled><option value="">準備中</option></select></label>
+    <button type="button" id="cycle" disabled>巡回</button>
+    <button type="button" id="pause" disabled>停止</button>
+    <button type="button" id="full">全画面</button>
+    <span id="status" class="status" role="status"></span>
+  </nav>
+  <noscript><p class="no-script">会場モードには JavaScript が必要です。<a href="../exhibits.html">作品一覧を開く</a></p></noscript>
+  <script type="module" src="signage.js"></script>
+</body>
+</html>
