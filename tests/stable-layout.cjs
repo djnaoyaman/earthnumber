@@ -17,9 +17,10 @@ const originalDiscoveries=cp.execFileSync('git',['show','5ceb30b:discoveries-rev
 const withoutReplacedRain = text => text
  .replace(/const rain=q\('#rainScene'\);[^\n]*(?=\nconst arrows=)/,'')
  .replace(/const mm=\+inputs\.rain\.value;[^\n]*?(?=const depth=)/,'')
- .replace(/rain\.classList\.toggle\('paused',!playing\.rain\);/,'');
-assert.equal(fs.readFileSync('discoveries-review.js','utf8'),withoutReplacedRain(originalDiscoveries),'Moon and pressure enhancements remain unchanged');
-const revisedExhibits=new Set(['distance','water','rain-volume']);
+ .replace(/rain\.classList\.toggle\('paused',!playing\.rain\);/,'')
+ .replace(/\/\/ A moon ruler,[^\n]*\nconst moon=q\('#moon-recession \.new-scene'\);[^\n]*\n/,'');
+assert.equal(fs.readFileSync('discoveries-review.js','utf8'),withoutReplacedRain(originalDiscoveries),'Unrelated pressure enhancements remain unchanged');
+const revisedExhibits=new Set(['distance','water','rain-volume','moon-recession']);
 require('./rain-volume.cjs');
 const unchanged=sections=>sections.filter(section=>!revisedExhibits.has(section.match(/ id="([^"]+)"/)?.[1]));
 require('./orbit-distance.cjs');

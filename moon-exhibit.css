@@ -1,0 +1,46 @@
+#moon-recession .moon-gallery{--moon-ink:#0a1f5c;--moon-cobalt:#0033ad;--moon-paper:#eef2fb;--moon-rule:#bfc8e0;color:var(--moon-ink);min-width:0}
+#moon-recession .moon-stage{display:grid;gap:clamp(.85rem,2vw,1.7rem);margin:0;background:var(--moon-paper);border:1px solid var(--moon-rule);padding:clamp(1rem,4vw,3rem)}
+#moon-recession .moon-heading{position:relative;display:flex;align-items:center;justify-content:space-between;gap:.25rem;min-width:0}
+#moon-recession .moon-kicker{color:var(--moon-cobalt);letter-spacing:.14em;font-weight:650;font-size:.67rem;margin:0 0 .55rem}
+#moon-recession .moon-heading h2{font-size:clamp(1.75rem,5.3vw,4.5rem);margin:0;line-height:1.12}
+#moon-recession .moon-disc{display:block;flex:none;width:clamp(4.7rem,20vw,13rem);max-width:38%;height:auto;color:var(--moon-cobalt)}
+#moon-recession .moon-disc circle,#moon-recession .moon-disc path{fill:none;stroke:currentColor}
+#moon-recession .moon-disc .moon-disc-edge{fill:#f8faff;stroke-width:1.35}
+#moon-recession .moon-orbit-a{opacity:.24;stroke-dasharray:1 3}
+#moon-recession .moon-orbit-b{opacity:.26}
+#moon-recession .moon-disc-lines{opacity:.42}
+#moon-recession .moon-crosshair{opacity:.55;stroke-width:.65}
+#moon-recession .moon-reading{display:grid;gap:.35rem;margin:0;font-variant-numeric:tabular-nums}
+#moon-recession .moon-reading-label{font-size:clamp(.84rem,1.8vw,1.13rem);font-weight:600}
+#moon-recession .moon-reading-label output{padding-right:.35em}
+#moon-recession .moon-amount{font-size:clamp(3.2rem,9.2vw,8.4rem);font-weight:500;line-height:.9;letter-spacing:-.076em;color:var(--moon-cobalt);white-space:nowrap}
+#moon-recession .moon-amount small{font-size:.36em;margin-left:.38em;letter-spacing:0}
+#moon-recession .moon-scales{display:grid;gap:clamp(.6rem,1.6vw,1.5rem)}
+#moon-recession .moon-scale{--moon-pos:var(--moon-total);font-variant-numeric:tabular-nums}
+#moon-recession .moon-scale-first{--moon-pos:var(--moon-first)}
+#moon-recession .moon-scale-head,#moon-recession .moon-ticks{display:flex;justify-content:space-between;gap:.5em;font-size:clamp(.72rem,1.3vw,.96rem)}
+#moon-recession .moon-scale-head{margin-bottom:.22rem;font-weight:650}
+#moon-recession .moon-track{position:relative;height:clamp(.63rem,1.5vw,.9rem);margin:0 .13rem;background:#d5e0f5;border-block:1px solid #7897cf}
+#moon-recession .moon-track::after{content:"";position:absolute;inset:0;background-image:linear-gradient(to right,#5272b4 0px,#5272b4 1px,transparent 1px);background-size:5% 100%;opacity:.6;pointer-events:none}
+#moon-recession .moon-fill{position:absolute;inset:0 auto 0 0;width:var(--moon-pos);background:var(--moon-cobalt)}
+#moon-recession .moon-marker{position:absolute;inset:-.24rem auto -.24rem var(--moon-pos);transform:translateX(-50%);width:.17rem;background:var(--moon-ink);z-index:1}
+#moon-recession .moon-ticks{margin-top:.29rem;position:relative;display:grid;grid-template-columns:repeat(5,1fr);text-align:center;align-items:start}
+#moon-recession .moon-ticks span:first-child{text-align:left}
+#moon-recession .moon-ticks span:last-child{text-align:right;white-space:nowrap}
+#moon-recession .moon-stage figcaption,#moon-recession .moon-controls,#moon-recession .moon-links{font-size:clamp(.78rem,1.5vw,.95rem);line-height:1.55}
+#moon-recession .moon-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:.6rem 1.2rem;margin-top:.8rem}
+#moon-recession .moon-controls label{display:block;margin-bottom:.2rem;font-weight:600}
+#moon-recession .moon-controls input{display:block;box-sizing:border-box;width:100%;min-height:30px;margin:0;accent-color:#0033ad}
+#moon-recession .moon-presets,#moon-recession .moon-links{display:flex;flex-wrap:wrap;gap:.5rem}
+#moon-recession .moon-presets button{border:1px solid var(--moon-rule);background:#fff;color:var(--moon-cobalt);min-height:40px;padding:.35rem .7rem;font:inherit;cursor:pointer}
+#moon-recession .moon-presets [aria-pressed="true"]{background:var(--moon-cobalt);color:#fff}
+#moon-recession .moon-links{align-items:center;gap:.5rem 1.4rem}
+#moon-recession .moon-links a{border-bottom:1px solid #bfc8e0;text-decoration:none}
+#moon-recession :focus-visible{outline:2px solid #0033ad;outline-offset:3px}
+@media(max-width:630px){#moon-recession .moon-controls{grid-template-columns:1fr}#moon-recession .moon-presets button{flex:1;min-width:0;padding-inline:.2rem;white-space:nowrap}}
+@media(max-width:360px){#moon-recession .moon-scale-head,#moon-recession .moon-ticks{font-size:.67rem}}
+#moon-recession .moon-ticks{display:flex}
+#moon-recession .moon-ticks span:nth-child(2),#moon-recession .moon-ticks span:nth-child(3),#moon-recession .moon-ticks span:nth-child(4){position:absolute;transform:translateX(-50%)}
+#moon-recession .moon-ticks span:nth-child(2){left:25%}
+#moon-recession .moon-ticks span:nth-child(3){left:50%}
+#moon-recession .moon-ticks span:nth-child(4){left:75%}
