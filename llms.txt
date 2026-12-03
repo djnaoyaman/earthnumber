@@ -62,7 +62,7 @@
 
 https://djnaoyaman.github.io/earthnumber/exhibits.html
 
-基本17展示・発展17展示。8ジャンル。編集上の学習目安であり、公式の教科書対応表ではありません。
+基本18展示・発展17展示。8ジャンル。編集上の学習目安であり、公式の教科書対応表ではありません。
 - 基本的知識 / 宇宙・天体 / 地球と惑星の距離 / https://djnaoyaman.github.io/earthnumber/index.html#distance
 - 発展的知識 / 宇宙・天体 / 宇宙を進む速さ / https://djnaoyaman.github.io/earthnumber/index.html#motion
 - 発展的知識 / 大気・気象 / 大気の薄さ / https://djnaoyaman.github.io/earthnumber/index.html#atmosphere
@@ -99,5 +99,7 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 基本的知識 / 海洋・水循環 / 深さで変わる水圧 / https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 読みやすさ
-全34展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
+全35展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
 
+
+- 展示35 [高さと気圧](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html)：標準大気の海面と高度0〜10 kmの気圧を比較。

@@ -9,7 +9,14 @@ assert(!/padding-block|main>section|learning-badge/.test(css),'no withdrawn layo
 assert(css.includes('.hero-title,.hero-number,.exhibit.was-seen h2,.exhibit.was-seen .value,.exhibit.was-seen .power-number{animation:none!important;transform:none!important;opacity:1!important}'));
 assert(css.includes('.water.in-view #waterSphere{animation:none!important;transform:none!important}'));
 assert(css.includes('html{scrollbar-gutter:stable}'));
-for(const p of ['style.css','catalog.css','reading.css','motion.js','extra.js','catalog-data.js','catalog.js','reading.js'])assert.equal(fs.readFileSync(p,'utf8'),cp.execFileSync('git',['show','5ceb30b:'+p],{encoding:'utf8'}),p+' retains pre-liquid scientific/visual baseline');
+for(const p of ['style.css','catalog.css','reading.css','motion.js','extra.js','reading.js'])assert.equal(fs.readFileSync(p,'utf8'),cp.execFileSync('git',['show','5ceb30b:'+p],{encoding:'utf8'}),p+' retains pre-liquid scientific/visual baseline');
+const parseCatalog=text=>JSON.parse(text.slice(text.indexOf('=')+1).trim().replace(/;$/,''));
+const oldCatalog=parseCatalog(cp.execFileSync('git',['show','5ceb30b:catalog-data.js'],{encoding:'utf8'}));
+const newCatalog=parseCatalog(fs.readFileSync('catalog-data.js','utf8'));
+assert.deepEqual({...newCatalog,exhibits:newCatalog.exhibits.slice(0,34)},oldCatalog,'the original 34 catalog rows and levels remain exact');
+assert.deepEqual(newCatalog.exhibits.slice(34).map(e=>[e.id,e.number,e.href]),[['altitude-pressure',35,'altitude-pressure.html#altitude-pressure']]);
+const oldCatalogJS=cp.execFileSync('git',['show','5ceb30b:catalog.js'],{encoding:'utf8'});
+assert.equal(fs.readFileSync('catalog.js','utf8'),oldCatalogJS.replace("count+' / 34 展示'","count+' / '+rows.length+' 展示'"),'catalog behavior only replaces a hard-coded denominator');
 const originalReview=cp.execFileSync('git',['show','5ceb30b:visual-review.js'],{encoding:'utf8'});
 const withoutMovedOrbit=s=>s.replace(/\/\/ Preserve the inner\/outer order of every planet[^\n]*\nupdateDistance=function\(\)[^\n]*\n/,'');
 assert.equal(fs.readFileSync('visual-review.js','utf8'),withoutMovedOrbit(originalReview)

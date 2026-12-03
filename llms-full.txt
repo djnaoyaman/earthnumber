@@ -1,6 +1,6 @@
 # Earth Number
 
-全34展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
+全35展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
 
 カウンターは平均値や代表値から計算する模型で、実測の実況ではありません。学習レベルは内容の目安で、読解力の分類ではありません。
 
@@ -489,3 +489,6 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 数字には、水による圧力と、空気による圧力の両方をふくめています。深さによる変化をくらべるための計算です。
 
 出典 https://oceanservice.noaa.gov/facts/pressure.html
+
+## 35　高さと気圧
+[展示を見る](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html)。幾何学高度0–10 kmと1976年米国標準大気の気圧。5.0 kmでは約54.0 kPa、海面の53%。実測の天気ではない。

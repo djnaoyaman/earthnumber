@@ -49,7 +49,7 @@ for entry in catalog:
  target = urlsplit(entry['href'])
  page = Page(); page.feed((P/(target.path or 'index.html')).read_text())
  assert any(a.get('id') == target.fragment for _, a in page.tags), entry['href']
-print('PASS catalog count, title/description/OGP/X labels, JSON-LD inventory and all 34 DOM targets')
+print(f'PASS catalog count, title/description/OGP/X labels, JSON-LD inventory and all {count} DOM targets')
 
 # Page metadata dates must agree without overwriting the historical brand revision.
 import xml.etree.ElementTree as ET

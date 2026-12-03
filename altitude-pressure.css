@@ -1,0 +1,66 @@
+/* Earth Number: local, standalone review only. No layout, GA, or catalogue mutations. */
+:root{--blue:#0033ad;--ink:#0a1f5c;--rule:#bfc8e0;--ice:#eef2fb;--muted:#38547c;--white:#fff;--sans:"Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif;--numbers:"Barlow Condensed","Arial Narrow",var(--sans)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.6 var(--sans)}
+.masthead{border-bottom:1px solid var(--rule);margin-inline:auto;max-width:1440px;width:calc(100% - 2rem);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:4px 0}
+.masthead .brand{display:block;width:clamp(90px,13vw,154px);height:auto;margin-left:-.35rem}
+.masthead span{font:600 clamp(.57rem,1.1vw,.8rem)/1.35 var(--numbers);color:var(--blue);letter-spacing:.13em;text-align:right}
+main{max-width:1240px;margin:auto;padding:clamp(.65rem,1.8vw,1.9rem) clamp(.85rem,3vw,2.2rem) 2rem}
+h1{margin:0 0 clamp(.55rem,1.1vw,1.2rem);font-size:clamp(1.52rem,4.55vw,3.8rem);font-weight:600;line-height:1.2;letter-spacing:-.055em}
+.title-break{display:none}
+ruby{ruby-position:over;ruby-align:center}rt{font-size:.43em;font-weight:400;line-height:1.05;letter-spacing:normal}
+.gallery{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.55fr);grid-template-areas:"readout figure" "control figure";gap:clamp(.7rem,2.1vw,1.85rem);align-items:center;border-block:1px solid var(--rule);padding-block:clamp(.6rem,1.6vw,1.5rem)}
+.readout{grid-area:readout;align-self:end;min-width:0}
+.readout p{margin:0;color:var(--blue);font-family:var(--numbers);font-variant-numeric:tabular-nums}
+.current-height{font-size:clamp(.84rem,1.8vw,1.4rem)}
+.current-height strong{font-size:1.25em;font-weight:600}
+.current-pressure{font-size:clamp(2.75rem,7.4vw,7.2rem);font-weight:600;line-height:1;letter-spacing:-.07em;white-space:nowrap}
+.current-pressure small{font-size:.29em;letter-spacing:0;font-weight:600}
+.current-share{font-size:clamp(.86rem,2vw,1.65rem)}
+.current-share strong{font-size:1.44em}
+.pressure-figure{grid-area:figure;margin:0;padding:clamp(.25rem,1vw,.8rem);border:1px solid var(--rule);background:linear-gradient(180deg,#fff,var(--ice));min-width:0}
+.pressure-figure svg{display:block;width:100%;max-height:min(49vh,510px)}
+.pressure-figure figcaption{color:var(--muted);margin:.15rem 0 0;font-size:clamp(.67rem,1.25vw,1rem);line-height:1.5;text-align:center}
+.pressure-frame{fill:#fafcff;stroke:var(--rule);stroke-width:1}
+.guide{fill:none;stroke:#93acd2;stroke-width:1;opacity:.72}
+.zero,.full,.continuation{fill:none;stroke:#6986b5;stroke-width:1.2}
+.full{stroke-dasharray:4 4}
+.altitude-label,.percentage-label{font:600 18px var(--numbers);fill:var(--ink)}
+.altitude-label{text-anchor:end}.sea-label,.chart-note{font-size:15px;fill:var(--muted)}
+#selected-pressure-line{stroke:var(--blue);stroke-width:3}
+#selected-pressure-dot,#selected-altitude-tick{fill:var(--blue);stroke:#fff;stroke-width:1.2}
+.control{grid-area:control;align-self:start;min-width:0}
+.control label{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;color:var(--ink);font-size:clamp(.83rem,1.6vw,1.2rem);font-weight:650}
+.control label small{white-space:nowrap;color:var(--muted)}
+#altitude-input{display:block;width:100%;height:44px;accent-color:var(--blue);margin:0;touch-action:pan-y}
+#altitude-input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+#input-help,.script-note{display:block;color:var(--muted);font-size:clamp(.67rem,1.2vw,.93rem)}
+.notes{margin:clamp(.75rem,2vw,1.8rem) 0 0;max-width:56rem}
+.notes h2{font-size:clamp(1.04rem,2vw,1.45rem);margin:0 0 .35em}
+.notes p{margin:.65em 0;font-size:clamp(.84rem,1.3vw,1rem)}
+.notes details{margin-top:.75rem}.notes summary{cursor:pointer;color:var(--blue);font-size:.92rem}.notes a{color:var(--blue);text-underline-offset:.18em;overflow-wrap:anywhere}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:650px){
+  .title-break{display:block}
+  .gallery{gap:.55rem;grid-template-columns:minmax(0,1fr);grid-template-areas:"readout" "figure" "control"}
+  .readout{display:flex;gap:.15em clamp(.35rem,1.6vw,.75rem);align-items:baseline;flex-wrap:wrap}
+  .current-pressure{letter-spacing:-.055em;font-size:clamp(2.1rem,10vw,3.55rem)}
+  .pressure-figure svg{max-height:37vh}
+}
+@media(max-width:360px){.title-break{display:block}.control label{font-size:.82rem}}
+@media (orientation:portrait) and (min-width:900px) and (min-height:1400px){
+  .gallery{grid-template-columns:minmax(0,1fr);grid-template-areas:"readout" "figure" "control";justify-items:stretch}
+  .readout{display:flex;gap:1.25rem;align-items:baseline}
+  .pressure-figure svg{max-height:min(53vh,680px)}
+}
+/* Stand-alone exhibit additions; existing Earth Number assets are not replaced. */
+.altitude-skip{position:absolute;left:1rem;top:.5rem;z-index:4;transform:translateY(-160%);background:#fff;padding:.5rem;color:var(--blue)}
+.altitude-skip:focus{transform:translateY(0)}
+body[data-altitude-work] .masthead .brand{width:auto;margin-left:0;display:flex;align-items:center}
+body[data-altitude-work] .masthead img.brand-lockup{display:block;width:clamp(105px,13vw,154px);height:auto}
+body[data-altitude-work] .masthead .catalog-back{font-size:.81rem;white-space:nowrap;color:var(--blue)}
+.altitude-eyebrow{display:block;color:var(--blue);font:600 .73rem/1.5 var(--numbers);letter-spacing:.13em;margin-bottom:.55rem}
+body[data-altitude-work] #altitude-pressure{margin:0;padding:0;opacity:1;transform:none}
+.altitude-links{display:flex;gap:.5rem 1.2rem;flex-wrap:wrap;margin:0 0 .85rem}
+body[data-altitude-work] .altitude-footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap;justify-content:space-between;max-width:1240px;margin:auto;padding:1rem clamp(.85rem,3vw,2.2rem);font-size:.78rem;color:var(--ink);background:#fff;border-top:1px solid var(--rule)}
+body[data-altitude-work] .altitude-footer a{color:var(--blue)}
