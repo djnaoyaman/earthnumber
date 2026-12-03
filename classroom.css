@@ -1,0 +1,18 @@
+/* Scoped teaching pages: use the same Earth Number blue, rules and spacing. */
+.classroom-page{background:#EEF2FB;color:#0A1F5C}
+.classroom-page .classroom-main{max-width:60rem;margin:auto;padding:clamp(1.25rem,4vw,3.5rem) clamp(1rem,5vw,3rem)}
+.classroom-page .classroom-main h1{margin:.35em 0 .45em;font-size:clamp(1.9rem,5vw,3.8rem);line-height:1.2}
+.classroom-page .classroom-main h2{font-size:clamp(1.35rem,3vw,2rem);margin:0 0 .75em}
+.classroom-page .classroom-main p{line-height:1.7}
+.classroom-page .classroom-main .eyebrow,.classroom-page .classroom-main a{color:#0033AD}
+.classroom-page .classroom-main a{text-decoration:underline;text-underline-offset:.25em}
+.classroom-page .classroom-main figure{margin:1.5rem 0;border:1px solid #BFC8E0;background:white}
+.classroom-page .classroom-main figure img{display:block;width:100%;height:auto}
+.classroom-page .classroom-main figcaption{padding:.75rem 1rem;border-top:1px solid #BFC8E0}
+.classroom-page .classroom-links{display:flex;flex-wrap:wrap;gap:.75rem 1.45rem;margin:1.25rem 0}
+.classroom-page .classroom-questions{margin:2rem 0;border-top:1px solid #BFC8E0;padding-top:1.25rem}
+.classroom-page .classroom-questions ol{padding-inline-start:1.5em}
+.classroom-page .classroom-questions li{padding-block:.55rem .95rem}
+.classroom-page .classroom-questions details{margin-top:.5rem}
+.classroom-page .classroom-questions summary{cursor:pointer;color:#0033AD;font-weight:700}
+.classroom-page :focus-visible{outline:2px solid #0033AD;outline-offset:3px}
