@@ -1,0 +1,44 @@
+#motion .mc-stage{--mc-blue:#0033ad;--mc-ink:#0a1f5c;--mc-rule:#bfc8e0;display:grid;gap:clamp(.65rem,1.65vw,1.3rem);min-width:0;margin:0;padding:clamp(.85rem,3.7vw,3rem);background:#eef2fb;color:var(--mc-ink);border:1px solid var(--mc-rule);font-variant-numeric:tabular-nums}
+#motion .mc-heading{display:flex;align-items:end;justify-content:space-between;gap:.55rem;min-width:0}
+#motion .mc-kicker{color:var(--mc-blue);letter-spacing:.12em;font-size:clamp(.58rem,1.1vw,.76rem);font-weight:700;margin:0 0 .5rem}
+#motion .mc-heading h2{font-size:clamp(1.58rem,4.3vw,4.25rem);line-height:1.09;margin:0}
+#motion .mc-time{color:var(--mc-blue);margin:0;white-space:nowrap;text-align:right;font-size:clamp(2.1rem,8vw,7rem);letter-spacing:-.06em;line-height:.9}
+#motion .mc-time small{font-size:.34em;letter-spacing:0;margin-left:.25em}
+#motion .mc-rows{display:grid;gap:clamp(.45rem,1.3vw,1.2rem)}
+#motion .mc-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.31rem .65rem;align-items:center}
+#motion .mc-identity{display:flex;gap:.48rem;align-items:center;min-width:0}
+#motion .mc-identity b,#motion .mc-identity small{display:block;line-height:1.25}
+#motion .mc-identity b{font-size:clamp(.83rem,1.6vw,1.3rem)}
+#motion .mc-identity small{font-size:clamp(.65rem,1.12vw,.95rem);color:#354e88}
+#motion .mc-identity svg{width:clamp(1.45rem,4.6vw,2.8rem);flex:none;stroke:var(--mc-blue);fill:none;stroke-width:1.2}
+#motion .mc-identity svg .mc-dot{fill:var(--mc-blue)}
+#motion .mc-distance{color:var(--mc-blue);white-space:nowrap;text-align:right;font-weight:650;font-size:clamp(.9rem,2vw,1.75rem);line-height:1.1}
+#motion .mc-distance small{font-size:.65em;margin-left:.29em}
+#motion .mc-track{grid-column:1/-1;position:relative;height:clamp(.45rem,1vw,.78rem);margin-inline:.1rem;background:#d5e0f5;border-block:1px solid #7897cf}
+#motion .mc-track::before{content:"";display:block;position:absolute;inset:0;background:linear-gradient(90deg,#7897cf 1px,transparent 1px);background-size:5% 100%}
+#motion .mc-track span{position:absolute;inset:0 auto 0 0;width:var(--mc-progress);background:var(--mc-blue)}
+#motion .mc-track i{position:absolute;inset:auto auto 50% var(--mc-progress);transform:translate(-50%,50%);width:.34rem;height:.34rem;border-radius:50%;background:var(--mc-ink);outline:1px solid #eef2fb}
+#motion .mc-ticks{display:flex;position:relative;justify-content:space-between;margin-top:-.4rem;font-size:clamp(.63rem,1.3vw,.94rem)}
+#motion .mc-ticks span:nth-child(n+2):nth-child(-n+4){position:absolute;transform:translateX(-50%)}
+#motion .mc-ticks span:nth-child(2){left:25%}
+#motion .mc-ticks span:nth-child(3){left:50%}
+#motion .mc-ticks span:nth-child(4){left:75%}
+#motion .mc-stage figcaption,#motion .mc-controls,#motion .mc-links{font-size:clamp(.75rem,1.38vw,.95rem);line-height:1.52}
+#motion .mc-controls:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:.4rem .8rem}
+#motion .mc-controls label{font-weight:650}
+#motion .mc-controls input{display:block;width:100%;min-height:35px;margin:0;accent-color:var(--mc-blue)}
+#motion .mc-actions,#motion .mc-links{display:flex;flex-wrap:wrap;gap:.45rem}
+#motion .mc-actions button{background:#fff;color:var(--mc-blue);border:1px solid var(--mc-rule);min-height:40px;padding:.31rem .65rem;cursor:pointer;font:inherit;white-space:nowrap}
+#motion .mc-actions [aria-pressed="true"]{background:var(--mc-blue);color:#fff}
+#motion .mc-links{margin-top:.75rem;gap:.45rem 1rem}
+#motion .mc-links a{border-bottom:1px solid #bfc8e0;text-decoration:none}
+#motion :focus-visible{outline:2px solid #0033ad;outline-offset:3px}
+@media(max-width:650px){#motion .mc-controls:not([hidden]){grid-template-columns:1fr}#motion .mc-actions button{flex:1}}
+@media(max-width:420px){
+ #motion .mc-heading h2{font-size:clamp(1.16rem,5.8vw,1.5rem)}
+ #motion .mc-ticks span:nth-child(2),#motion .mc-ticks span:nth-child(4){display:none}
+}
+@media(max-width:360px){
+ #motion .mc-actions{padding-inline-end:2.7rem}
+ #motion .mc-actions [data-motion-play]{flex-basis:100%}
+}

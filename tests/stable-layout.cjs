@@ -12,7 +12,10 @@ assert(css.includes('html{scrollbar-gutter:stable}'));
 for(const p of ['style.css','catalog.css','reading.css','motion.js','extra.js','catalog-data.js','catalog.js','reading.js'])assert.equal(fs.readFileSync(p,'utf8'),cp.execFileSync('git',['show','5ceb30b:'+p],{encoding:'utf8'}),p+' retains pre-liquid scientific/visual baseline');
 const originalReview=cp.execFileSync('git',['show','5ceb30b:visual-review.js'],{encoding:'utf8'});
 const withoutMovedOrbit=s=>s.replace(/\/\/ Preserve the inner\/outer order of every planet[^\n]*\nupdateDistance=function\(\)[^\n]*\n/,'');
-assert.equal(fs.readFileSync('visual-review.js','utf8'),withoutMovedOrbit(originalReview).replace(/^const waterDescriptions=[^\n]*\n/m,''),'unrelated visual review logic remains at baseline');
+assert.equal(fs.readFileSync('visual-review.js','utf8'),withoutMovedOrbit(originalReview)
+ .replace(/^const waterDescriptions=[^\n]*\n/m,'')
+ .replace(/^\/\/ A distance marker[^\n]*\n(?:[^\n]*\n){3}/m,'')
+ .replace(/^const speedLabels=[^\n]*\n/m,''),'unrelated visual review logic remains at baseline');
 const originalDiscoveries=cp.execFileSync('git',['show','5ceb30b:discoveries-review.js'],{encoding:'utf8'});
 const withoutReplacedRain = text => text
  .replace(/const rain=q\('#rainScene'\);[^\n]*(?=\nconst arrows=)/,'')
@@ -20,7 +23,8 @@ const withoutReplacedRain = text => text
  .replace(/rain\.classList\.toggle\('paused',!playing\.rain\);/,'')
  .replace(/\/\/ A moon ruler,[^\n]*\nconst moon=q\('#moon-recession \.new-scene'\);[^\n]*\n/,'');
 assert.equal(fs.readFileSync('discoveries-review.js','utf8'),withoutReplacedRain(originalDiscoveries),'Unrelated pressure enhancements remain unchanged');
-const revisedExhibits=new Set(['distance','water','rain-volume','moon-recession','ocean-pressure']);
+const revisedExhibits=new Set(['motion','distance','water','rain-volume','moon-recession','ocean-pressure']);
+require('./motion-comparison.cjs');
 require('./rain-volume.cjs');
 require('./ocean-pressure.cjs');
 const unchanged=sections=>sections.filter(section=>!revisedExhibits.has(section.match(/ id="([^"]+)"/)?.[1]));

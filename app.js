@@ -47,9 +47,6 @@ function updateDistance(){
   $$('[data-planet]').forEach((b,i)=>{b.classList.toggle('active',i===planetIndex);b.setAttribute('aria-pressed',i===planetIndex)});
 }
 $$('[data-planet]').forEach(b=>b.onclick=()=>{planetIndex=+b.dataset.planet;updateDistance()});$('#phase').oninput=updateDistance;updateDistance();
-let start=performance.now(),motionSpeed=29.78;
-$$('[data-speed]').forEach(b=>b.onclick=()=>{motionSpeed=+b.dataset.speed;start=performance.now();$$('[data-speed]').forEach(x=>x.classList.toggle('active',x===b));$('#speedValue').textContent=b.dataset.speed;$('#speedText').textContent=motionSpeed===.4651?'赤道上の地表が地軸のまわりを回る速さ':motionSpeed===29.78?'太陽を基準にした地球の平均公転速度':'銀河中心を基準にした太陽系の公転速度（概数）'});$('#resetMotion').onclick=()=>start=performance.now();
-setInterval(()=>{if(window.reviewMotionTick)window.reviewMotionTick()},100);
 $('#earthSize').oninput=()=>{let cm=+$('#earthSize').value;$('#sizeLabel').textContent=cm+' cm';$('#airNum').textContent=(cm*10*50/12742).toFixed(2)};
 const layers=[['地殻','厚さ 約5–70 km','海洋地殻は薄く、大陸地殻は厚い。足元の固い外皮。図では代表値35 kmで描画。',26],['マントル','地表から約2,900 kmまで','ほとんどは固体の岩石。長い時間をかけて流動し、地球内部の熱を運ぶ。',90],['外核','深さ 約2,900–5,150 km','主に鉄の合金からなる液体の層。内部の流れは地球の磁場に関わる。',160],['内核','深さ 約5,150 kmから中心まで','非常に高い圧力のもとで固体となった、主に鉄の合金。',225]];
 $('#layerButtons').innerHTML=layers.map((l,i)=>`<button data-layer="${i}" class="${i===0?'active':''}">${l[0]}</button>`).join('');function setLayer(i){const l=layers[i];$('#layerInfo').innerHTML=`<b>${l[1]}</b>${l[2]}`;$('#layerMarker').setAttribute('cy',l[3]);$$('[data-layer]').forEach((b,k)=>b.classList.toggle('active',i===k))}$$('[data-layer]').forEach(b=>b.onclick=()=>setLayer(+b.dataset.layer));setLayer(0);
