@@ -9,14 +9,18 @@ assert(!/padding-block|main>section|learning-badge/.test(css),'no withdrawn layo
 assert(css.includes('.hero-title,.hero-number,.exhibit.was-seen h2,.exhibit.was-seen .value,.exhibit.was-seen .power-number{animation:none!important;transform:none!important;opacity:1!important}'));
 assert(css.includes('.water.in-view #waterSphere{animation:none!important;transform:none!important}'));
 assert(css.includes('html{scrollbar-gutter:stable}'));
-const normalizeBaselineAsset=(file,text)=>file==='visual-review.js'?text.replace(/^const waterDescriptions=.*\n/m,''):text;
-for(const p of ['style.css','catalog.css','reading.css','visual-review.css','motion.js','extra.js','discoveries-review.js','visual-review.js','catalog-data.js','catalog.js','reading.js'])assert.equal(normalizeBaselineAsset(p,fs.readFileSync(p,'utf8')),normalizeBaselineAsset(p,cp.execFileSync('git',['show','5ceb30b:'+p],{encoding:'utf8'})),p+' retains pre-liquid scientific/visual baseline');
+for(const p of ['style.css','catalog.css','reading.css','motion.js','extra.js','discoveries-review.js','catalog-data.js','catalog.js','reading.js'])assert.equal(fs.readFileSync(p,'utf8'),cp.execFileSync('git',['show','5ceb30b:'+p],{encoding:'utf8'}),p+' retains pre-liquid scientific/visual baseline');
+const originalReview=cp.execFileSync('git',['show','5ceb30b:visual-review.js'],{encoding:'utf8'});
+const withoutMovedOrbit=s=>s.replace(/\/\/ Preserve the inner\/outer order of every planet[^\n]*\nupdateDistance=function\(\)[^\n]*\n/,'');
+assert.equal(fs.readFileSync('visual-review.js','utf8'),withoutMovedOrbit(originalReview).replace(/^const waterDescriptions=[^\n]*\n/m,''),'unrelated visual review logic remains at baseline');
+const revisedExhibits=new Set(['distance','water']);
+const unchanged=sections=>sections.filter(section=>!revisedExhibits.has(section.match(/ id="([^"]+)"/)?.[1]));
+require('./orbit-distance.cjs');
+require('./water-clarity.cjs');
 for(const p of ['index.html','discoveries.html']){
  const old=cp.execFileSync('git',['show','5ceb30b:'+p],{encoding:'utf8'}),now=fs.readFileSync(p,'utf8');
  const sections=s=>[...s.matchAll(/<section\b[^>]*class="[^"]*exhibit[^"]*"[\s\S]*?<\/section>/g)].map(x=>x[0]);
  assert.equal(sections(now).length,p==='index.html'?31:3);
- const exclude = (items) => p==='index.html' ? items.filter((item) => !/<section\b[^>]*\bid="water"/.test(item)) : items;
- assert.equal(sections(now).length-exclude(sections(now)).length,p==='index.html'?1:0);
- assert.deepEqual(exclude(sections(now)),exclude(sections(old)),p+' exhibit blocks unchanged outside audited water correction');
+ assert.deepEqual(unchanged(sections(now)),unchanged(sections(old)),p+' unrelated exhibit blocks unchanged');
 }
 console.log('PASS liquid removal, four-page loader removal, baseline visuals/models/exhibit blocks, independent stable text and gutter');

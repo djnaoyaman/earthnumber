@@ -35,9 +35,17 @@ function filterMenu(){
 }
 $('#menuSearch').addEventListener('input',filterMenu);$('#clearMenuSearch').onclick=()=>{$('#menuSearch').value='';filterMenu();$('#menuSearch').focus()};
 $('#menu').addEventListener('click',e=>{if(e.target.closest('a'))toggleMenu(false)});
-const planets=[['水星','MERCURY',.387,'#b9b4a5'],['金星','VENUS',.723,'#d1bc8b'],['火星','MARS',1.524,'#f47954'],['木星','JUPITER',5.203,'#c1a98b'],['土星','SATURN',9.537,'#ddcc9f'],['天王星','URANUS',19.191,'#a7dad7'],['海王星','NEPTUNE',30.069,'#879fe9']];let planetIndex=2;
-$('#planetButtons').innerHTML=planets.map((p,i)=>`<button data-planet="${i}" aria-pressed="${i===2}" class="${i===2?'active':''}">${p[0]}</button>`).join('');
-function updateDistance(){const p=planets[planetIndex],deg=+$('#phase').value,t=deg*Math.PI/180,au=Math.sqrt(1+p[2]**2-2*p[2]*Math.cos(t)),km=au*149597870.7,sec=km/299792.458;$('#destEn').textContent=p[1];$('#distanceNum').textContent=(km/1e8).toFixed(2);$('#lightTime').textContent=`光で約${Math.floor(sec/60)}分${Math.round(sec%60)}秒`;$('#phaseLabel').textContent=deg===0?'同じ方向':deg===180?'反対方向':`${deg}°`;const ex=650,ey=210,px=500+Math.cos(t)*320,py=210-Math.sin(t)*165;$('#orbit').innerHTML=`<g fill="none" stroke="#789BE6" stroke-width=".7"><ellipse cx="500" cy="210" rx="150" ry="78"/><ellipse cx="500" cy="210" rx="320" ry="165"/><path d="M60 210h880M500 15v390" stroke-dasharray="2 6"/></g><line x1="${ex}" y1="${ey}" x2="${px}" y2="${py}" stroke="#EEF2FB" stroke-dasharray="4 5"/><circle cx="500" cy="210" r="19" fill="#e6c685"/><circle cx="${ex}" cy="${ey}" r="8" fill="#EEF2FB"/><circle cx="${px}" cy="${py}" r="${planetIndex>2?15:9}" fill="${p[3]}"/><g fill="#e9e8e2" font-family="sans-serif" font-size="12"><text x="485" y="250">SUN</text><text x="${ex-22}" y="${ey+32}">EARTH</text><text x="${px-22}" y="${py-25}">${p[1]}</text></g>`;$$('[data-planet]').forEach((b,i)=>{b.classList.toggle('active',i===planetIndex);b.setAttribute('aria-pressed',i===planetIndex)})}
+const {planets,initialPlanetIndex}=orbitDistance;let planetIndex=initialPlanetIndex;
+$('#planetButtons').innerHTML=planets.map((p,i)=>`<button data-planet="${i}" aria-pressed="${i===initialPlanetIndex}" class="${i===initialPlanetIndex?'active':''}">${p[0]}</button>`).join('');
+function updateDistance(){
+  const deg=+$('#phase').value, result=orbitDistance.readout(planetIndex,deg);
+  $('#destEn').textContent=result.name;
+  $('#distanceNum').textContent=result.distance;
+  $('#lightTime').textContent=result.lightTime;
+  $('#phaseLabel').textContent=result.phaseLabel;
+  $('#orbit').innerHTML=orbitDistance.diagram(planetIndex,deg);
+  $$('[data-planet]').forEach((b,i)=>{b.classList.toggle('active',i===planetIndex);b.setAttribute('aria-pressed',i===planetIndex)});
+}
 $$('[data-planet]').forEach(b=>b.onclick=()=>{planetIndex=+b.dataset.planet;updateDistance()});$('#phase').oninput=updateDistance;updateDistance();
 let start=performance.now(),motionSpeed=29.78;
 $$('[data-speed]').forEach(b=>b.onclick=()=>{motionSpeed=+b.dataset.speed;start=performance.now();$$('[data-speed]').forEach(x=>x.classList.toggle('active',x===b));$('#speedValue').textContent=b.dataset.speed;$('#speedText').textContent=motionSpeed===.4651?'赤道上の地表が地軸のまわりを回る速さ':motionSpeed===29.78?'太陽を基準にした地球の平均公転速度':'銀河中心を基準にした太陽系の公転速度（概数）'});$('#resetMotion').onclick=()=>start=performance.now();
