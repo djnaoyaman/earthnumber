@@ -63,7 +63,7 @@ Donutsへ。Earth Numberの総点検で見つかった不具合の修正、既�
 
 | 展示・公開先 | 実行すること | 進捗・確認記録 |
 |---|---|---|
-| [展示33　雨1 mmの水量](https://djnaoyaman.github.io/earthnumber/discoveries.html#rain-volume) | 屋根のひとマスと1 L容器を対応づける。基準作品の第一候補。面積を変えても雨の深さを保つ。 | 操作版を検証（505条件・縦横）／造形担当／12/4 12:00 JST 公開目標。共通巡回・共有画像・会場実機は未確認 |
+| [展示33　雨1 mmの水量](https://djnaoyaman.github.io/earthnumber/discoveries.html#rain-volume) | 屋根のひとマスと1 L容器を対応づける。基準作品の第一候補。面積を変えても雨の深さを保つ。 | 操作版を公開確認（2026-12-04 JST、d16c6be、505条件・縦横）／造形担当／共通巡回・共有画像・会場実機は別工程 |
 | [展示07　すべての水を一滴に](https://djnaoyaman.github.io/earthnumber/index.html#water) | 液体の淡水に訂正。直径が同一縮尺の三球を地球の輪郭と並べ、直径と体積を明示する。 | 科学訂正は公開確認済み（2026-12-04 JST、fd43162）／科学編集・造形担当／代表作は12/9〜11 JST目標 |
 | [展示32　月が遠ざかる距離](https://djnaoyaman.github.io/earthnumber/discoveries.html#moon-recession) | 一年分のずれを物差しで見せ、長い年数は表示倍率を明記。年数0と100の値を確認する。 | 設計中／造形・計算担当／代表作は12/9〜11 JST目標 |
 

@@ -1,0 +1,47 @@
+/* Keep annotation and number inside the existing #16 proportional bands.
+   Ruby must follow the label size, not the much larger numeric type. */
+#mammals .mammal-blocks button b rt {
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  #mammals .mammal-blocks button {
+    padding-inline: 4px;
+  }
+
+  #mammals .mammal-blocks button b {
+    font-size: clamp(24px, 7.5vw, 38px);
+  }
+
+  #mammals .mammal-blocks button:last-child {
+    padding: 5px 0;
+  }
+}
+
+/* A fallback font may not be condensed. Size the count to its existing
+   column at intermediate widths without changing the desktop composition. */
+@media (min-width: 761px) {
+  .catalog-hero .catalog-total {
+    font-size: clamp(112px, 22vw, 230px);
+  }
+}
+
+/* Preserve the numeral and its complete unit at the smallest supported width. */
+@media (max-width: 340px) {
+  .hero-number > .unit {
+    margin-left: 6px;
+  }
+
+  .exhibit .value > small {
+    display: inline-block;
+  }
+}
+
+/* The 65,000 km ocean ridge readout needs a unit line in narrow
+   two-column layouts too, not only after the single-column breakpoint. */
+@media (min-width: 761px) and (max-width: 1100px) {
+  #ridge .value > small {
+    display: block;
+    margin: 5px 0 0;
+  }
+}
