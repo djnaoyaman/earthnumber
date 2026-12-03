@@ -9,11 +9,18 @@ assert(!/padding-block|main>section|learning-badge/.test(css),'no withdrawn layo
 assert(css.includes('.hero-title,.hero-number,.exhibit.was-seen h2,.exhibit.was-seen .value,.exhibit.was-seen .power-number{animation:none!important;transform:none!important;opacity:1!important}'));
 assert(css.includes('.water.in-view #waterSphere{animation:none!important;transform:none!important}'));
 assert(css.includes('html{scrollbar-gutter:stable}'));
-for(const p of ['style.css','catalog.css','reading.css','motion.js','extra.js','discoveries-review.js','catalog-data.js','catalog.js','reading.js'])assert.equal(fs.readFileSync(p,'utf8'),cp.execFileSync('git',['show','5ceb30b:'+p],{encoding:'utf8'}),p+' retains pre-liquid scientific/visual baseline');
+for(const p of ['style.css','catalog.css','reading.css','motion.js','extra.js','catalog-data.js','catalog.js','reading.js'])assert.equal(fs.readFileSync(p,'utf8'),cp.execFileSync('git',['show','5ceb30b:'+p],{encoding:'utf8'}),p+' retains pre-liquid scientific/visual baseline');
 const originalReview=cp.execFileSync('git',['show','5ceb30b:visual-review.js'],{encoding:'utf8'});
 const withoutMovedOrbit=s=>s.replace(/\/\/ Preserve the inner\/outer order of every planet[^\n]*\nupdateDistance=function\(\)[^\n]*\n/,'');
 assert.equal(fs.readFileSync('visual-review.js','utf8'),withoutMovedOrbit(originalReview).replace(/^const waterDescriptions=[^\n]*\n/m,''),'unrelated visual review logic remains at baseline');
-const revisedExhibits=new Set(['distance','water']);
+const originalDiscoveries=cp.execFileSync('git',['show','5ceb30b:discoveries-review.js'],{encoding:'utf8'});
+const withoutReplacedRain = text => text
+ .replace(/const rain=q\('#rainScene'\);[^\n]*(?=\nconst arrows=)/,'')
+ .replace(/const mm=\+inputs\.rain\.value;[^\n]*?(?=const depth=)/,'')
+ .replace(/rain\.classList\.toggle\('paused',!playing\.rain\);/,'');
+assert.equal(fs.readFileSync('discoveries-review.js','utf8'),withoutReplacedRain(originalDiscoveries),'Moon and pressure enhancements remain unchanged');
+const revisedExhibits=new Set(['distance','water','rain-volume']);
+require('./rain-volume.cjs');
 const unchanged=sections=>sections.filter(section=>!revisedExhibits.has(section.match(/ id="([^"]+)"/)?.[1]));
 require('./orbit-distance.cjs');
 require('./water-clarity.cjs');

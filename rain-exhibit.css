@@ -1,0 +1,49 @@
+/* #33: the area, depth and collected volume form one scene. */
+#rain-volume{--rain-blue:#0033ad;--rain-ink:#0a1f5c;--rain-rule:#bfc8e0;--rain-ice:#eef2fb;--rain-soft:#d8e7fb}
+#rain-volume .rain-gallery{background:#fff;color:var(--rain-ink);border-block:1px solid var(--rain-rule);padding:clamp(14px,2.7vw,34px) 0;display:grid;gap:clamp(10px,1.5vw,24px)}
+#rain-volume .rain-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:end}
+#rain-volume .rain-heading h2{font-size:clamp(22px,4vw,60px);line-height:1.15;margin:0;font-weight:550;letter-spacing:-.045em;max-width:none}
+#rain-volume .rain-amount{margin:0;text-align:right;white-space:nowrap;line-height:.95;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:clamp(34px,8vw,116px);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.055em;color:var(--rain-blue)}
+#rain-volume .rain-amount[data-wide="true"]{font-size:clamp(25px,5.25vw,80px)}
+#rain-volume .rain-amount small{font-family:system-ui,sans-serif;font-size:.38em;margin-left:.25em;letter-spacing:0}
+#rain-volume .rain-stage{display:grid;grid-template-columns:1fr .8fr 1.4fr;gap:0;padding:0;margin:0;border:1px solid var(--rain-rule);background:linear-gradient(180deg,#fff,var(--rain-ice));min-width:0}
+#rain-volume .rain-lane{min-width:0;display:grid;align-content:start;align-items:center;grid-template-rows:auto auto auto;justify-items:center;text-align:center;padding:clamp(5px,1.65vw,24px);color:var(--rain-ink)}
+#rain-volume .rain-lane+.rain-lane{border-left:1px solid var(--rain-rule)}
+#rain-volume .rain-lane h3{margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 .4em;align-items:baseline;font-size:clamp(10px,1.45vw,19px);font-weight:550;line-height:1.4}
+#rain-volume .rain-lane h3 b{white-space:nowrap;color:var(--rain-blue);font-size:1.2em;line-height:1.1}
+#rain-volume .rain-lane svg{width:100%;height:clamp(66px,17vw,210px);display:block;overflow:hidden;margin:6px 0}
+#rain-volume .rain-lane p{margin:0;font-size:clamp(9px,1.15vw,14px);line-height:1.35}
+#rain-volume .rain-under{display:block;color:#38547c;margin-top:2px}
+#rainTiles rect{fill:#d8e7fb;stroke:#799aca;stroke-width:.55}
+#rainTiles .first{fill:#0033ad;stroke:#0033ad}
+#rain-volume .rain-ring{fill:none;stroke:#8c9fc2;stroke-dasharray:2 3;stroke-width:.8}
+#rain-volume .rain-ruler{fill:none;stroke:#5d78a9;stroke-width:.85}
+#rain-volume .rain-ruler-label{fill:#304b79;font:10px system-ui,sans-serif}
+#rainWater{fill:#769ee5}
+#rainSurface{stroke:#0033ad;stroke-width:1.3}
+#rain-volume .rain-full{fill:#0033ad;stroke:#0033ad;stroke-width:.6}
+#rain-volume .rain-empty{fill:none;stroke:#5275ac;stroke-width:.7}
+#rain-volume .rain-glint{fill:none;stroke:#fff;stroke-width:.6}
+#rain-volume .rain-inputs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(10px,2vw,30px)}
+#rain-volume .rain-inputs label{display:flex;justify-content:space-between;gap:6px;align-items:baseline;font-size:clamp(11px,1.35vw,16px);line-height:1.4;margin:0 0 3px}
+#rain-volume .rain-inputs select{width:100%;min-height:44px;font:inherit;border:1px solid #879cc4;color:var(--rain-ink);background:white;padding:0 6px}
+#rain-volume .rain-inputs input{width:100%;min-height:44px;display:block;accent-color:var(--rain-blue);margin:0;touch-action:pan-y}
+#rain-volume .rain-inputs :focus-visible,#rain-volume .play-set button:focus-visible{outline:2px solid var(--rain-blue);outline-offset:4px}
+#rain-volume .rain-inputs output{white-space:nowrap;color:var(--rain-blue)}
+#rain-volume .rain-guidance{margin:0;color:#38547c;font-size:clamp(10px,1.3vw,16px);line-height:1.6}
+#rain-volume .rain-links{margin:.6em 0;display:flex;gap:.55em 1.3em;flex-wrap:wrap}
+#rain-volume .play-set{margin:12px 0}
+@media(max-width:600px){
+  #rain-volume .rain-heading{grid-template-columns:minmax(0,1fr) max-content}
+  #rain-volume .rain-heading h2{max-width:10.6em}
+  #rain-volume .rain-stage{grid-template-columns:1fr .82fr 1.17fr}
+  #rain-volume .rain-lane svg{min-height:72px}
+}
+@media(max-width:360px){
+  #rain-volume .rain-heading:has(.rain-amount[data-wide="true"]){grid-template-columns:1fr}
+  #rain-volume .rain-heading:has(.rain-amount[data-wide="true"]) .rain-amount{text-align:left}
+}
+@media(orientation:portrait) and (min-width:900px) and (min-height:1400px){
+  #rain-volume .rain-lane svg{height:clamp(220px,24vw,290px)}
+}
+@media(prefers-reduced-motion:reduce){#rain-volume *,#rain-volume *::before,#rain-volume *::after{animation:none!important;transition:none!important}}

@@ -63,15 +63,15 @@ Donutsへ。Earth Numberの総点検で見つかった不具合の修正、既�
 
 | 展示・公開先 | 実行すること | 進捗・確認記録 |
 |---|---|---|
-| [展示33　雨1 mmの水量](https://djnaoyaman.github.io/earthnumber/discoveries.html#rain-volume) | 屋根のひとマスと1 L容器を対応づける。基準作品の第一候補。面積を変えても雨の深さを保つ。 | 改修前 |
-| [展示07　すべての水を一滴に](https://djnaoyaman.github.io/earthnumber/index.html#water) | 液体の淡水に訂正。直径が同一縮尺の三球を地球の輪郭と並べ、直径と体積を明示する。 | 改修前 |
-| [展示32　月が遠ざかる距離](https://djnaoyaman.github.io/earthnumber/discoveries.html#moon-recession) | 一年分のずれを物差しで見せ、長い年数は表示倍率を明記。年数0と100の値を確認する。 | 改修前 |
+| [展示33　雨1 mmの水量](https://djnaoyaman.github.io/earthnumber/discoveries.html#rain-volume) | 屋根のひとマスと1 L容器を対応づける。基準作品の第一候補。面積を変えても雨の深さを保つ。 | 操作版を検証（505条件・縦横）／造形担当／12/4 12:00 JST 公開目標。共通巡回・共有画像・会場実機は未確認 |
+| [展示07　すべての水を一滴に](https://djnaoyaman.github.io/earthnumber/index.html#water) | 液体の淡水に訂正。直径が同一縮尺の三球を地球の輪郭と並べ、直径と体積を明示する。 | 科学訂正は公開確認済み（2026-12-04 JST、fd43162）／科学編集・造形担当／代表作は12/9〜11 JST目標 |
+| [展示32　月が遠ざかる距離](https://djnaoyaman.github.io/earthnumber/discoveries.html#moon-recession) | 一年分のずれを物差しで見せ、長い年数は表示倍率を明記。年数0と100の値を確認する。 | 設計中／造形・計算担当／代表作は12/9〜11 JST目標 |
 
 ### 2．天体の距離と速さ（4件）
 
 | 展示・公開先 | 実行すること | 進捗・確認記録 |
 |---|---|---|
-| [展示01　地球と惑星の距離](https://djnaoyaman.github.io/earthnumber/index.html#distance) | 同じ方向の火星を初期値・出典一覧・計算結果で照合。2点の距離と光の時間を同時に更新する。 | 改修前 |
+| [展示01　地球と惑星の距離](https://djnaoyaman.github.io/earthnumber/index.html#distance) | 同じ方向の火星を初期値・出典一覧・計算結果で照合。2点の距離と光の時間を同時に更新する。 | 火星の初期値は公開確認済み（2026-12-04 JST、6b1671b）／計算担当／展示全体の改修は継続 |
 | [展示02　宇宙を進む速さ](https://djnaoyaman.github.io/earthnumber/index.html#motion) | 1,000 kmの物差しを共有し、自転・公転・銀河公転は基準を切り替えて比較する。 | 改修前 |
 | [展示09　光の速さで旅する](https://djnaoyaman.github.io/earthnumber/index.html#light) | 同じ一筋の光を三つの道のりで比べる。等速再生と時間短縮を見分けられるようにする。 | 改修前 |
 | [展示22　一日の長さの変化](https://djnaoyaman.github.io/earthnumber/index.html#rotation) | 一日の長さの変化を、1秒の物差しと拡大窓で見せる。観測期間と長期平均を明記。 | 改修前 |
