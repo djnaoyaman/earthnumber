@@ -1,35 +1,36 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-
 const html = fs.readFileSync('index.html', 'utf8');
 const section = html.match(/<section[^>]*id="water">[\s\S]*?<\/section>/)[0];
-const app = fs.readFileSync('app.js', 'utf8');
-assert.doesNotMatch(fs.readFileSync('visual-review.js', 'utf8'), /waterDescriptions|waterText/, 'no secondary handler may override Water captions');
-const water = app.split('\n').find(line => line.startsWith('const waters='));
+const read = path => fs.readFileSync(path, 'utf8');
 const usgs = 'https://www.usgs.gov/media/files/all-water-earth-a-sphere-placed-over-a-dry-globe';
 assert.ok(section.includes(usgs));
-assert.match(section, /id="waterNum">1,385</);
-assert.match(section, /data-water="0" aria-pressed="true"/);
-assert.match(section, /data-water="1" aria-pressed="false"[^>]*><ruby>液体<rt>えきたい<\/rt><\/ruby>の淡水/);
-assert.match(section, /氷床<rt>ひょうしょう<\/rt><\/ruby>をふくむのは「すべての水」/);
 assert.doesNotMatch(section, /すべての淡水/);
-
-const dom = Object.fromEntries(['waterNum','waterSphereLabel','waterText','waterSphere'].map(key=>['#'+key,{style:{}}]));
-const buttons = [0,1,2].map(water=>({dataset:{water},classList:{toggle(){}},setAttribute(k,v){this[k]=v}}));
-vm.runInNewContext(water,{$$:()=>buttons,$:key=>dom[key]});
-for (const [i,diameter,label,caption] of [
-  [0,1385,'全水量',/氷/],
-  [1,272.8,'液体の淡水',/氷河や氷床はふくみません/],
-  [2,56.2,'湖と川の淡水',/氷や地下水を除いた/],
-  [0,1385,'全水量',/氷/],
-]) {
-  buttons[i].onclick();
-  assert.equal(dom['#waterNum'].textContent,diameter.toLocaleString('en-US'));
-  assert.equal(dom['#waterSphereLabel'].textContent,label);
-  assert.match(dom['#waterText'].innerHTML,caption);
-  assert.equal(dom['#waterSphere'].style.width,`calc(var(--earth-d)*${diameter/12742})`);
-  assert.deepEqual(buttons.map(b=>b['aria-pressed']),buttons.map((_,j)=>String(i===j)));
+assert.doesNotMatch(read('visual-review.js') + read('app.js'), /waterDescriptions|waterText|const waters=/, 'only one gallery caption handler');
+assert.match(section, /氷床<rt>ひょうしょう<\/rt><\/ruby>をふくむのは「すべての水」/);
+assert.match(section, /点線は、小さな球の場所/);
+const circles = [...section.matchAll(/<circle[^>]*data-diameter-km="([^"]+)"[^>]*r="([^"]+)"/g)].map(([, km,r]) => [+km,+r]);
+const [earth, ...spheres] = circles;
+assert.deepEqual(earth, [12742,153]);
+assert.deepEqual(spheres.map(([km])=>km),[1385,272.8,56.2]);
+for (const [km,r] of spheres) assert.ok(Math.abs(r/earth[1]-km/earth[0]) < 1e-10);
+const cards = [...section.matchAll(/<button[^>]*data-water="(\d)" data-caption="([^"]+)" aria-pressed="([^"]+)"[\s\S]*?data-diameter>([\d,.]+) <small>km<\/small>[\s\S]*?data-volume>([\d,]+) <small>km<sup>3<\/sup><\/small>/g)];
+assert.deepEqual(cards.map(([, , , ,d,v])=>[+d.replaceAll(',',''),+v.replaceAll(',','')]), [[1385,1386000000],[272.8,10633450],[56.2,93113]]);
+assert.deepEqual(cards.map(card => card[3]), ['true','false','false']);
+assert.match(cards[1][2], /氷河や氷床はふくみません/);
+assert.match(cards[2][2], /氷や地下水はふくみません/);
+const buttons = cards.map(([, water, caption, pressed]) => ({
+ dataset:{water,caption}, pressed, setAttribute(k,v){assert.equal(k,'aria-pressed');this.pressed=v;},
+ addEventListener(name,fn){ assert.equal(name,'click');this.click=fn;}
+}));
+const caption={textContent:cards[0][2]};
+const gallery={dataset:{waterActive:'0'},querySelectorAll:()=>buttons,querySelector:()=>caption};
+vm.runInNewContext(read('water-gallery.js'),{document:{querySelector:()=>gallery}});
+for (const i of [0,1,2,0]){
+ buttons[i].click();
+ assert.equal(gallery.dataset.waterActive,String(i));
+ assert.equal(caption.textContent,cards[i][2]);
+ assert.deepEqual(buttons.map(b=>b.pressed),buttons.map((_,j)=>String(i===j)));
 }
-
-console.log('PASS Water: exact USGS diagram link, initial state, liquid fresh water, all labels and scale ratios, pressed state');
+console.log('PASS Water: reported diameters/volumes, geometry ratios, no ice in liquid fresh water, source, selection and no backup runtime');

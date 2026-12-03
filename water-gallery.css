@@ -1,0 +1,44 @@
+/* Earth Number 07: actual diameters share a single geometric scale. */
+#water .water-gallery{--water-blue:#0033ad;--water-ink:#0a1f5c;--water-rule:#bfc8e0;--water-paper:#eef2fb;--water-soft:#d8e7fb;background:white;color:var(--water-ink);border-block:1px solid var(--water-rule);padding:clamp(12px,1.6vw,28px) 0;display:grid;gap:clamp(8px,1vw,16px);min-width:0}
+#water .water-gallery-head{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px 24px;align-items:end}
+#water .water-gallery-kicker{font-family:"Barlow Condensed",sans-serif;font-size:clamp(11px,1.2vw,17px);font-weight:600;letter-spacing:.16em;color:var(--water-blue);margin:0 0 4px}
+#water .water-gallery-head h2{max-width:none;margin:0;line-height:1.1;font-size:clamp(24px,3.8vw,62px);font-weight:550;letter-spacing:-.055em}
+#water .water-gallery-break{display:none}
+#water .water-gallery-head>p{margin:0;max-width:21em;font-size:clamp(11px,1.3vw,18px);line-height:1.6}
+#water .water-gallery-figure{margin:0;border:1px solid var(--water-rule);background:linear-gradient(180deg,#fff,var(--water-paper));text-align:center;padding:clamp(5px,1.5vw,20px) clamp(2px,1.2vw,18px) 8px}
+#water .water-gallery-drawing{width:100%;display:block;max-height:min(42vh,510px);min-height:104px}
+#water .water-gallery-figure figcaption{margin:4px 0 0;color:#38547c;line-height:1.45;font-size:clamp(10px,1.15vw,15px)}
+#water .water-axis{stroke:#b5c7e3;stroke-width:1.2}
+#water .water-earth-drawing{stroke:#6689c4;stroke-width:1;fill:none}
+#water .water-earth-outline{stroke:#3d68b2;stroke-width:1.5;fill:var(--water-soft)}
+#water .water-earth-drawing>path{fill:#638bcc;stroke:none;opacity:.56}
+#water .water-earth-size,#water .water-pointer-number{font:600 23px "Barlow Condensed",system-ui,sans-serif;fill:var(--water-blue);font-variant-numeric:tabular-nums}
+#water .water-pointer{stroke:#7592c2;stroke-width:1.4}
+#water .water-callout{fill:none;stroke:#7f99c4;stroke-width:1.2;stroke-dasharray:3 6}
+#water .water-globe{fill:url(#earthWaterGlint)}
+#water .water-gallery[data-water-active="0"] [data-water-sphere="0"] .water-callout,#water .water-gallery[data-water-active="1"] [data-water-sphere="1"] .water-callout,#water .water-gallery[data-water-active="2"] [data-water-sphere="2"] .water-callout{stroke:var(--water-blue);stroke-width:2.3}
+#water .water-gallery-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(3px,.8vw,12px)}
+#water .water-card{display:grid;justify-items:start;align-content:start;gap:3px;min-width:0;text-align:left;color:var(--water-ink);background:white;border:1px solid var(--water-rule);border-top:3px solid var(--water-rule);padding:clamp(4px,1.1vw,14px);font:inherit;line-height:1.2;cursor:pointer;border-radius:0}
+#water .water-card[aria-pressed=true]{border-top-color:var(--water-blue);background:var(--water-paper)}
+#water .water-card:focus-visible{outline:2px solid var(--water-blue);outline-offset:2px}
+#water .water-card-label{font-size:clamp(10px,1.55vw,20px);font-weight:600;overflow-wrap:anywhere}
+#water .water-card-label b{color:var(--water-blue);font-family:"Barlow Condensed",sans-serif;font-size:1.08em;margin-right:.18em}
+#water .water-card-scope{color:#38547c;font-size:clamp(9px,1.1vw,15px)}
+#water .water-card-metric{line-height:1.1;color:#38547c;font-size:clamp(8px,1.05vw,14px);display:flex;align-items:baseline;flex-wrap:wrap;gap:.2em .42em}
+#water .water-card-metric strong{font:600 clamp(14px,2.8vw,42px)/.98 "Barlow Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:-.035em;color:var(--water-blue);font-variant-numeric:tabular-nums;white-space:nowrap}
+#water .water-card-metric small{font-size:.54em;letter-spacing:0}
+#water .water-card-volume strong{font-size:clamp(11px,1.9vw,27px)}
+#water .water-gallery-caption{margin:0;color:#38547c;font-size:clamp(11px,1.3vw,18px);line-height:1.55;min-height:1.55em}
+@media(max-width:570px){
+  #water .water-gallery-head{grid-template-columns:minmax(0,1fr);gap:4px}
+  #water .water-gallery-head>p{max-width:none}
+}
+@media(max-width:365px){#water .water-card-metric>span{flex-basis:100%}}
+@media(orientation:portrait) and (min-width:900px) and (min-height:1400px){
+  #water .water-gallery-drawing{max-height:530px}
+}
+
+@media (min-width:900px) and (max-height:900px){
+  #water .water-gallery-drawing{max-height:37vh}
+  #water .water-card{padding-block:clamp(7px,.65vw,11px)}
+}
