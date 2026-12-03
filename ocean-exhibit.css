@@ -1,0 +1,27 @@
+/* Earth Number #34; no styles outside the exhibit. */
+#ocean-pressure{--oc-ink:#0A1F5C;--oc-blue:#0033AD;--oc-paper:#fff;--oc-pale:#EEF2FB;--oc-line:#BFC8E0}
+#ocean-pressure .oc-gallery{border-block:1px solid var(--oc-line);padding:clamp(14px,2.7vw,34px) 0;background:var(--oc-paper);color:var(--oc-ink);display:grid;gap:clamp(8px,1.3vw,18px)}
+#ocean-pressure .oc-gallery h2{font-size:clamp(22px,4vw,60px);line-height:1.16;font-weight:550;letter-spacing:-.045em;margin:0;max-width:none}
+#ocean-pressure .oc-title-tail{white-space:nowrap}
+#ocean-pressure .oc-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);border:1px solid var(--oc-line);background:var(--oc-pale);min-width:0}
+#ocean-pressure .oc-section{margin:0;min-width:0;display:grid;place-items:center;padding:clamp(4px,1.7vw,22px)}
+#ocean-pressure .oc-section svg{display:block;width:100%;height:clamp(123px,23vw,310px)}
+#ocean-pressure .oc-section figcaption{font-size:clamp(9px,1.2vw,15px);line-height:1.4;text-align:center;color:#38547c}
+#ocean-pressure .oc-balance{padding:clamp(7px,1.6vw,26px);background:white;border-left:1px solid var(--oc-line);display:flex;justify-content:center;flex-direction:column;min-width:0}
+#ocean-pressure .oc-type{font-size:clamp(10px,1.35vw,17px);line-height:1.35;margin:0}
+#ocean-pressure .oc-value{margin:.05em 0 .18em;color:var(--oc-blue);font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:clamp(28px,6.5vw,102px);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+#ocean-pressure .oc-value small{font-family:system-ui,sans-serif;font-size:.34em;margin-left:.17em;letter-spacing:0}
+#ocean-pressure .oc-terms{border-top:1px solid var(--oc-line);display:grid;gap:3px;padding-top:.4em;margin:0;font-size:clamp(10px,1.35vw,18px);line-height:1.4}
+#ocean-pressure .oc-terms div{display:flex;flex-wrap:wrap;gap:0 .6em;justify-content:space-between}
+#ocean-pressure .oc-terms dd{margin:0;font-weight:700;white-space:nowrap}
+#ocean-pressure .oc-control{margin:0}
+#ocean-pressure .oc-control label{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:clamp(11px,1.4vw,17px)}
+#ocean-pressure .oc-control output{color:var(--oc-blue);white-space:nowrap;font-weight:700}
+#ocean-pressure .oc-control input{display:block;width:100%;min-height:44px;margin:0;accent-color:var(--oc-blue);touch-action:pan-y}
+#ocean-pressure .oc-control input:focus-visible,#ocean-pressure button:focus-visible{outline:2px solid var(--oc-blue);outline-offset:3px}
+#ocean-pressure .oc-guidance{font-size:clamp(10px,1.3vw,16px);line-height:1.6;color:#38547c;margin:0}
+#ocean-pressure .oc-links{display:flex;gap:.5em 1.4em;flex-wrap:wrap;margin:.6em 0}
+#ocean-pressure .play-set{margin:12px 0}
+@media(max-width:600px){#ocean-pressure .oc-balance{padding-inline:7px}#ocean-pressure .oc-stage{grid-template-columns:minmax(0,1fr) minmax(0,.78fr)}}
+@media(max-width:360px){#ocean-pressure .oc-value{font-size:26px}#ocean-pressure .oc-terms dd{margin-top:1px}}
+@media(prefers-reduced-motion:reduce){#ocean-pressure *,#ocean-pressure *::before,#ocean-pressure *::after{animation:none!important;transition:none!important}}

@@ -20,8 +20,9 @@ const withoutReplacedRain = text => text
  .replace(/rain\.classList\.toggle\('paused',!playing\.rain\);/,'')
  .replace(/\/\/ A moon ruler,[^\n]*\nconst moon=q\('#moon-recession \.new-scene'\);[^\n]*\n/,'');
 assert.equal(fs.readFileSync('discoveries-review.js','utf8'),withoutReplacedRain(originalDiscoveries),'Unrelated pressure enhancements remain unchanged');
-const revisedExhibits=new Set(['distance','water','rain-volume','moon-recession']);
+const revisedExhibits=new Set(['distance','water','rain-volume','moon-recession','ocean-pressure']);
 require('./rain-volume.cjs');
+require('./ocean-pressure.cjs');
 const unchanged=sections=>sections.filter(section=>!revisedExhibits.has(section.match(/ id="([^"]+)"/)?.[1]));
 require('./orbit-distance.cjs');
 require('./water-clarity.cjs');
