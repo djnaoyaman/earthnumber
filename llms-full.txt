@@ -1,6 +1,6 @@
 # Earth Number
 
-全42展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
+全43展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
 
 カウンターは平均値や代表値から計算する模型で、実測の実況ではありません。学習レベルは内容の目安で、読解力の分類ではありません。
 
@@ -513,3 +513,6 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 42　月の一周と満ち欠け、なぜ2日ずれる？
 [展示を見る](https://djnaoyaman.github.io/earthnumber/moon-two-months.html)。恒星月は平均27.32166日、朔望月は平均29.53059日。月・太陽・遠くの星の向きを同じ図で動かし、約2日と5時間の差を見つける。 出典：NASAゴダード宇宙飛行センター『Eclipses and the Moon’s Orbit』§4.1–4.2。
+
+## 43　どうして太陽と月は、ほぼ同じ大きさに見える？
+[展示を見る](https://djnaoyaman.github.io/earthnumber/sun-moon-apparent-size.html)。太陽の見かけの直径は約31.97分角、月は約31.08分角。地球からの距離を動かし、同じ縮尺の円が重なる条件を見つける。 1分角は1度の60分の1。日食の予報ではありません。

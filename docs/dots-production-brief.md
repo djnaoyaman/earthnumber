@@ -161,9 +161,9 @@ Donutsへ。Earth Numberの総点検で見つかった不具合の修正、既�
 | 企画001　太陽と地球の直径比・体積比 | 直径比較と体積比較を切り替え、必要な地球の個数を示す | [公開済み](https://djnaoyaman.github.io/earthnumber/sun-earth-scale.html) |
 | 企画002　月と地球の直径・質量の比 | 同一縮尺の球と、質量を表すブロックを並べる | [公開済み](https://djnaoyaman.github.io/earthnumber/moon-earth-scale.html) |
 | 企画003　地球と月の距離を地球の直径で表す | 画面に地球を連続配置し、月までの空間をスクロールする | [公開済み](https://djnaoyaman.github.io/earthnumber/moon-earth-distance.html) |
-| 企画005　月の公転周期と地球の一日 | 二つの時計で周期を並べる | 調査前 |
-| 企画006　恒星月と朔望月の長さの違い | 太陽方向を固定した地球・月の配置で説明する | 調査前 |
-| 企画007　太陽・月の見かけの直径 | 距離と直径を動かし、視角が一致する条件を見る | 調査前 |
+| 企画005　月の公転周期と地球の一日 | 二つの時計で周期を並べる | [公開済み](https://djnaoyaman.github.io/earthnumber/moon-orbit-day.html) |
+| 企画006　恒星月と朔望月の長さの違い | 太陽方向を固定した地球・月の配置で説明する | [公開済み](https://djnaoyaman.github.io/earthnumber/moon-two-months.html) |
+| 企画007　太陽・月の見かけの直径 | 距離と直径を動かし、視角が一致する条件を見る | [公開済み](https://djnaoyaman.github.io/earthnumber/sun-moon-apparent-size.html) |
 | 企画008　緯度と季節で変わる昼の長さ | 地球上の位置を選び、明暗と日の出・日の入りを表示する | 調査前 |
 | 企画009　地軸の傾きと季節の日射分布 | 地軸を傾け、受ける光の面積と強度を比べる | 調査前 |
 | 企画010　地球の歳差運動の周期 | 長期の時間軸で自転軸が描く円を動かす | 調査前 |
