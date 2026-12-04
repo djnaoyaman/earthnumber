@@ -4,7 +4,8 @@
   if (window.EarthNumberInteractionEvents) return;
   window.EarthNumberInteractionEvents = true;
   const destination = 'G-BRYWJ6L872';
-  const exhibits = new Set(["distance","motion","atmosphere","inside","elements","time","water","cycles","light","stars","solar","lightning","quake","airmass","dna","mammals","species","humanmass","plastic","cloud","dust","rotation","seafloor","gold","ridge","plates","coreheat","fungus","ants","bacteria","minerals","moon-recession","rain-volume","ocean-pressure","altitude-pressure"]);
+  const exhibits = new Set(["distance","motion","atmosphere","inside","elements","time","water","cycles","light","stars","solar","lightning","quake","airmass","dna","mammals","species","humanmass","plastic","cloud","dust","rotation","seafloor","gold","ridge","plates","coreheat","fungus","ants","bacteria","minerals","moon-recession","rain-volume","ocean-pressure","altitude-pressure","sea-ice-land-ice"]);
+  const individual = Object.freeze({'altitude-pressure':'/earthnumber/altitude-pressure.html','sea-ice-land-ice':'/earthnumber/sea-ice-land-ice.html'});
   const discoveries = new Set(["moon-recession","rain-volume","ocean-pressure"]);
   const genres = new Set(["all","space","air","water","geology","matter","physics","life","environment"]);
   const interacted = new Set();
@@ -37,9 +38,9 @@
     if (link && !event.defaultPrevented) {
       try {
         const url = new URL(link.href, location.href);
-        const id = url.hash.slice(1) || (url.pathname === '/earthnumber/altitude-pressure.html' ? 'altitude-pressure' : '');
+        const id = url.hash.slice(1) || (Object.keys(individual).find(key => individual[key] === url.pathname) || '');
         const path = url.pathname === '/earthnumber/' ? '/earthnumber/index.html' : url.pathname;
-        const target = id === 'altitude-pressure' ? '/earthnumber/altitude-pressure.html' : discoveries.has(id) ? '/earthnumber/discoveries.html' : '/earthnumber/index.html';
+        const target = (Object.hasOwn(individual,id) ? individual[id] : discoveries.has(id) ? '/earthnumber/discoveries.html' : '/earthnumber/index.html');
         if (url.origin === location.origin && path === target && exhibits.has(id))
           emit('select_content', {content_type: 'exhibit', item_id: id});
       } catch (_) {}
@@ -64,6 +65,7 @@
     if (!event.isTrusted) return;
     const control = event.target;
     if (control.matches?.('input[type="range"]')) interaction(control, 'range');
+    else if (control.matches?.('input[type="radio"][name="medium"]') && control.closest('#sea-ice-land-ice')) interaction(control, 'radio');
     else if (control.matches?.('select')) interaction(control, 'select');
   });
 })();

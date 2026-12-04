@@ -99,7 +99,9 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 基本的知識 / 海洋・水循環 / 深さで変わる水圧 / https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 読みやすさ
-全35展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
+全36展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
 
 
 - 展示35 [高さと気圧](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html)：標準大気の海面と高度0〜10 kmの気圧を比較。
+
+- 展示36 [海氷と陸氷](https://djnaoyaman.github.io/earthnumber/sea-ice-land-ice.html)：水そうの同じ目盛りで、うく氷と陸の氷をとかす。
