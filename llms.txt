@@ -99,7 +99,7 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 基本的知識 / 海洋・水循環 / 深さで変わる水圧 / https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 読みやすさ
-全41展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
+全42展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
 
 
 - 展示35 [高さと気圧](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html)：標準大気の海面と高度0〜10 kmの気圧を比較。
@@ -115,3 +115,5 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 展示40 [月まで、地球を何個？](https://djnaoyaman.github.io/earthnumber/moon-earth-distance.html)：地球の中心から月の中心まで、約384,400 km。地球の直径をものさしにすると約30.17個分です。
 
 - 展示41 [月が一周する間、地球では何日？](https://djnaoyaman.github.io/earthnumber/moon-orbit-day.html)：月が遠くの星を基準に地球の周りを一周するまで、平均約27日と7時間43分。24時間時計を月の軌道と一緒に動かして比べる展示。
+
+- 展示42 [月の一周と満ち欠け、なぜ2日ずれる？](https://djnaoyaman.github.io/earthnumber/moon-two-months.html)：恒星月は平均27.32166日、朔望月は平均29.53059日。月・太陽・遠くの星の向きを同じ図で動かし、約2日と5時間の差を見つける。
