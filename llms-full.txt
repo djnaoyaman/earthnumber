@@ -1,6 +1,6 @@
 # Earth Number
 
-全51展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
+全52展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
 
 カウンターは平均値や代表値から計算する模型で、実測の実況ではありません。学習レベルは内容の目安で、読解力の分類ではありません。
 
@@ -533,3 +533,5 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 ## 展示50 [海の高さの基準は、どこでも同じ？](https://djnaoyaman.github.io/earthnumber/geoid-height.html)：東京付近では＋36.4 m、インド洋では−102.6 m。地球を表す楕円体と、平均海面に近い基準面の差を3地点で比べます。
 
 ## 展示51 [地球を離れるには、どれくらいの速さ？](https://djnaoyaman.github.io/earthnumber/earth-escape.html)：地表で約11.2 km/s。地球だけの重力を考え、同じ場所で速さや向きを変えたときの軌道を比べます。
+
+## 展示52 [同じ1 kgでも、重さは変わる？](https://djnaoyaman.github.io/earthnumber/normal-gravity.html)：赤道と北極で、同じ1 kgを引く力は約5.3 g相当違います。緯度と高さを切り替えて比べます。

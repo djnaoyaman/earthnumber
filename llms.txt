@@ -99,7 +99,7 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 基本的知識 / 海洋・水循環 / 深さで変わる水圧 / https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 読みやすさ
-全51展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
+全52展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
 
 
 - 展示35 [高さと気圧](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html)：標準大気の海面と高度0〜10 kmの気圧を比較。
@@ -135,3 +135,5 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 展示50 [海の高さの基準は、どこでも同じ？](https://djnaoyaman.github.io/earthnumber/geoid-height.html)：東京付近では＋36.4 m、インド洋では−102.6 m。地球を表す楕円体と、平均海面に近い基準面の差を3地点で比べます。
 
 - 展示51 [地球を離れるには、どれくらいの速さ？](https://djnaoyaman.github.io/earthnumber/earth-escape.html)：地表で約11.2 km/s。地球だけの重力を考え、同じ場所で速さや向きを変えたときの軌道を比べます。
+
+- 展示52 [同じ1 kgでも、重さは変わる？](https://djnaoyaman.github.io/earthnumber/normal-gravity.html)：赤道と北極で、同じ1 kgを引く力は約5.3 g相当違います。緯度と高さを切り替えて比べます。
