@@ -1,0 +1,31 @@
+import {earthDiameterKm,distanceKm,distanceInDiameters as final} from './moon-distance-model.mjs?v=distance40';
+const track=document.querySelector('#distance-track');
+const controls=document.querySelector('#travel-tools');
+const ratio=document.querySelector('#current-ratio'),km=document.querySelector('#current-km'),status=document.querySelector('#current-status');
+const fmt=new Intl.NumberFormat('ja-JP');
+const max=()=>track.scrollWidth-track.clientWidth;
+let snapped=null;
+const value=()=>snapped&&Math.abs(track.scrollLeft-snapped.x)<.1?snapped.n:max()>0?Math.max(0,Math.min(final,track.scrollLeft/max()*final)):0;
+let timer=0, frame=0;
+const classify=n=>n<=.002?'地球の中心':n>=final-.002?'月の中心':null;
+const update=()=>{
+ if(snapped&&Math.abs(track.scrollLeft-snapped.x)>=.1)snapped=null;
+ const n=value();const edge=classify(n);
+ ratio.value=ratio.textContent=n.toFixed(2);
+ km.value=km.textContent=fmt.format(edge==='月の中心'?distanceKm:Math.round(n*earthDiameterKm));
+ for(const [sel,stop] of [['start',n<=.002],['prev',n<=.002],['end',n>=final-.002],['next',n>=final-.002]]) controls.querySelector(`[data-move="${sel}"]`).setAttribute('aria-disabled',String(stop));
+};
+const to=n=>{ const z=Math.max(0,Math.min(final,n));track.scrollTo({left:max()*z/final,behavior:'instant'});snapped={n:z,x:track.scrollLeft};update();};
+const position=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(update);clearTimeout(timer);timer=setTimeout(()=>{const n=value();status.textContent=classify(n)??`地球の直径 ${n.toFixed(2)} 個分、${fmt.format(Math.round(n*earthDiameterKm))} キロメートル`;},160)};
+controls.hidden=false;controls.closest('.read-panel').hidden=false;track.closest('.walk').classList.add('ready');update();
+controls.addEventListener('click',e=>{const button=e.target.closest('[data-move]');if(!button||button.getAttribute('aria-disabled')==='true')return;
+ const n=value();
+ const t={start:0,prev:n-1,next:n+1,end:final};
+ to(t[button.dataset.move]);});
+track.addEventListener('scroll',position,{passive:true});
+track.addEventListener('keydown',e=>{
+ if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key)||e.altKey||e.metaKey||e.ctrlKey)return;
+ e.preventDefault();
+ const move={ArrowRight:'next',ArrowLeft:'prev',Home:'start',End:'end'}[e.key];
+ controls.querySelector(`[data-move="${move}"]`).click();});
+window.addEventListener('resize',()=>{if(snapped)to(snapped.n);position();},{passive:true});

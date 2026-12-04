@@ -1,6 +1,6 @@
 # Earth Number
 
-全39展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
+全40展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
 
 カウンターは平均値や代表値から計算する模型で、実測の実況ではありません。学習レベルは内容の目安で、読解力の分類ではありません。
 
@@ -504,3 +504,6 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 39　月は、地球の何％？
 [展示を見る](https://djnaoyaman.github.io/earthnumber/moon-earth-scale.html)。月と地球を比べる。地球を100とすると、月の直径は約27.27％、質量は約1.23％です。直径の円と質量の100枠は、別の尺度で比較。
+
+## 40　月まで、地球を何個？
+[展示を見る](https://djnaoyaman.github.io/earthnumber/moon-earth-distance.html)。地球の中心から月の中心まで、約384,400 km。地球の直径をものさしにすると約30.17個分です。中心間距離を、30個の円と残り約0.17個分の目盛りで比較。

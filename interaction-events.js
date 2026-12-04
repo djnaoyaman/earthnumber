@@ -4,8 +4,8 @@
   if (window.EarthNumberInteractionEvents) return;
   window.EarthNumberInteractionEvents = true;
   const destination = 'G-BRYWJ6L872';
-  const exhibits = new Set(["distance","motion","atmosphere","inside","elements","time","water","cycles","light","stars","solar","lightning","quake","airmass","dna","mammals","species","humanmass","plastic","cloud","dust","rotation","seafloor","gold","ridge","plates","coreheat","fungus","ants","bacteria","minerals","moon-recession","rain-volume","ocean-pressure","altitude-pressure","sea-ice-land-ice","crust-earth-elements","sun-earth-scale","moon-earth-scale"]);
-  const individual = Object.freeze({'altitude-pressure':'/earthnumber/altitude-pressure.html','sea-ice-land-ice':'/earthnumber/sea-ice-land-ice.html','crust-earth-elements':'/earthnumber/crust-earth-elements.html','sun-earth-scale':'/earthnumber/sun-earth-scale.html','moon-earth-scale':'/earthnumber/moon-earth-scale.html'});
+  const exhibits = new Set(["distance","motion","atmosphere","inside","elements","time","water","cycles","light","stars","solar","lightning","quake","airmass","dna","mammals","species","humanmass","plastic","cloud","dust","rotation","seafloor","gold","ridge","plates","coreheat","fungus","ants","bacteria","minerals","moon-recession","rain-volume","ocean-pressure","altitude-pressure","sea-ice-land-ice","crust-earth-elements","sun-earth-scale","moon-earth-scale","moon-earth-distance"]);
+  const individual = Object.freeze({'altitude-pressure':'/earthnumber/altitude-pressure.html','sea-ice-land-ice':'/earthnumber/sea-ice-land-ice.html','crust-earth-elements':'/earthnumber/crust-earth-elements.html','sun-earth-scale':'/earthnumber/sun-earth-scale.html','moon-earth-scale':'/earthnumber/moon-earth-scale.html','moon-earth-distance':'/earthnumber/moon-earth-distance.html'});
   const discoveries = new Set(["moon-recession","rain-volume","ocean-pressure"]);
   const genres = new Set(["all","space","air","water","geology","matter","physics","life","environment"]);
   const interacted = new Set();
@@ -23,8 +23,9 @@
     } catch (_) { /* A measurement must never interrupt an exhibit. */ }
   }
   function interaction(control, type) {
-    const id = control.closest('.exhibit[id]')?.id;
+    const id = control.closest('.exhibit[id], main#moon-earth-distance')?.id;
     if (!exhibits.has(id) || interacted.has(id) || control.disabled) return;
+    if (id === 'moon-earth-distance' && !control.matches('#distance-track, [data-move]')) return;
     interacted.add(id);
     emit('simulation_interact', {item_id: id, control_type: type});
   }
@@ -46,7 +47,7 @@
       } catch (_) {}
     }
     const button = event.target.closest?.('button');
-    if (!button || button.disabled) return;
+    if (!button || button.disabled || button.getAttribute("aria-disabled") === "true") return;
     if (button.closest('#catalogFilters')) {
       const type = button.dataset.level ? 'level' : button.dataset.genre ? 'genre' : null;
       const value = type && button.dataset[type];
@@ -61,6 +62,16 @@
     }
     interaction(button, 'button');
   });
+  function distanceInput(event) {
+    const el = event.target.closest?.('#moon-earth-distance #distance-track');
+    if (!event.isTrusted || !el) return;
+    if (event.type === 'keydown' && !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    if (event.type === 'wheel' && !(event.deltaX || (event.shiftKey && event.deltaY))) return;
+    interaction(el, event.type === 'keydown' ? 'keyboard' : 'scroll');
+  }
+  document.addEventListener('keydown', distanceInput, true);
+  document.addEventListener('wheel', distanceInput, {passive:true});
+  document.addEventListener('touchmove', distanceInput, {passive:true});
   document.addEventListener('change', event => {
     if (!event.isTrusted) return;
     const control = event.target;
