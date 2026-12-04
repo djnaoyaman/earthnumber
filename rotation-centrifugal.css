@@ -1,0 +1,35 @@
+.spin-scene{background:#f8faff;border:1px solid #a7bbf7}
+.spin-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:clamp(12px,3vw,40px)}
+.spin-figure svg{width:100%;height:auto;display:block}
+.spin-earth{fill:#e6edff;stroke:#0033ad;stroke-width:2}
+.spin-gridline{stroke:#829cd7;stroke-width:1}
+.spin-axis{stroke:#435b97;stroke-width:1.35;stroke-dasharray:5 4}
+.spin-latitude{stroke:#4a5e92;stroke-width:1.2}
+.spin-radius{stroke:#5574c1;stroke-width:1.4;stroke-dasharray:4 3}
+.spin-axis-arrow{stroke:#0033ad;stroke-width:3.4}
+.spin-up-arrow{stroke:#9f321f;stroke-width:2.6;stroke-dasharray:5 4}
+.spin-point{fill:white;stroke:#0033ad;stroke-width:2.5}
+.spin-center{fill:#0033ad}
+.spin-annotation{fill:#203f80;font:600 13px sans-serif}
+.spin-equator{font-size:12px}
+.spin-place{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.spin-place strong{color:#0033ad;font-size:2.7rem;line-height:1}
+.spin-place span,.spin-radius-number,.spin-comparison,.spin-numbers dt{font-size:.93rem;line-height:1.45;color:#203a76}
+.spin-radius-number{margin:.6rem 0 .8rem}
+.spin-numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0}
+.spin-numbers>div{border-top:1px solid #a7bbf7;padding:8px 1px;min-width:0}
+.spin-numbers dt{font-weight:650}.spin-numbers dd{margin:2px 0 0;color:#0033ad;font-variant-numeric:tabular-nums}
+.spin-numbers dd strong{font-size:clamp(1.1rem,3.4vw,2.1rem);white-space:nowrap}
+.spin-numbers dd span{white-space:nowrap}.spin-numbers div:nth-child(2) dd{color:#9f321f}
+.spin-key{display:inline-block;width:1.1em;margin-right:5px;vertical-align:middle;border-top:3px solid #0033ad}
+.spin-key-up{border-color:#9f321f;border-top-style:dashed}
+.spin-comparison{margin:.55em 0 0}.spin-comparison span{display:block}
+.spin-controls{margin-top:12px}.spin-controls fieldset{border:0;padding:0;margin:0;min-width:0}
+.spin-controls legend{font-weight:700;color:#203a76}.spin-controls .actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.spin-controls button{border:1px solid #0033ad;background:white;color:#0033ad;font-weight:700;min-height:44px;min-width:44px;border-radius:4px;padding:5px 9px;font:inherit;font-weight:700;cursor:pointer}
+.spin-controls button[aria-pressed="true"]{background:#0033ad;color:white}.spin-controls button:focus-visible{outline:3px solid #9f321f;outline-offset:2px}
+.spin-table summary{display:list-item;cursor:pointer;font-weight:700;min-height:44px;padding:8px 0}
+.spin-table table{border-collapse:collapse;width:100%;margin:.3rem 0 .9rem;font-size:clamp(.77rem,2.7vw,.95rem)}
+.spin-table td,.spin-table th{text-align:left;border-bottom:1px solid #bfccea;padding:.42em .24em;vertical-align:top;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.spin-grid{display:flex;flex-direction:column;gap:6px;align-items:stretch}.spin-figure svg{max-height:235px}.spin-place strong{font-size:2.1rem}.spin-reading{margin-top:0}}
+@media(max-width:380px){.spin-place{gap:4px 8px}.spin-numbers dt,.spin-comparison{font-size:.83rem}}
