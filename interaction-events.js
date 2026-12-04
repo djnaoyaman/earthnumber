@@ -4,8 +4,8 @@
   if (window.EarthNumberInteractionEvents) return;
   window.EarthNumberInteractionEvents = true;
   const destination = 'G-BRYWJ6L872';
-  const exhibits = new Set(["distance","motion","atmosphere","inside","elements","time","water","cycles","light","stars","solar","lightning","quake","airmass","dna","mammals","species","humanmass","plastic","cloud","dust","rotation","seafloor","gold","ridge","plates","coreheat","fungus","ants","bacteria","minerals","moon-recession","rain-volume","ocean-pressure","altitude-pressure","sea-ice-land-ice","crust-earth-elements","sun-earth-scale","moon-earth-scale","moon-earth-distance","moon-orbit-day","moon-two-months","sun-moon-apparent-size","daylight","irradiance","precession","surface-area","land-ocean-area"]);
-  const individual = Object.freeze({'altitude-pressure':'/earthnumber/altitude-pressure.html','sea-ice-land-ice':'/earthnumber/sea-ice-land-ice.html','crust-earth-elements':'/earthnumber/crust-earth-elements.html','sun-earth-scale':'/earthnumber/sun-earth-scale.html','moon-earth-scale':'/earthnumber/moon-earth-scale.html','moon-earth-distance':'/earthnumber/moon-earth-distance.html','moon-orbit-day':'/earthnumber/moon-orbit-day.html','moon-two-months':'/earthnumber/moon-two-months.html','sun-moon-apparent-size':'/earthnumber/sun-moon-apparent-size.html','daylight':'/earthnumber/daylight.html','irradiance':'/earthnumber/irradiance.html','precession':'/earthnumber/precession.html','surface-area':'/earthnumber/surface-area.html','land-ocean-area':'/earthnumber/land-ocean-area.html'});
+  const exhibits = new Set(["distance","motion","atmosphere","inside","elements","time","water","cycles","light","stars","solar","lightning","quake","airmass","dna","mammals","species","humanmass","plastic","cloud","dust","rotation","seafloor","gold","ridge","plates","coreheat","fungus","ants","bacteria","minerals","moon-recession","rain-volume","ocean-pressure","altitude-pressure","sea-ice-land-ice","crust-earth-elements","sun-earth-scale","moon-earth-scale","moon-earth-distance","moon-orbit-day","moon-two-months","sun-moon-apparent-size","daylight","irradiance","precession","surface-area","land-ocean-area","earth-flattening"]);
+  const individual = Object.freeze({'altitude-pressure':'/earthnumber/altitude-pressure.html','sea-ice-land-ice':'/earthnumber/sea-ice-land-ice.html','crust-earth-elements':'/earthnumber/crust-earth-elements.html','sun-earth-scale':'/earthnumber/sun-earth-scale.html','moon-earth-scale':'/earthnumber/moon-earth-scale.html','moon-earth-distance':'/earthnumber/moon-earth-distance.html','moon-orbit-day':'/earthnumber/moon-orbit-day.html','moon-two-months':'/earthnumber/moon-two-months.html','sun-moon-apparent-size':'/earthnumber/sun-moon-apparent-size.html','daylight':'/earthnumber/daylight.html','irradiance':'/earthnumber/irradiance.html','precession':'/earthnumber/precession.html','surface-area':'/earthnumber/surface-area.html','land-ocean-area':'/earthnumber/land-ocean-area.html','earth-flattening':'/earthnumber/earth-flattening.html'});
   const discoveries = new Set(["moon-recession","rain-volume","ocean-pressure"]);
   const genres = new Set(["all","space","air","water","geology","matter","physics","life","environment"]);
   const interacted = new Set();
@@ -23,7 +23,7 @@
     } catch (_) { /* A measurement must never interrupt an exhibit. */ }
   }
   function interaction(control, type, event) {
-    const id = control.closest('.exhibit[id], main#moon-earth-distance, main#moon-orbit-day, main#moon-two-months, main#sun-moon-apparent-size, main#daylight, main#irradiance, main#precession, main#surface-area, main#land-ocean-area')?.id;
+    const id = control.closest('.exhibit[id], main#moon-earth-distance, main#moon-orbit-day, main#moon-two-months, main#sun-moon-apparent-size, main#daylight, main#irradiance, main#precession, main#surface-area, main#land-ocean-area, main#earth-flattening')?.id;
     if (!exhibits.has(id) || interacted.has(id) || control.disabled) return;
     if (id === 'moon-orbit-day' && !control.matches('#time-slider, [data-set]')) return;
     if (id === 'moon-earth-distance' && !control.matches('#distance-track, [data-move]')) return;
@@ -34,6 +34,7 @@
     if (id === 'precession' && !control.matches('#year, [data-year]')) return;
     if (id === 'surface-area' && !control.matches('[data-zoom]')) return;
     if (id === 'land-ocean-area' && (!control.matches('[data-area-layout]') || !event?.earthNumberAreaChanged)) return;
+    if (id === 'earth-flattening' && (!control.matches('[data-flat]') || !event?.earthNumberFlatChanged)) return;
     interacted.add(id);
     emit('simulation_interact', {item_id: id, control_type: type});
   }

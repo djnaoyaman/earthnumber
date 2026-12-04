@@ -1,6 +1,6 @@
 # Earth Number
 
-全48展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
+全49展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
 
 カウンターは平均値や代表値から計算する模型で、実測の実況ではありません。学習レベルは内容の目安で、読解力の分類ではありません。
 
@@ -527,3 +527,5 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 ## 展示47 [地球の表面を、正方形にしたら？](https://djnaoyaman.github.io/earthnumber/surface-area.html)：地球の表面積は約5.10億 km²。同じ面積の正方形なら一辺約22,585 km。日本の面積を同じ縮尺の正方形にして見比べます。 日本は2024年10月1日時点で377,975.64 km²、地球表面の約0.0741%。
 
 ## 展示48 [地球の表面、海は何マス？](https://djnaoyaman.github.io/earthnumber/land-ocean-area.html)：地球の表面を同じ広さの100マスにすると、約71マスが海。並べ方を変えて、海と残りの面積を見比べよう。
+
+## 展示49 [地球は、どれだけつぶれている？](https://djnaoyaman.github.io/earthnumber/earth-flattening.html)：赤道と極までの半径の差は約21.4 km。ハーフマラソンとほぼ同じ差を、実際の比と30倍の図で見比べます。

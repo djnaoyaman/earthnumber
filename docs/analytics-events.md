@@ -31,3 +31,5 @@ Googleへの実送信を伴わない局所検証と、既存CIを使います。
 - 展示47 `surface-area`：比較窓の拡大率ボタンを本人が操作したとき、初回のみ `simulation_interact`。倍率の値は送信しない。
 
 - 展示48 `land-ocean-area`：並べ方のボタンで表示を変更したとき、初回のみ `simulation_interact`。並べ方の値は送信しない。
+
+- 展示49 `earth-flattening`：差の倍率を実際に切り替えたとき、初回のみ `simulation_interact`。倍率の値は送信しない。

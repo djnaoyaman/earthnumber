@@ -1,0 +1,15 @@
+#flat-controls[hidden]{display:none}
+#earth-flattening .screenreader{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+#earth-flattening .flat-scene{display:block;padding:clamp(13px,3vw,28px);min-height:0;background:#edf3ff}
+.flat-hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;align-items:end;margin-bottom:16px;color:#253f74}
+.flat-hero p{margin:0;font-size:clamp(.75rem,1.5vw,1.1rem)}
+.flat-hero strong{display:block;font-size:clamp(1.9rem,5.7vw,4rem);line-height:1.12;color:#0033ad;letter-spacing:-.055em;white-space:nowrap}.flat-hero small{font-size:.48em;letter-spacing:0}
+.flat-comparison{border:1px solid #aac0e6;background:#fff;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.flat-comparison section{min-width:0;text-align:center;padding:clamp(4px,1.2vw,14px)}.flat-comparison section+section{border-left:1px solid #aac0e6}
+.flat-comparison h2{margin:5px 0 0;color:#0033ad;font-size:clamp(.72rem,1.6vw,1.07rem);line-height:1.25;min-height:2.5em}
+.flat-comparison svg{display:block;margin:0 auto;width:min(100%,205px);height:auto}
+.flat-comparison p{font-size:clamp(.65rem,1.2vw,.88rem);color:#243b6d;margin:4px 0;line-height:1.4}
+.flat-circle{fill:none;stroke:#ba4711;stroke-width:2;stroke-dasharray:4 4}.flat-earth{fill:#e6efff;stroke:#0033ad;stroke-width:1.7}.flat-circle{position:relative}
+.flat-axes{fill:none;stroke:#6482ba;stroke-width:1;stroke-dasharray:4 3}.flat-marker{fill:none;stroke:#b44212;stroke-width:2.6}.flat-dot{fill:#0033ad}
+.flat-comparison svg text{font:700 14px system-ui,sans-serif;fill:#213865}
+#earth-flattening button:focus-visible,#earth-flattening a:focus-visible{outline:3px solid #0033ad;outline-offset:3px}
