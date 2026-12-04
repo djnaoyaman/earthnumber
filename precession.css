@@ -1,0 +1,25 @@
+#precession .precession-study{display:block;padding:clamp(12px,2.3vw,24px);min-height:0}
+.axis-readings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.axis-readings p{margin:0;display:flex;flex-direction:column;padding:8px 6px;border-bottom:1px solid #a8b9e3;color:#233b72}
+.axis-readings span{font-size:clamp(.66rem,1.5vw,.93rem);font-weight:650;line-height:1.25}
+.axis-readings strong,.axis-readings strong span{font-variant-numeric:tabular-nums;font-size:clamp(1.43rem,4.2vw,3.45rem);letter-spacing:-.05em;line-height:1.15;color:#0033ad}
+.axis-readings small{font-size:.45em;margin-left:3px}
+.axis-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid #b2c4e4;background:#fff;border-radius:3px;overflow:hidden}
+.axis-panels section{padding:clamp(5px,1.3vw,14px);}
+.axis-panels section+section{border-left:1px solid #b2c4e4}
+.axis-panels h2{margin:0;text-align:center;color:#0033ad;font-size:clamp(.78rem,1.6vw,1.05rem);line-height:1.25}
+.axis-panels svg{display:block;width:100%;max-height:185px;margin:auto}
+.axis-panels svg text{font:700 16px system-ui,sans-serif;fill:#18366c}
+.guide,.ticks,.crosshair,.progress{fill:none;stroke:#647ca7;stroke-width:1.4}
+.progress{stroke:#2458bd;stroke-width:4;stroke-linecap:round}
+.today,.point{fill:#0033ad}.future{fill:#c75b1e;stroke:#fff;stroke-width:1.2}
+.cone-fill{fill:#eef3ff;stroke:none}.cone-edge{fill:none;stroke:#8da7d4;stroke-width:1.4}
+.axis-center,.axis-now,.axis-next,.axis-arc{fill:none;stroke-linecap:round}
+.axis-center{stroke:#7790b8;stroke-width:1.4;stroke-dasharray:4 3}
+.axis-now{stroke:#2458bd;stroke-width:3}.axis-next{stroke:#c75b1e;stroke-width:3.5}.axis-arc{stroke:#804016;stroke-width:1.8}
+#precession .fig-note{margin:.65em 0 0;font-size:clamp(.71rem,1.5vw,.88rem);line-height:1.55}
+#precession-controls[hidden]{display:none}
+#precession-controls input:focus-visible,#precession button:focus-visible,#precession a:focus-visible{outline:3px solid #0033ad;outline-offset:3px}
+@media(max-width:510px){.axis-panels svg text{font-size:20px}.axis-panels section{padding-top:10px}.axis-readings p{padding-inline:2px}}
+
+.future.coincident{fill:none;stroke:#ab4e1c;stroke-width:2.5}

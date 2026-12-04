@@ -1,0 +1,37 @@
+import {axisAt,poleSeparation,YEAR_CYCLE,TILT} from './precession-model.mjs?v=precession46';
+const $=s=>document.querySelector(s);
+const control=$('#precession-controls'), range=$('#year'), f=new Intl.NumberFormat('ja-JP');
+const buttons=[...document.querySelectorAll('[data-year]')];
+const radians=x=>x*Math.PI/180;
+const point=(angle,len)=>[160+len*Math.sin(radians(angle)),137-len*Math.cos(radians(angle))];
+const xy=p=>p.map(x=>x.toFixed(3)).join(' ');
+function draw(n,announce=false){
+ const spin=axisAt(n), progress=n/YEAR_CYCLE, angle=poleSeparation(n), now=-TILT;
+ const θ=spin.phase*2*Math.PI, x=160-57*Math.sin(θ),y=84-57*Math.cos(θ);
+ const degrees=n===YEAR_CYCLE?360:spin.degrees;
+ const ds=Number(degrees.toFixed(1)).toLocaleString('ja-JP')+'°', sep=angle.toFixed(1)+'°';
+ $('#elapsed').textContent=f.format(n);$('#phase').textContent=ds;$('#separation').textContent=sep;
+ $('#year-reading').textContent=n===0?'今':f.format(n)+'年後';
+ range.setAttribute('aria-valuetext',n===0?'今':f.format(n)+'年後');
+ $('#dot').setAttribute('cx',x);$('#dot').setAttribute('cy',y);
+ $('#dot').classList.toggle('coincident',angle<.03);
+ $('#dot-label').setAttribute('x',x<150?x-12:x+11);
+ $('#dot-label').setAttribute('text-anchor',x<150?'end':'start');
+ $('#dot-label').setAttribute('y',y<50?y+21:y>125?Math.min(158,y+16):y-11);
+ $('#dot-label').style.visibility=angle<.03?'hidden':'visible';
+ $('#progress').setAttribute('stroke-dasharray',progress===1?'100 0':progress*100+' 100');
+ $('#progress').style.visibility=progress===0?'hidden':'visible';
+ $('#axis-next').setAttribute('d','M160 137L'+xy(point(now+angle,88)));
+ $('#axis-next').style.visibility=angle<.03?'hidden':'visible';
+ $('#axis-label').style.visibility=angle<.03?'hidden':'visible';
+ $('#axis-label').setAttribute('x',Math.max(135,point(now+angle,88)[0]+7));
+ $('#axis-arc').setAttribute('d','M'+xy(point(now,36))+' A36 36 0 0 1 '+xy(point(now+angle,36)));
+ $('#ring-svg').setAttribute('aria-label','輪を進んだ角度 '+ds);
+ $('#angle-svg').setAttribute('aria-label','現在の地軸との角度 '+sep);
+ for(const b of buttons)b.setAttribute('aria-pressed',String(+b.dataset.year===n));
+ if(announce)$('#axis-status').textContent=f.format(n)+'年後、輪は'+ds+'、現在の地軸との角度は'+sep+'。';
+}
+for(const b of buttons)b.addEventListener('click',()=>{range.value=b.dataset.year;draw(+range.value,true);});
+range.addEventListener('input',()=>draw(+range.value));
+range.addEventListener('change',()=>draw(+range.value,true));
+draw(+range.value);control.hidden=false;
