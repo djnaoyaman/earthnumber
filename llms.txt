@@ -137,3 +137,5 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 展示51 [地球を離れるには、どれくらいの速さ？](https://djnaoyaman.github.io/earthnumber/earth-escape.html)：地表で約11.2 km/s。地球だけの重力を考え、同じ場所で速さや向きを変えたときの軌道を比べます。
 
 - 展示52 [同じ1 kgでも、重さは変わる？](https://djnaoyaman.github.io/earthnumber/normal-gravity.html)：赤道と北極で、同じ1 kgを引く力は約5.3 g相当違います。緯度と高さを切り替えて比べます。
+
+- 展示57 [空気100マス、何でできている？](https://djnaoyaman.github.io/earthnumber/air-composition.html)：空気を100マスで表すと、乾いた空気のうち窒素は約78マス、酸素は約21マス。水蒸気を加えると、それぞれの割合と図が一緒に変わります。
