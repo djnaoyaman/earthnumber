@@ -99,7 +99,7 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 基本的知識 / 海洋・水循環 / 深さで変わる水圧 / https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 読みやすさ
-全44展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
+全45展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
 
 
 - 展示35 [高さと気圧](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html)：標準大気の海面と高度0〜10 kmの気圧を比較。
@@ -121,3 +121,5 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 展示43 [どうして太陽と月は、ほぼ同じ大きさに見える？](https://djnaoyaman.github.io/earthnumber/sun-moon-apparent-size.html)：太陽の見かけの直径は約31.97分角、月は約31.08分角。地球からの距離を動かし、同じ縮尺の円が重なる条件を見つける。
 
 - 展示44 [同じ場所なのに、昼は何時間ちがう？](https://djnaoyaman.github.io/earthnumber/daylight.html)：東京付近では、6月の昼は約14時間35分、12月は約9時間44分。緯度と季節を変えて、一日の明るい時間を同じ物差しで比べる展示。 時刻は太陽を基準にした現地の時刻で、時計の時刻や予報ではない。
+
+- 展示45 [同じ光なのに、なぜ冬は弱い？](https://djnaoyaman.github.io/earthnumber/irradiance.html)：東京付近の正午。同じ太さの光は6月に約1.02 m²、12月に約1.95 m²へ広がる。地軸の傾きと地面に当たる光を比べる展示。 真上からの直射を100%とすると6月97.7%、12月51.3%。一日の合計や気温ではない。
