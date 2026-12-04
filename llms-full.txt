@@ -1,6 +1,6 @@
 # Earth Number
 
-全37展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
+全38展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
 
 カウンターは平均値や代表値から計算する模型で、実測の実況ではありません。学習レベルは内容の目安で、読解力の分類ではありません。
 
@@ -498,3 +498,6 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 37　地殻と地球全体の元素
 [展示を見る](https://djnaoyaman.github.io/earthnumber/crust-earth-elements.html)。大陸の地殻と地球全体を同じ100 kg分で比べると、鉄は約5.2 kgと32.0 kg。酸素などの元素に切り替えられる。大陸地殻は海洋地殻を含まない。両方とも平均組成にもとづく質量換算。
+
+## 38　太陽は、地球のいくつ分？
+[展示を見る](https://djnaoyaman.github.io/earthnumber/sun-earth-scale.html)。太陽と地球を同じ縮尺で比べてみる。太陽の直径は地球の約109.2倍、体積は約130万倍です。平均半径から換算した直径と体積の比較。球を詰める個数ではない。
