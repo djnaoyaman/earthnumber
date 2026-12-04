@@ -99,7 +99,7 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 基本的知識 / 海洋・水循環 / 深さで変わる水圧 / https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 読みやすさ
-全40展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
+全41展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
 
 
 - 展示35 [高さと気圧](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html)：標準大気の海面と高度0〜10 kmの気圧を比較。
@@ -113,3 +113,5 @@ https://djnaoyaman.github.io/earthnumber/exhibits.html
 - 展示39 [月は、地球の何％？](https://djnaoyaman.github.io/earthnumber/moon-earth-scale.html)：月と地球を比べる。地球を100とすると、月の直径は約27.27％、質量は約1.23％です。
 
 - 展示40 [月まで、地球を何個？](https://djnaoyaman.github.io/earthnumber/moon-earth-distance.html)：地球の中心から月の中心まで、約384,400 km。地球の直径をものさしにすると約30.17個分です。
+
+- 展示41 [月が一周する間、地球では何日？](https://djnaoyaman.github.io/earthnumber/moon-orbit-day.html)：月が遠くの星を基準に地球の周りを一周するまで、平均約27日と7時間43分。24時間時計を月の軌道と一緒に動かして比べる展示。

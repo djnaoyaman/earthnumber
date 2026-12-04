@@ -1,6 +1,6 @@
 # Earth Number
 
-全40展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
+全41展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
 
 カウンターは平均値や代表値から計算する模型で、実測の実況ではありません。学習レベルは内容の目安で、読解力の分類ではありません。
 
@@ -507,3 +507,6 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 40　月まで、地球を何個？
 [展示を見る](https://djnaoyaman.github.io/earthnumber/moon-earth-distance.html)。地球の中心から月の中心まで、約384,400 km。地球の直径をものさしにすると約30.17個分です。中心間距離を、30個の円と残り約0.17個分の目盛りで比較。
+
+## 41　月が一周する間、地球では何日？
+[展示を見る](https://djnaoyaman.github.io/earthnumber/moon-orbit-day.html)。月が遠くの星を基準に地球の周りを一周するまで、平均約27日と7時間43分。24時間時計を月の軌道と一緒に動かして比べる展示。 満ち欠けの周期とは別。
