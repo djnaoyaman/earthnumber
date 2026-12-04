@@ -4,8 +4,8 @@
   if (window.EarthNumberInteractionEvents) return;
   window.EarthNumberInteractionEvents = true;
   const destination = 'G-BRYWJ6L872';
-  const exhibits = new Set(["distance","motion","atmosphere","inside","elements","time","water","cycles","light","stars","solar","lightning","quake","airmass","dna","mammals","species","humanmass","plastic","cloud","dust","rotation","seafloor","gold","ridge","plates","coreheat","fungus","ants","bacteria","minerals","moon-recession","rain-volume","ocean-pressure","altitude-pressure","sea-ice-land-ice","crust-earth-elements","sun-earth-scale"]);
-  const individual = Object.freeze({'altitude-pressure':'/earthnumber/altitude-pressure.html','sea-ice-land-ice':'/earthnumber/sea-ice-land-ice.html','crust-earth-elements':'/earthnumber/crust-earth-elements.html','sun-earth-scale':'/earthnumber/sun-earth-scale.html'});
+  const exhibits = new Set(["distance","motion","atmosphere","inside","elements","time","water","cycles","light","stars","solar","lightning","quake","airmass","dna","mammals","species","humanmass","plastic","cloud","dust","rotation","seafloor","gold","ridge","plates","coreheat","fungus","ants","bacteria","minerals","moon-recession","rain-volume","ocean-pressure","altitude-pressure","sea-ice-land-ice","crust-earth-elements","sun-earth-scale","moon-earth-scale"]);
+  const individual = Object.freeze({'altitude-pressure':'/earthnumber/altitude-pressure.html','sea-ice-land-ice':'/earthnumber/sea-ice-land-ice.html','crust-earth-elements':'/earthnumber/crust-earth-elements.html','sun-earth-scale':'/earthnumber/sun-earth-scale.html','moon-earth-scale':'/earthnumber/moon-earth-scale.html'});
   const discoveries = new Set(["moon-recession","rain-volume","ocean-pressure"]);
   const genres = new Set(["all","space","air","water","geology","matter","physics","life","environment"]);
   const interacted = new Set();
@@ -68,6 +68,7 @@
     else if (control.matches?.('input[type="radio"][name="medium"]') && control.closest('#sea-ice-land-ice')) interaction(control, 'radio');
     else if (control.matches?.('input[type="radio"][name="element"]') && control.closest('#crust-earth-elements')) interaction(control, 'radio');
     else if (control.matches?.('input[type="radio"][name="dimension"]') && control.closest('#sun-earth-scale')) interaction(control, 'radio');
+    else if (control.matches?.('input[type="radio"][name="dimension"]') && control.closest('#moon-earth-scale')) interaction(control, 'radio');
     else if (control.matches?.('select')) interaction(control, 'select');
   });
 })();

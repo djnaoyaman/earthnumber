@@ -1,6 +1,6 @@
 # Earth Number
 
-全38展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
+全39展示。小学4年生を目安に編集。ブラウザーで難しい言葉と単位にふりがなを表示。
 
 カウンターは平均値や代表値から計算する模型で、実測の実況ではありません。学習レベルは内容の目安で、読解力の分類ではありません。
 
@@ -501,3 +501,6 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 
 ## 38　太陽は、地球のいくつ分？
 [展示を見る](https://djnaoyaman.github.io/earthnumber/sun-earth-scale.html)。太陽と地球を同じ縮尺で比べてみる。太陽の直径は地球の約109.2倍、体積は約130万倍です。平均半径から換算した直径と体積の比較。球を詰める個数ではない。
+
+## 39　月は、地球の何％？
+[展示を見る](https://djnaoyaman.github.io/earthnumber/moon-earth-scale.html)。月と地球を比べる。地球を100とすると、月の直径は約27.27％、質量は約1.23％です。直径の円と質量の100枠は、別の尺度で比較。
