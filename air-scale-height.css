@@ -1,0 +1,17 @@
+.scale59.scene{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(.6rem,2vw,1.3rem);background:#edf3ff;border:1px solid #a4bafd;padding:clamp(.8rem,4vw,2.4rem)}
+.scale59 .scale-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(.6rem,3vw,2rem);align-items:end;color:#263e71}
+.scale59 .scale-head span,.scale59 .rung-label span{display:block;font-size:clamp(.8rem,2vw,1rem);font-weight:600}.scale59 .scale-head strong{font-size:clamp(1.35rem,4vw,3.2rem);color:#0033ad;white-space:nowrap}
+.scale59 .scale-head p,.scale59 figcaption{margin:0}
+.scale-rungs{display:grid;gap:clamp(.25rem,1vw,.55rem)}
+.scale59 .rung{display:grid;grid-template-columns:minmax(5.2rem,.28fr) minmax(0,1fr);min-width:0;gap:clamp(.3rem,2vw,1.25rem);align-items:center;border-left:4px solid #acbbe2;background:#f9fbff;padding:.28rem clamp(.45rem,3vw,1.15rem)}
+.scale59 .rung[data-selected="true"]{background:#fff;border-color:#0033ad;outline:1px solid #a4bafd}
+.scale59 .rung-label strong{color:#0033ad;font-size:clamp(1.3rem,3.5vw,2.2rem);font-variant-numeric:tabular-nums;white-space:nowrap}
+.scale59 .rung svg{display:block;width:100%;height:auto;max-height:101px;overflow:visible}
+.scale59 .rung svg .solid{fill:#0033ad}.scale59 .rung svg .ghost{fill:#cbdbf7}
+.scale59 .rung svg path{stroke-width:2.6;fill:none}.scale59 .rung svg .track{stroke:#c5d3ee}.scale59 .rung svg .measure{stroke:#0033ad}
+.scale59 .scale-note{margin:0;color:#14294f;min-height:2.8em}.scale59 .scale-note strong{color:#0033ad}
+.scale59 .scale-controls p{margin:0 0 .35rem}
+.scale59 .scale-controls button{min-height:44px;font-size:.95rem}
+.scale59 .scale-controls button[aria-pressed="true"]{background:#0033ad;color:white;border:1px solid #0033ad}
+.scale59 .scale-controls button:focus-visible{outline:2px solid #0033ad;outline-offset:3px}
+@media(max-width:440px){.scale59 .scale-head{align-items:start;grid-template-columns:1fr;gap:.4rem}.scale59 .scale-controls .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.scale59 .scale-note{min-height:4.3em}}
