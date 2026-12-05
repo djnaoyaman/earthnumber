@@ -1,0 +1,21 @@
+import{reference,mass,dots,bar}from'./air-density-model.mjs?v=density58';
+const form=document.querySelector('#density-inputs'), ns='http://www.w3.org/2000/svg';
+const state={t:-10,p:101.325}, base=mass(reference.t,reference.p);
+const showT=t=>(t<0?'−'+Math.abs(t):String(t))+' °C';
+const showP=p=>p+' kPa';
+const select=(s)=>document.querySelector(s);
+form.addEventListener('click',event=>{
+ const b=event.target.closest('button[data-density-axis]');if(!b)return;
+ const {densityAxis:axis,value}=b.dataset,v=Number(value);
+ if(v===state[axis]) return;
+ state[axis]=v;event.earthNumberAirMassChanged=true;
+ const m=mass(state.t,state.p),grams=Math.round((m-base)*1000);
+ select('#density-mass').textContent=m.toFixed(3);
+ select('#density-condition').textContent=showT(state.t)+' ／ '+showP(state.p);
+ select('#density-delta').textContent=grams===0?'基準と同じ':('基準より '+Math.abs(grams)+' g '+(grams>0?'多い':'少ない'));
+ select('#density-status').textContent=showT(state.t)+'、'+showP(state.p)+'で、空気1立方メートルの質量は '+m.toFixed(3)+' kg。'+select('#density-delta').textContent+'。';
+ select('#density-live-bar').setAttribute('width',bar(m).toFixed(3));
+ select('#density-live-dots').replaceChildren(...dots(m).map(([x,y])=>{const c=document.createElementNS(ns,'circle');c.setAttribute('cx',x.toFixed(2));c.setAttribute('cy',y.toFixed(2));c.setAttribute('r',1.65);return c;}));
+ for(const button of form.querySelectorAll('button[data-density-axis]')) button.setAttribute('aria-pressed',String(Number(button.dataset.value)===state[button.dataset.densityAxis]));
+});
+form.hidden=false;

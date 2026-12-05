@@ -537,3 +537,5 @@ URL https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
 ## 展示52 [同じ1 kgでも、重さは変わる？](https://djnaoyaman.github.io/earthnumber/normal-gravity.html)：赤道と北極で、同じ1 kgを引く力は約5.3 g相当違います。緯度と高さを切り替えて比べます。
 
 ## 展示57 [空気100マス、何でできている？](https://djnaoyaman.github.io/earthnumber/air-composition.html)：空気を100マスで表すと、乾いた空気のうち窒素は約78マス、酸素は約21マス。水蒸気を加えると、それぞれの割合と図が一緒に変わります。
+
+## 展示58 [空気１立方メートルの重さ](https://djnaoyaman.github.io/earthnumber/air-density.html)：同じ1 m³でも、乾いた空気の質量は温度と気圧で変わります。20 °Cでは約1.204 kg、−10 °Cでは約1.341 kg。二つの同じ大きさの空間と点の数で比べます。
