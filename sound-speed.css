@@ -18,3 +18,6 @@
 .ss-scale,.ss-row{width:min(100%,720px);margin-inline:auto}
 .ss-scale{padding-bottom:.35rem}
 .scene.ss figcaption{margin-top:.65rem}
+.ss-dist{border:0;display:flex;justify-content:center;gap:.3rem .8rem;padding:0;margin:0 auto .7rem;flex-wrap:wrap}
+.ss-dist legend{text-align:center;font-size:.83rem;margin-bottom:.2rem}
+.ss-dist label{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap;font-size:.88rem}
