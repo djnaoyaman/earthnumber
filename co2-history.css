@@ -1,0 +1,23 @@
+.co2-page{margin:0;background:#eef3ff;color:#152c57;font:16px/1.65 system-ui,sans-serif}
+.co2-page>header,.co2-page>footer{width:min(95%,1120px);padding:1.05rem 0;margin:auto;display:flex;gap:1.1rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#co2-history{max-width:860px;padding:clamp(1rem,3vw,2rem);margin:auto}
+.co2-intro small,.co2-intro h1{color:#0033ad}
+.co2-intro h1{font-size:clamp(1.55rem,5.9vw,3.2rem);line-height:1.1;margin:.35em 0}
+.co2-highlight{background:#0033ad;color:#fff;border-radius:.75rem;padding:.8rem 1rem 1rem;margin:1.2rem 0}
+.co2-highlight p{margin:0 0 .4rem;font-size:.85rem}
+.co2-highlight div{display:flex;justify-content:space-between;gap:.4rem;align-items:center;font-variant-numeric:tabular-nums}
+.co2-highlight b{font-size:clamp(1.4rem,5.5vw,3rem);display:block;line-height:1.08}
+.co2-highlight .unit{font-size:.83rem}
+.co2-highlight .arrow{margin:auto;font-size:1.45rem}
+.co2-compare fieldset{border:0;padding:0;margin:.65em 0}
+.co2-compare label{display:inline-flex;align-items:center;gap:.4em;margin:.25em .45em .25em 0;padding:.55em .65em;background:white;border:1px solid #819ac4;border-radius:7px}
+.co2-compare figure{margin:8px 0;padding:8px;border-radius:12px;background:white}
+.co2-compare svg{width:100%;display:block;font-size:19px;fill:#213b69}
+.co2-compare figcaption{font-size:.95em;margin:.3em .4em}
+.co2-compare output{font-size:clamp(1.1rem,4vw,1.55rem);font-weight:700;color:#0033ad}
+.co2-compare input{accent-color:#0033ad}
+.co2-compare input[type=range]{width:100%;margin:.5em 0}
+.co2-compare [hidden]{display:none!important}
+.co2-notes{margin:1.3rem 0}
+.co2-links{display:flex;flex-wrap:wrap;gap:.7rem 1.3rem;margin:1.5rem 0}
+.co2-page footer{font-size:.85rem}
