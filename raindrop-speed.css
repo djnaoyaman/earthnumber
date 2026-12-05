@@ -1,0 +1,16 @@
+.rs{background:linear-gradient(#edf5ff,#dceaff);color:#133f87}
+.rs-chart{display:block;width:min(100%,650px);height:auto;margin:0 auto;overflow:visible;font-family:system-ui,sans-serif}
+.rs-kicker{font-size:clamp(.8rem,2.4vw,1rem);font-weight:650;text-align:center;margin:0 0 1rem}
+.rs-grid path{stroke:#adc4e8;stroke-width:1}
+.rs-grid text{font-size:12px;fill:#315788}
+.rs-shape{fill:#78abed;stroke:#305f9d;stroke-width:1.2}
+.rs-trail{stroke:#427dcc;stroke-width:5;stroke-linecap:round}
+.rs-endpoint{fill:#143e85}
+.rs-diameter,.rs-value{text-anchor:middle;fill:#143e85;font-weight:650;font-size:13px}
+.rs-value{font-size:16px;paint-order:stroke;stroke:#e6f0ff;stroke-width:4px;stroke-linejoin:round}
+.rs-runner{fill:#143e85;opacity:0}
+.rs-controls{text-align:center;margin-top:.25rem}
+.rs-controls button{min-height:44px;border:1px solid #205393;background:#fff;color:#183e7e;border-radius:999px;padding:.45rem 1rem;font:inherit}
+.rs-status{font-size:.83rem;min-height:1.4em;margin:.25rem 0 0}
+.rs-table{border-collapse:collapse;width:min(100%,34rem);margin:1rem auto;text-align:center}
+.rs-table :is(td,th){border-bottom:1px solid #b4c9e7;padding:.45em .2em}
