@@ -1,0 +1,29 @@
+/* The outer shell matches 081. The instrument is the only dark surface. */
+.ph83-page{background:#edf4ff;color:#071f51}
+.ph83-page main{width:min(1050px,calc(100% - 32px));margin:auto}
+.ph83-hero{padding:clamp(24px,5vw,72px) 0 18px}
+.ph83-page .eyebrow{font-size:.76rem;letter-spacing:.12em;font-weight:800;color:#174585}
+.ph83-hero h1{font-size:clamp(2rem,5.5vw,4.1rem);line-height:1.12;margin:.26em 0;overflow-wrap:anywhere}
+.ph83-hero p{max-width:51rem;margin:.6em 0}
+.ph83-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,445px);grid-template-areas:"intro chart" "controls chart";gap:0 clamp(12px,3vw,44px);align-items:center;color:#eff7ff;background:radial-gradient(ellipse at 80% 25%,#143777 0,#071a4b 54%,#061437 100%);border-radius:24px;padding:clamp(16px,4vw,42px);box-shadow:0 16px 44px #08285c21}
+.ph-intro{grid-area:intro;align-self:end}.ph-figure{grid-area:chart}.ph-actions{grid-area:controls;align-self:start}
+.ph83-panel .eyebrow{color:#b5d9ff}
+.ph83-panel p{margin:0 0 .65em;line-height:1.65}
+.ph83-panel h2{color:#71e4ff;font-size:clamp(1.55rem,3.8vw,3.1rem);line-height:1.16;margin:.1em 0 .3em;letter-spacing:-.03em}
+
+.ph-figure{margin:0;min-width:0;font-variant-numeric:tabular-nums}
+.ph-boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(6px,2vw,16px)}
+.ph-box{border:1px solid #7899c7;background:#0c2658;border-radius:12px;padding:clamp(7px,2vw,14px);text-align:center}
+.ph-label{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;column-gap:3px;font-size:.74rem}
+.ph-label strong{color:#fff;font-size:1.15rem;white-space:nowrap}
+.ph-grid{display:block;width:100%;max-width:148px;margin:7px auto;color:#8eeaff}
+.ph-grid circle{fill:#294879}.ph-grid .is-on{fill:currentColor}.ph-box p{font-size:.81rem;margin:.25rem 0;color:#e0f1ff}
+.ph-figure figcaption,.ph-status{font-size:.82rem;line-height:1.45!important;color:#d6e7ff}.ph-figure figcaption{margin-top:7px}
+.ph-controls:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin:9px 0}
+.ph-controls button{font:inherit;font-weight:750;color:#e8f8ff;background:#102e65;border:1px solid #719ed7;border-radius:8px;min-height:44px;padding:.45rem .64rem;cursor:pointer}
+.ph-controls button[aria-pressed=true]{background:#d8f7ff;color:#09204c}.ph-controls button:focus-visible{outline:3px solid #ffe885;outline-offset:3px}
+.ph83-notes{background:#fff;padding:clamp(16px,4vw,34px);border:1px solid #becfe7;border-radius:18px;margin:20px 0;line-height:1.65}
+.ph83-notes details{margin:16px 0;padding:12px 0}
+.ph83-notes nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:1em 0}
+@media(max-width:650px){.ph83-panel{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "chart" "controls";row-gap:6px}.ph-grid{max-width:112px}}
+@media(max-width:360px){.ph83-panel h2{font-size:1.4rem}.ph-grid{max-width:96px}}

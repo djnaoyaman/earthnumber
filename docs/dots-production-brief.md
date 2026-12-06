@@ -225,7 +225,7 @@ Donutsへ。Earth Numberの総点検で見つかった不具合の修正、既�
 | 企画047　潮位差と月・太陽・海岸地形 | 東京の潮位予測の日内差を共通目盛りで比べ、天体配置の模式図と分ける | 気象庁・NOAA照合（2026-12-06 JST）／[展示80](https://djnaoyaman.github.io/earthnumber/tidal-range.html) |
 | 企画048　海洋の大循環にかかる時間 | OCIM2で推定した海面近くの層との最後の接触からの平均年数を比較 | DeVries・Holzer 2019（3.3節・図5）／[展示81](https://djnaoyaman.github.io/earthnumber/deep-ocean-age.html) |
 | 企画049　塩分と海水の凍結温度 | 4つの塩分の凍結温度を同じ軸で表示し、水温を切り替える | TEOS-10・気象庁照合（2026-12-06 JST）／[展示82](https://djnaoyaman.github.io/earthnumber/sea-water-freezing.html) |
-| 企画050　pHと水素イオン濃度の対数関係 | pHを一段動かしたときの濃度比を示す | 調査前 |
+| 企画050　pHと水素イオン活量の対数関係 | pH 7を基準に pH 6/7/8 の活量比を点の数で比較 | IUPAC・USGS照合（2026-12-06 JST）／[展示83](https://djnaoyaman.github.io/earthnumber/ph-hydrogen-ion.html) |
 
 ### 7．淡水・氷・水の性質（9案）
 
