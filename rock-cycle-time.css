@@ -1,0 +1,17 @@
+.time94-panel{grid-template-columns:minmax(0,.76fr) minmax(0,1.48fr);align-items:center}
+.time94-figure{min-width:0;margin:0}.time94-figure figcaption,.time-scale-label{font-size:.8rem;color:#d9e8ff;margin:0}.time-scale-label{margin-bottom:.45rem}
+.time-axis,.time-track{position:relative;margin-inline:6px}.time-axis{margin-inline:calc(6px + .4rem);height:1.4rem;margin-bottom:.2rem;font-size:.72rem;color:#dceaff}
+.time-axis span{position:absolute;left:var(--x);transform:translateX(-50%);white-space:nowrap}
+.time-row{--mark:#b9d7ff;margin-top:.72rem;padding:.35rem .4rem .55rem;border-radius:6px;outline:1px solid transparent;outline-offset:1px}
+.time-row[data-case=lava]{--mark:#ffbb91}.time-row[data-case=garnet]{--mark:#ff9fb7}.time-row[data-case=canyon]{--mark:#ffe28c}.time-row[data-case=zircon]{--mark:#a6ebff}
+.time-row.is-current{outline-color:var(--mark);background:#ffffff10}
+.time-row-label{display:flex;align-items:baseline;justify-content:space-between;gap:.25rem .7rem;flex-wrap:wrap;margin-bottom:.42rem}.time-row-label h3{font-size:clamp(.84rem,1.5vw,1.06rem);margin:0}
+.time-row-label h3 span{display:inline-block;color:var(--mark);margin-right:.65em;font-size:.78em}.time-row-label b{font-size:clamp(.88rem,1.7vw,1.1rem);color:var(--mark);font-variant-numeric:tabular-nums}
+.time-track{height:12px;border-bottom:1px solid #aecfff;background:repeating-linear-gradient(90deg,#c0dcff73 0 1px,transparent 1px calc(100% / 11));box-shadow:1px 0 #c0dcff73}
+.time-range,.time-point{position:absolute;display:block;background:var(--mark)}.time-range{left:var(--lo);width:var(--span);height:8px;bottom:1px;min-width:1px}
+.time-point{left:var(--x);height:8px;width:8px;bottom:1px;transform:translateX(-50%) rotate(45deg);outline:1px solid #061c52}
+.time-row[data-case=zircon] .time-point{background:#052c73;border:2px solid var(--mark);width:10px;height:10px}
+.time94-figure figcaption{margin-top:.75rem}#time-focus{font-size:.92rem;margin-top:.9rem}
+.time94-sources dt{font-weight:750;margin-top:.8em}.time94-sources dd{margin:0 0 .6em}
+.time94 .rd-hero h1 span{display:inline-block;white-space:nowrap}
+@media(max-width:699px){.time94-panel{grid-template-columns:minmax(0,1fr)}.time-row{margin-top:.53rem}}
