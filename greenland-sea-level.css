@@ -1,0 +1,17 @@
+/* Earth Number #89: shared outer shell; one calibrated water column. */
+.green89 .rd-hero h1{overflow-wrap:normal}.green89 .rd-hero h1 span{display:inline-block}
+.green89 .rd-panel{grid-template-columns:minmax(0,.82fr) minmax(0,1.38fr)}
+.green89-vessel{margin:0;min-width:0}
+.green89-aquarium{position:relative;display:grid;min-height:clamp(190px,23vw,272px);isolation:isolate;min-width:0}
+.green89-chart{position:absolute;inset:1rem 0 .8rem;display:grid;grid-template-columns:2.55rem minmax(0,1fr);gap:.4rem;z-index:-1}
+.green89-axis{display:flex;justify-content:space-between;flex-direction:column;text-align:right;font-variant-numeric:tabular-nums;font-size:.72rem;line-height:1;color:#d1e8ff}
+.green89-plot{margin:0 1px;position:relative;overflow:hidden;border-block:1px solid #b2c7f45e;background:repeating-linear-gradient(to top,transparent 0 calc(25% - 1px),#b3cbff2a calc(25% - 1px) 25%)}
+.green89-water{position:absolute;bottom:0;left:0;right:0;height:var(--green-rise);background:repeating-linear-gradient(161deg,transparent 0 12px,#b0e3ff11 12px 13px),linear-gradient(178deg,#2176a7a0,#0b3d6ed6 72%,#092752);border-top:2px solid #a2f3ff;box-shadow:0 -3px 22px #75e8ff70}
+.green89-line{position:absolute;top:-1px;left:0;right:0;height:1px;background:#e1fdff}
+.green89-base{display:none}
+.green89-reading{margin:auto;transform:translateX(1.25rem);padding:.5rem .8rem;display:flex;flex-direction:column;align-items:center;line-height:1.2;color:#eff9ff;text-shadow:0 1px 3px #061733,0 0 15px #022244;font-weight:700}
+.green89-reading strong{font-size:clamp(2.1rem,6.6vw,5rem);font-variant-numeric:tabular-nums;letter-spacing:-.05em;margin:.06em 0;line-height:1.04}
+.green89-reading span{font-size:clamp(.72rem,1.5vw,.92rem)}.green89-vessel figcaption{font-size:.84rem;color:#c7dbf9;margin-top:.45rem}
+.green89 .rd-notes th,.green89 .rd-notes td{overflow-wrap:anywhere}
+@media(max-width:699px){.green89 .rd-panel{grid-template-columns:minmax(0,1fr)}}
+.green89 [data-green-controls][hidden]+.rd-note{display:none}
