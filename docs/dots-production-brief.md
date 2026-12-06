@@ -235,7 +235,7 @@ Donutsへ。Earth Numberの総点検で見つかった不具合の修正、既�
 | 企画052　河川の流量 | 河口4地点の長期平均を同じ線形目盛りで時間比較 | Kernほか表1／HydroRIVERSを照合（2026-12-06 JST）／[展示85](https://djnaoyaman.github.io/earthnumber/river-discharge.html) |
 | 企画053　世界の蒸発・降水・流出の年間量 | 陸・海・大気の年平均フローを同じ目盛りで比較 | Rodellほか第5節a・図2を照合（2026-12-06 JST）／[展示86](https://djnaoyaman.github.io/earthnumber/annual-water-cycle.html) |
 | 企画054　湖の面積・深さ・体積 | 面積だけの印象と実際の水量を比較する | EPA上段表・ILEC C節を照合（2026-12-06 JST）／[展示87](https://djnaoyaman.github.io/earthnumber/lake-size-and-volume.html) |
-| 企画055　南極氷床の厚さ | 地形断面と都市の高さを同一縮尺で並べる | 調査前 |
+| 企画055　南極氷床の厚さ | 氷厚とタワーの高さを同じ縦縮尺で比較する | Bedmap3 Table 5と東京スカイツリー公式スペック（2026-12-07 JST）／[展示88](https://djnaoyaman.github.io/earthnumber/antarctic-ice-thickness.html) |
 | 企画056　グリーンランド氷床の海水面相当量 | 全融解という仮定の海水面換算を表示する | 調査前 |
 | 企画058　雪面の反射率と積雪の変化 | 雪の有無で吸収するエネルギーを比較する | 調査前 |
 | 企画059　水の融解熱・蒸発熱 | 同じエネルギーで変えられる温度と相を比較する | 調査前 |

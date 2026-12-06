@@ -1,0 +1,20 @@
+/* Earth Number #88: same light shell, dark figure only. */
+.ice88 .rd-hero h1 span{display:inline-block;white-space:nowrap}
+.ice88 .rd-hero h1{overflow-wrap:normal}
+.ice88 .rd-panel{grid-template-columns:minmax(0,.74fr) minmax(0,1.5fr)}
+.ice88-figure{margin:0;min-width:0}
+.ice88-grid{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:clamp(4px,1vw,11px);align-items:end}
+.ice88-axis,.ice88-plot{height:clamp(150px,24vw,272px)}
+.ice88-axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right;font-size:clamp(.64rem,1.2vw,.8rem);color:#d7e9ff;font-variant-numeric:tabular-nums}
+.ice88-series{display:grid;grid-template-rows:1fr auto;align-self:stretch;min-width:0}
+.ice88-plot{position:relative;background:repeating-linear-gradient(to top,#afcfff32 0 1px,transparent 1px 20%);border-top:1px solid #afcfff32}
+.ice88-shape{position:absolute;bottom:0;left:12%;width:76%;height:var(--ice-pct);background:repeating-linear-gradient(173deg,transparent 0 8px,#fff2 8px 9px),linear-gradient(#b5f5ff,#306cb6);border-radius:4px 4px 0 0}
+.ice88-series:nth-child(2) .ice88-shape{background:#ffd597;clip-path:polygon(47% 0,53% 0,53% 23%,60% 36%,58% 49%,64% 57%,63% 68%,76% 100%,24% 100%,37% 68%,36% 57%,42% 49%,40% 36%,47% 23%)}
+.ice88-series:last-child .ice88-shape{background:repeating-linear-gradient(170deg,transparent 0 8px,#fff3 8px 9px),linear-gradient(#d9f8ff,#4f88d4)}
+.ice88-readings{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:clamp(4px,1vw,11px);text-align:center}
+.ice88-readings div{min-width:0;line-height:1.24;font-size:clamp(.68rem,1.3vw,.9rem);color:#d9ecff}
+.ice88-readings strong{display:block;color:white;font-variant-numeric:tabular-nums;font-size:clamp(.78rem,1.75vw,1.24rem);white-space:nowrap}
+.ice88-readings small{font-size:.7em}.ice88-figure figcaption{margin-top:.7rem;color:#c7dbf9;font-size:.84rem}
+.ice88-wrap{min-width:0}
+.ice88 .rd-notes th,.ice88 .rd-notes td{overflow-wrap:anywhere}
+@media(max-width:699px){.ice88 .rd-panel{grid-template-columns:minmax(0,1fr)}.ice88-readings>span{width:2rem}}
