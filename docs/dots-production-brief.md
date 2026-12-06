@@ -237,7 +237,7 @@ Donutsへ。Earth Numberの総点検で見つかった不具合の修正、既�
 | 企画054　湖の面積・深さ・体積 | 面積だけの印象と実際の水量を比較する | EPA上段表・ILEC C節を照合（2026-12-06 JST）／[展示87](https://djnaoyaman.github.io/earthnumber/lake-size-and-volume.html) |
 | 企画055　南極氷床の厚さ | 氷厚とタワーの高さを同じ縦縮尺で比較する | Bedmap3 Table 5と東京スカイツリー公式スペック（2026-12-07 JST）／[展示88](https://djnaoyaman.github.io/earthnumber/antarctic-ice-thickness.html) |
 | 企画056　グリーンランド氷床の海水面相当量 | 全融解の換算7.42 m、1992〜2020年の寄与13.5 mmを別縮尺で表示 | BedMachine v3・IPCC AR6 WGI第9章（2026-12-07 JST）／[展示89](https://djnaoyaman.github.io/earthnumber/greenland-sea-level.html) |
-| 企画058　雪面の反射率と積雪の変化 | 雪の有無で吸収するエネルギーを比較する | 調査前 |
+| 企画058　雪面の反射率と積雪の変化 | 新雪90%・古い雪50%の例で、反射と雪に入る分を10マスで比較 | Abolafia-Rosenzweigほか（2022）第1節・NASA Snow（2026-12-07 JST）／[展示90](https://djnaoyaman.github.io/earthnumber/aging-snow-albedo.html) |
 | 企画059　水の融解熱・蒸発熱 | 同じエネルギーで変えられる温度と相を比較する | 調査前 |
 | 企画060　水の温度と密度 | 冷える水と凍る水の体積を温度軸で示す | 調査前 |
 
