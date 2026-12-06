@@ -208,7 +208,7 @@ Donutsへ。Earth Numberの総点検で見つかった不具合の修正、既�
 | 企画036　地質時代の酸素濃度の推定 | 年代と推定幅を帯で示す。直接測定と区別する | 数値・操作・6画面幅を検証済み（2026-12-06 JST）／[ 展示70 ](https://djnaoyaman.github.io/earthnumber/oxygen-history.html) |
 | 企画037　オゾン全量とドブソン単位 | 集めた場合の層の厚さへ換算する | 数値・操作・6画面幅を検証済み（2026-12-06 JST）／[ 展示71 ](https://djnaoyaman.github.io/earthnumber/ozone-column.html) |
 | 企画038　メタンなどの大気中寿命 | 同じ放出を仮定し、時間とともに残る割合を示す | 数値・操作・6画面幅を確認（2026-12-06 JST）／[ 展示72 ](https://djnaoyaman.github.io/earthnumber/gas-pulse.html) |
-| 企画039　世界平均気温と基準期間からの差 | 気候平均と年々の変動を別の線で表示する | 調査前 |
+| 企画039　世界平均気温と基準期間からの差 | 気候平均と年々の変動を別の線で表示する | 数値・操作・6画面幅を検証（2026-12-06 JST）／[ 展示73 ](https://djnaoyaman.github.io/earthnumber/temperature-baseline.html) |
 | 企画040　地球に蓄えられる熱の分配 | 海洋・陸・大気・氷の熱量変化を比較する | 調査前 |
 
 ### 6．海の物理・化学（9案）
