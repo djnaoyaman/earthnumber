@@ -1,0 +1,36 @@
+/* The outer shell matches 081. The instrument is the only dark surface. */
+.ice82-page{background:#edf4ff;color:#071f51}
+.ice82-page main{width:min(1050px,calc(100% - 32px));margin:auto}
+.ice82-hero{padding:clamp(24px,5vw,72px) 0 18px}
+.ice82-page .eyebrow{font-size:.76rem;letter-spacing:.12em;font-weight:800;color:#174585}
+.ice82-hero h1{font-size:clamp(2rem,5.5vw,4.1rem);line-height:1.12;margin:.26em 0;overflow-wrap:anywhere}
+.ice82-hero p{max-width:51rem;margin:.6em 0}
+.ice82-panel{--water-temp:50%;display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,445px);grid-template-areas:"intro chart" "controls chart";gap:0 clamp(12px,3vw,44px);align-items:center;color:#eff7ff;background:radial-gradient(ellipse at 80% 25%,#143777 0,#071a4b 54%,#061437 100%);border-radius:24px;padding:clamp(16px,4vw,42px);box-shadow:0 16px 44px #08285c21}
+.ice-intro{grid-area:intro;align-self:end}.ice-chart{grid-area:chart}.ice-actions{grid-area:controls;align-self:start}
+.ice82-panel .eyebrow{color:#b5d9ff}
+.ice82-panel p{margin:0 0 .65em;line-height:1.65}
+.ice82-panel h2{color:#71e4ff;font-size:clamp(1.55rem,3.8vw,3.1rem);line-height:1.16;margin:.1em 0 .3em;letter-spacing:-.03em}
+.ice-chart{margin:0;min-width:0;font-variant-numeric:tabular-nums}
+.ice-chart ol{margin:0;padding:0;display:grid;gap:7px;list-style:none}
+.ice-row{background:#ffffff08;border-radius:8px;padding:4px 8px}
+.ice-values{display:flex;justify-content:space-between;align-items:baseline;gap:3px 6px;flex-wrap:wrap;font-size:.86rem}
+.ice-values strong{font-size:clamp(1.1rem,2.4vw,1.5rem);color:#fff;white-space:nowrap}
+.ice-values small{font-size:.72em;color:#d7e8ff;white-space:nowrap}
+.ice-track{height:13px;position:relative;background:#204477;border:1px solid #7798c1;border-radius:5px}
+.ice-mark{position:absolute;z-index:2;left:var(--mark);top:50%;width:10px;height:10px;transform:translate(-50%,-50%) rotate(45deg);background:#86eaff;border:1px solid #061437}
+.ice-line{position:absolute;left:var(--water-temp);top:-2px;bottom:-2px;width:2px;background:#fff;transform:translateX(-50%)}
+.ice-condition{font-size:.73rem;color:#cce2fb}
+.ice-row[data-ice="below"] .ice-condition{color:#a9f2ff;font-weight:750}
+.ice-axis{position:relative;margin:2px 8px 1px;height:1.1rem;font-size:.72rem;color:#dceafe}
+.ice-axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ice-chart figcaption,.ice-status{font-size:.82rem;line-height:1.55!important;color:#d6e7ff}
+.ice-controls:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ice-controls button{font:inherit;font-weight:750;color:#e8f8ff;background:#102e65;border:1px solid #719ed7;border-radius:8px;min-height:44px;padding:.45rem .62rem;cursor:pointer}
+.ice-controls button[aria-pressed=true]{background:#d8f7ff;color:#09204c}
+.ice-controls button:focus-visible{outline:3px solid #ffe885;outline-offset:3px}
+.ice82-notes{background:#fff;padding:clamp(16px,4vw,34px);border:1px solid #becfe7;border-radius:18px;margin:20px 0;line-height:1.65}
+.ice82-notes details{margin:16px 0;padding:12px 0}
+.ice82-notes nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:1em 0}
+@media(max-width:650px){.ice82-panel{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "chart" "controls";row-gap:6px}.ice-chart ol{gap:4px}.ice-row{padding:2px 7px}}
+@media(max-width:360px){.ice-values{font-size:.80rem}.ice-row{padding:2px 6px}.ice-row .ice-condition{display:block;line-height:1.25}.ice82-panel h2{font-size:1.4rem}}
+@media(max-width:360px){.ice82-panel{padding-block-start:12px;row-gap:3px}.ice-chart ol{gap:2px}.ice-chart figcaption{line-height:1.35!important}}
