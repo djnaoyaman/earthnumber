@@ -218,6 +218,7 @@ Donutsへ。Earth Numberの総点検で見つかった不具合の修正、既�
 | 企画042　塩分・水温・圧力と海水密度 | 水の塊の浮き沈みを、条件つきの模型で示す | TEOS-10で27状態を検証（2026-12-06 JST）／[ 展示75 ](https://djnaoyaman.github.io/earthnumber/sea-water-density.html) |
 | 企画043　海の平均水深 | 等面積の水柱の模型で海の体積÷海面積を示す | 2010年原著表1・共通縮尺（2026-12-06 JST）／[ 展示76 ](https://djnaoyaman.github.io/earthnumber/ocean-average-depth.html) |
 | 企画044　海水の総体積 | 海の体積を一辺約1,100 kmの立方体へ置き換える | 2010年原著表1・同一縮尺（2026-12-06 JST）／[ 展示77 ](https://djnaoyaman.github.io/earthnumber/ocean-volume-cube.html) |
+| 企画045　水深と津波の伝播速度 | 異なる一定水深で1分間に波が伝わる距離を比較 | 気象庁の長波近似。実際の避難・到達予測には使わない（2026-12-06 JST）／[ 展示78 ](https://djnaoyaman.github.io/earthnumber/tsunami-speed-depth.html) |
 | 企画045　水深と津波の伝播速度 | 深い海から浅い海へ進む速さの変化を示す | 調査前 |
 | 企画046　波の高さ・周期と波のエネルギー | 同じ高さでも周期で違うエネルギーを比較する | 調査前 |
 | 企画047　潮位差と月・太陽・海岸地形 | 天体配置による理想化模型と地点の観測を分ける | 調査前 |
