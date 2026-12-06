@@ -1,0 +1,21 @@
+.heat91 .rd-hero h1{overflow-wrap:normal}.heat91 .rd-hero h1 span{display:inline-block}
+.heat91 .rd-panel{grid-template-columns:minmax(0,.88fr) minmax(0,1.35fr)}
+.heat91-figure{margin:0;min-width:0}
+.heat91-figure .heat91-budget{font-size:.91rem;color:#dceaff;margin:0 0 .5rem}
+.heat91-budget strong{font-size:1.28em;color:#fff;font-variant-numeric:tabular-nums}
+.heat91-row{border-top:1px solid #82a5da70;padding:.57rem 0;min-width:0}
+.heat91-row h3{font-size:clamp(.95rem,2vw,1.32rem);margin:0;color:#f3f7ff}
+.heat91-row .heat91-label{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:baseline;gap:.05rem .6rem}
+.heat91-row .heat91-mass{white-space:nowrap;color:#e1f5ff;font-size:.94rem}
+.heat91-row .heat91-mass strong{font-size:clamp(1.22rem,2.6vw,1.95rem);font-variant-numeric:tabular-nums;letter-spacing:.02em;line-height:1.1}
+.heat91-phase{display:block;font-size:.77rem;color:#bfd5f6;margin-top:.02rem}
+.heat91-track{height:clamp(20px,3vw,35px);position:relative;margin:.36rem 0 .08rem;border-radius:.22rem;background:#13336e;overflow:hidden;box-shadow:inset 0 0 0 1px #8caadc77}
+.heat91-track::after{position:absolute;inset:0;content:"";pointer-events:none;background:repeating-linear-gradient(to right,transparent 0 calc(100% / 7 - 1px),#c3d7f5a3 calc(100% / 7 - 1px) calc(100% / 7))}
+.heat91-fill{display:block;height:100%;background:repeating-linear-gradient(153deg,#fff6 0 1px,transparent 1px 10px),linear-gradient(100deg,#61aad7,#c4f3ff);transition:width .25s ease}
+[data-heat91-row=warm] .heat91-fill{background:repeating-linear-gradient(0deg,#733b0950 0 1px,transparent 1px 7px),linear-gradient(100deg,#e5a451,#ffda96)}
+[data-heat91-row=steam] .heat91-fill{background:repeating-linear-gradient(76deg,#26397660 0 2px,transparent 2px 6px),#eef5ff}
+.heat91-figure figcaption{color:#c5d9f9;font-size:.82rem;margin-top:.2rem}
+.heat91 [data-heat91-controls][hidden]+.rd-note{display:none}
+.heat91 .rd-notes th,.heat91 .rd-notes td{padding-inline:clamp(.2rem,1vw,1rem);overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.heat91-fill{transition:none}}
+@media(max-width:699px){.heat91 .rd-panel{grid-template-columns:minmax(0,1fr)}}
