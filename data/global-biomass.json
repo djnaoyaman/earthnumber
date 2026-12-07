@@ -1,0 +1,58 @@
+{
+  "studyYear": 2018,
+  "checkedJst": "2026-12-08",
+  "unit": "Gt C",
+  "reportedTotal": 550,
+  "totalUncertaintyFactor": 1.7,
+  "fullAxis": 450,
+  "detailAxis": 15,
+  "groups": [
+    {
+      "id": "plants",
+      "name": "植物",
+      "carbonGtC": 450,
+      "uncertaintyFactor": 1.2
+    },
+    {
+      "id": "bacteria",
+      "name": "細菌",
+      "carbonGtC": 70,
+      "uncertaintyFactor": 10
+    },
+    {
+      "id": "fungi",
+      "name": "菌類",
+      "carbonGtC": 12,
+      "uncertaintyFactor": 3
+    },
+    {
+      "id": "archaea",
+      "name": "古細菌",
+      "carbonGtC": 7,
+      "uncertaintyFactor": 13
+    },
+    {
+      "id": "protists",
+      "name": "原生生物",
+      "carbonGtC": 4,
+      "uncertaintyFactor": 4
+    },
+    {
+      "id": "animals",
+      "name": "動物",
+      "carbonGtC": 2,
+      "uncertaintyFactor": 5
+    },
+    {
+      "id": "viruses",
+      "name": "ウイルス（参考）",
+      "carbonGtC": 0.2,
+      "uncertaintyFactor": 20,
+      "reference": true
+    }
+  ],
+  "citation": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6016768/#T1",
+    "https://doi.org/10.1073/pnas.1711842115"
+  ]
+}
