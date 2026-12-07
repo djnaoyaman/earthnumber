@@ -1,0 +1,25 @@
+.le105 [hidden]{display:none!important}
+.le105 .rd-panel{grid-template-areas:"intro figure" "controls figure";align-items:start;row-gap:8px}
+.le105 .rd-intro{grid-area:intro;min-width:0}
+.le105 .le-figure{grid-area:figure;min-width:0;margin:0;padding:10px;background:#edf6ff;border-radius:16px;color:#162e55}
+.le105 .le-controls{grid-area:controls;min-width:0}
+.le105 .le-figure canvas,.le105 .le-figure img{display:block;width:100%;height:auto;aspect-ratio:2/1;border:1px solid #bdd2e7;border-radius:7px}
+.le105 .le-figure figcaption{font-size:.78rem;line-height:1.55;margin-top:8px}
+.le105 .le-key{display:flex;gap:12px;flex-wrap:wrap;font-size:.77rem;margin-top:8px}
+.le105 .le-key b{display:inline-block;width:.8em;height:.8em;border-radius:1px;margin-right:.35em}
+.le105 .le-read{margin:.85rem 0;color:#edfbff;display:grid;gap:.15rem;font-variant-numeric:tabular-nums}
+.le105 .le-read strong{font-size:clamp(1.7rem,5vw,2.7rem);color:#a3edff;line-height:1.15}
+.le105 .le-meter{background:#52708b;height:6px;border-radius:8px;overflow:hidden}
+.le105 .le-meter span{height:100%;display:block;background:#a3edff}
+.le105 input[type=range]{margin:.15rem 0;width:100%;min-height:44px;display:block;accent-color:#a3edff}
+.le105 :where(input,button):focus-visible{outline:3px solid #8ee9ff;outline-offset:3px}
+.le105 .le-limits{display:flex;justify-content:space-between;font-size:.78rem;color:#def0ff}
+.le105 .rd-buttons{margin-top:7px}
+.le105 .le-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.83rem;font-variant-numeric:tabular-nums}
+.le105 .le-table :is(th,td){border-bottom:1px solid #c7d7e9;text-align:left;padding:.4rem .3rem}
+.le105 .le-table .is-current{background:#e4efff}
+.le105 .le-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.le105 .rd-hero h1{max-width:none;width:auto}
+.le105 .rd-hero h1 span{display:block}
+@media(max-width:699px){.le105 .rd-panel{grid-template-areas:"intro" "figure" "controls";gap:12px}}
+@media(max-width:415px){.le105 .rd-hero h1{font-size:clamp(1.6rem,7.5vw,2rem)}}
