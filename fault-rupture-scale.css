@@ -1,0 +1,28 @@
+.fr100 .fr-panel{align-items:start}
+.fr100 #fr-controls[hidden]{display:none}
+.fr100 .fr-range{width:100%;accent-color:#87e9ff;min-height:44px;display:block;margin:0}
+.fr100 .fr-limits{display:flex;justify-content:space-between;font-size:.75rem;color:#dbecff;margin-top:-.3rem}
+.fr100 .fr-mw{display:block;color:#9defff;font-size:clamp(1.85rem,4.5vw,3rem);font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.fr100 .fr-figure{min-width:0;margin:0;padding:14px 15px;border-radius:16px;background:#f0f6ff;color:#112957;border:1px solid #c6d5ed}
+.fr100 .fr-metric{margin:0 0 14px}
+.fr100 .fr-metric+.fr-metric{padding-top:12px;border-top:1px solid #b6cbed}
+.fr100 .fr-metric dt{font-weight:750;color:#153f80;font-size:.89rem}
+.fr100 .fr-metric dd{margin:0}
+.fr100 .fr-value{display:block;font-size:clamp(1.42rem,3.3vw,2rem);line-height:1.2;color:#102456;font-variant-numeric:tabular-nums}
+.fr100 .fr-caption{display:block;font-size:.78rem;color:#2b4773;margin:.35rem 0 .52rem}
+.fr100 .fr-axis{position:relative;isolation:isolate;height:17px;width:100%;border-radius:4px;background:repeating-linear-gradient(90deg,#9cb4d55c 0 1px,transparent 1px var(--fr-step)),#dce8fb;box-shadow:inset -1px 0 #9cb4d5,inset 1px 0 #9cb4d5}
+.fr100 .fr-fill,.fr100 .fr-band,.fr100 .fr-dot{position:absolute;display:block;top:0;bottom:0}
+.fr100 .fr-fill{left:0;width:var(--fr-mid);background:#3869bc99;border-radius:4px 0 0 4px}
+.fr100 .fr-band{left:var(--fr-lo);width:var(--fr-band);background:repeating-linear-gradient(135deg,#6b4da799 0 2px,#dfd7f0ce 2px 5px);border:1px solid #7257aa;border-radius:3px;min-width:1px}
+.fr100 .fr-dot{width:3px;left:var(--fr-mid);transform:translateX(-50%);background:#041d63;border-radius:2px}
+.fr100 .fr-axis-labels{display:flex;justify-content:space-between;font-size:.72rem;color:#344b70;font-variant-numeric:tabular-nums;margin-top:2px}
+.fr100 .fr-figure figcaption{font-size:.78rem;line-height:1.55;color:#294671}
+.fr100 .fr-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.fr100 .fr-table{width:100%;border-collapse:collapse;font-size:.87rem;margin:1rem 0}
+.fr100 .fr-table th,.fr100 .fr-table td{padding:.4rem .3rem;border-bottom:1px solid #c7d7e9;text-align:left;overflow-wrap:anywhere}
+.fr100 .fr-table td small{display:block}
+.fr100 .fr-table caption{text-align:left;font-weight:700}
+.fr100 input:focus-visible,.fr100 button:focus-visible{outline:3px solid #89e5ff;outline-offset:3px}
+.fr100 .rd-hero h1{max-width:none;width:auto;overflow-wrap:normal}
+.fr100 .rd-hero h1 span{display:inline-block;white-space:nowrap}
+@media(max-width:415px){.fr100 .rd-hero h1{font-size:clamp(1.48rem,7.65vw,2rem)}}
