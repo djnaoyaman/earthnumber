@@ -1,0 +1,9 @@
+.gg96-panel{grid-template-columns:minmax(0,.86fr) minmax(0,1.4fr);align-items:center}
+.gg-figure{margin:0;min-width:0}.gg-chart{width:100%;height:auto;max-height:290px;display:block;overflow:visible}
+.gg-label{fill:#dceaff;font:14px system-ui,sans-serif}.gg-grid{stroke:#99b7e16e;fill:none;stroke-width:1}.gg-depth{stroke:#fff;opacity:.72;stroke-dasharray:4 3}
+.gg-cool,.gg-warm{fill:none;stroke:#8ac6ff;stroke-width:4}.gg-warm{stroke:#ffce78}.gg-cool-dot,.gg-warm-dot{fill:#8ac6ff;stroke:#062344;stroke-width:2}.gg-warm-dot{fill:#ffce78}
+.gg-values{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;text-align:center;margin:.5rem 0}.gg-values span{display:block;font-size:.79rem;color:#dceaff;line-height:1.35}.gg-values strong{display:block;color:#a9d2ff;font:700 clamp(1.25rem,3.2vw,2rem)/1.25 system-ui,sans-serif}.gg-values div:nth-child(2) strong{color:#ffdc9e}
+.gg-figure figcaption{font-size:.8rem;color:#d9e8ff}.gg-table{margin:1em 0;width:100%;max-width:32rem;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}.gg-table caption,.gg-table th:first-child{text-align:left}.gg-table th,.gg-table td{padding:.45em .35em;border-bottom:1px solid #bcc9e0}
+#gg-status{font-size:.92rem;margin-top:.75rem}
+@media(max-width:699px){.gg96-panel{grid-template-columns:minmax(0,1fr)}}
+.gg96 .rd-hero h1 span{display:block}
