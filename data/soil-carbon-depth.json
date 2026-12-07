@@ -1,0 +1,34 @@
+{
+  "checked": "2026-12-07",
+  "areaM2": 1,
+  "survey": {
+    "source": "https://www.ffpri.go.jp/pubs/bulletin/425/documents/425-2.pdf",
+    "years": [
+      2006,
+      2010
+    ],
+    "ratioN": 667,
+    "meanRatio": 0.59,
+    "sdRatio": 0.31,
+    "topN": 2404,
+    "topKgM2": 6.94,
+    "deepN": 676,
+    "deepKgM2": 14.29
+  },
+  "hypotheticalLayers": [
+    {
+      "fromCm": 0,
+      "toCm": 30,
+      "carbonPct": 2,
+      "dryFineEarthKgM3": 1300,
+      "coarseVolumePct": 10
+    },
+    {
+      "fromCm": 30,
+      "toCm": 100,
+      "carbonPct": 0.5,
+      "dryFineEarthKgM3": 1450,
+      "coarseVolumePct": 25
+    }
+  ]
+}

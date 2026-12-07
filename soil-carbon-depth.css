@@ -1,0 +1,19 @@
+.sc107 [hidden]{display:none!important}
+.sc107 .rd-hero h1{max-width:none;width:auto}.sc107 .rd-hero h1 span{display:block}
+.sc107 .rd-panel{align-items:start}.sc107 .sc-model{margin-top:1.25rem;align-items:center}
+.sc107 .sc-sheet{min-width:0;margin:0;padding:clamp(.75rem,2vw,1.25rem);background:#f6f3eb;color:#21375e;border-radius:15px}
+.sc107 .sc-sheet h3{font-size:clamp(.95rem,2.2vw,1.14rem);margin:0}
+.sc107 .sc-sheet figcaption{margin-top:.8rem;font-size:.84rem;line-height:1.6}
+.sc107 .sc-bars p{display:flex;align-items:baseline;justify-content:space-between;margin:.55em 0 .2em;gap:.4em}
+.sc107 .sc-bars p strong{color:#0033ad;font-size:clamp(1.55rem,4vw,2.65rem);line-height:1.04}
+.sc107 .sc-bars p strong span{font-size:.63em;margin-left:.08em}
+.sc107 .sc-bar{height:2rem;background:#dcd6c6;border-radius:4px;overflow:hidden}
+.sc107 .sc-bar span{display:flex;align-items:center;justify-content:center;white-space:nowrap;height:100%;width:var(--part);background:#7c4b2e;color:#fffaf2;font-size:clamp(.65rem,1.8vw,.93rem);font-weight:750}
+.sc107 .sc-carbon span{background:#0033ad}
+.sc107 .sc-core{display:block;width:100%;max-width:31rem;height:auto;margin:auto}.sc107 .sc-core text{font-size:16px;fill:#4e382a;font-weight:700}.sc107 .sc-core text.current{fill:#0033ad;font-size:18px}.sc107 .sc-core .unit{font-size:13px}
+.sc107 .sc-read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;margin:1rem 0}.sc107 .sc-read div{min-width:0;display:grid;gap:.2rem;border-top:1px solid #83a6ed;padding-top:.4em}.sc107 .sc-read b{font-size:clamp(.9rem,2vw,1.35rem);font-variant-numeric:tabular-nums;color:#a3edff}.sc107 .sc-read span{font-size:.74rem;color:#e9f4fe}
+.sc107 .sc-controls input{display:block;width:100%;height:44px;accent-color:#9be9ff;margin:0}
+.sc107 .sc-controls :focus-visible{outline:3px solid #a7ebff;outline-offset:3px}.sc107 .sc-controls button[aria-pressed=true]{background:#a7ebff;color:#082451;border-color:#a7ebff}
+.sc107 .sc-table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}.sc107 .sc-table :is(th,td){text-align:left;border-bottom:1px solid #c7d7e9;padding:.45em .3em}
+.sc107 .sc-sr{position:absolute;width:1px;height:1px;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+@media(max-width:415px){.sc107 .rd-hero h1{font-size:clamp(1.6rem,7.5vw,2rem)}}
