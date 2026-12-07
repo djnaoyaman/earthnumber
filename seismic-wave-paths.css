@@ -12,7 +12,7 @@
 .sw99 .sw-readouts div{padding:8px 10px;border-radius:10px;border:1px solid #bfd1f1;background:#fff}
 .sw99 .sw-readouts dt{font-weight:800;color:#0033ad;font-size:.81rem}
 .sw99 .sw-readouts div+div dt{color:#9d3e08}
-.sw99 .sw-readouts dd{margin:0;font-weight:700;font-size:clamp(.83rem,2.7vw,1.05rem)}
+.sw99 .sw-readouts dd{margin:0;color:#102456;font-weight:750;font-size:clamp(.83rem,2.7vw,1.05rem)}
 .sw99 .sw-table{width:100%;border-collapse:collapse;font-size:.88rem;margin:12px 0}
 .sw99 .sw-table caption{text-align:left;font-weight:700}
 .sw99 .sw-table th,.sw99 .sw-table td{border-bottom:1px solid #cad8ec;padding:7px 4px;text-align:left}
