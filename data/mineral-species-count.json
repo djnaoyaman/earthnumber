@@ -1,0 +1,27 @@
+{
+  "checkedJst": "2026-12-08",
+  "publisher": "IMA-CNMNC",
+  "snapshots": [
+    {
+      "edition": "2026-09",
+      "validSpecies": 6239,
+      "source": "https://cnmnc.units.it/files/editor/IMA_Master_List_%282026-09%29.pdf",
+      "pdfPage": 1
+    },
+    {
+      "edition": "2026-11",
+      "validSpecies": 6252,
+      "source": "https://cnmnc.units.it/files/editor/IMA_Master_List_%282026-11%29.pdf",
+      "pdfPage": 1
+    }
+  ],
+  "netDifference": 13,
+  "columns": 100,
+  "notation": {
+    "A": "承認",
+    "G": "従来から有効と認められる",
+    "Rd": "再定義",
+    "Rn": "改名",
+    "Q": "有効性が不確か"
+  }
+}
