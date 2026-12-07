@@ -34,3 +34,7 @@
 .sm113 main nav[aria-label="隣接する展示"]{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
 @media(max-width:699px),(min-width:780px) and (max-aspect-ratio:4/5){.sm113 .sm-panel{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "settings" "chart"}}
 @media(max-width:370px){.sm-dots{--cols:18}.sm-plot li{gap:.25rem;grid-template-columns:3rem minmax(0,1fr) 3.05rem}.sm-chart{padding:.55rem}}
+/* Keep each depth directly below its number, even at intermediate widths. */
+.sm-big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto;column-gap:.55rem;row-gap:.08rem}
+.sm-big strong:nth-child(1){grid-area:1/1}.sm-big span:nth-child(2){grid-area:2/1}
+.sm-big strong:nth-child(3){grid-area:1/2}.sm-big span:nth-child(4){grid-area:2/2}
