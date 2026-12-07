@@ -1,0 +1,53 @@
+{
+  "checked": "2026-12-07",
+  "study": {
+    "authors": "Heimsath, Dietrich, Nishiizumi & Finkel",
+    "year": 1999,
+    "place": "Tennessee Valley, Marin County, California, USA",
+    "doi": "https://doi.org/10.1016/S0169-555X(98)00095-6",
+    "equation": 9,
+    "figure": 7
+  },
+  "model": {
+    "coefficient": 77,
+    "coefficientPlusMinus": 9,
+    "decayPerCm": 0.023,
+    "decayPlusMinus": 0.003,
+    "inputUnit": "cm",
+    "outputUnit": "mm per 1000 years (bedrock equivalent)",
+    "depthRangeCm": [
+      0,
+      100
+    ]
+  },
+  "examples": [
+    {
+      "depthCm": 0,
+      "bedrockMmPer1000Years": 77.0
+    },
+    {
+      "depthCm": 10,
+      "bedrockMmPer1000Years": 61.18
+    },
+    {
+      "depthCm": 20,
+      "bedrockMmPer1000Years": 48.61
+    },
+    {
+      "depthCm": 30,
+      "bedrockMmPer1000Years": 38.62
+    },
+    {
+      "depthCm": 50,
+      "bedrockMmPer1000Years": 24.38
+    },
+    {
+      "depthCm": 75,
+      "bedrockMmPer1000Years": 13.72
+    },
+    {
+      "depthCm": 100,
+      "bedrockMmPer1000Years": 7.72
+    }
+  ]
+}

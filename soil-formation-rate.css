@@ -1,0 +1,22 @@
+.sf109 [hidden]{display:none!important}
+.sf109 .rd-hero h1{max-width:none;width:auto}.sf109 .rd-hero h1 span{display:block}
+.sf109 .sf-sheet{min-width:0;margin:0;padding:clamp(.65rem,2vw,1.2rem);background:#edf5ff;color:#15305e;border-radius:16px}
+.sf109 .sf-caption-head{margin:0;font-size:.95rem;font-weight:700}
+.sf109 .sf-cut{width:100%;height:auto;display:block;margin:.25rem auto 0}
+.sf109 .sf-cut text{font-size:20px;font-weight:800;fill:#15305e;stroke:#edf5ff;stroke-width:2.5px;paint-order:stroke fill;stroke-linejoin:round}
+.sf109 .sf-cut text.sf-transfer-label{fill:#78391c}
+.sf109 .sf-rate{display:flex;align-items:baseline;flex-wrap:wrap;gap:.45rem;margin:.34em 0;color:#0033ad}
+.sf109 .sf-rate strong{font-size:clamp(1.85rem,5.2vw,3.7rem);line-height:1.1;font-variant-numeric:tabular-nums}
+.sf109 .sf-rate span{font-weight:750;font-size:.99rem}.sf109 .sf-rate small{font-weight:600;font-size:.79rem;margin-left:.35rem}
+.sf109 .sf-track{height:.72rem;background:#c8d8f1;border-radius:.3rem;overflow:hidden}.sf109 .sf-track i{display:block;height:100%;background:#0033ad}
+.sf109 .sf-scale,.sf109 .sf-endpoints{display:flex;justify-content:space-between;gap:.35rem;font-size:.78rem;margin-top:.22em}
+.sf109 .sf-endpoints{color:#d6e7ff}.sf109 .sf-sheet figcaption{margin-top:.72em;font-size:.82rem;line-height:1.58}
+.sf109 #sf-controls{margin:1.05em 0}.sf109 #sf-controls label{display:flex;justify-content:space-between;align-items:center;gap:.38em;flex-wrap:wrap;font-size:.88rem;color:#d6e7ff}
+.sf109 #sf-thick{color:white;font-size:1.1rem;font-weight:800;white-space:nowrap}
+.sf109 #sf-depth{display:block;min-height:44px;width:100%;margin:0;accent-color:#8bd6ff;touch-action:pan-y}
+.sf109 #sf-controls .rd-buttons button{min-height:44px}
+.sf109 #sf-controls button[aria-pressed=true]{background:#e0f5ff;color:#092d61}
+.sf109 #sf-controls :focus-visible{outline:3px solid #a7ebff;outline-offset:3px}
+.sf109 .sf-table{width:100%;max-width:42rem;border-collapse:collapse;margin:1rem 0;font-size:.9rem;font-variant-numeric:tabular-nums}
+.sf109 .sf-table caption{text-align:left;font-weight:800;margin-bottom:.35rem}.sf109 .sf-table :is(th,td){text-align:left;padding:.4em .46em;border-bottom:1px solid #bfcde5}
+@media(max-width:415px){.sf109 .rd-hero h1{font-size:clamp(1.49rem,6.78vw,1.95rem)}}
