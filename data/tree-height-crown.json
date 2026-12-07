@@ -1,0 +1,41 @@
+{
+  "title": "高い木ほど、枝も広がる？",
+  "checked": "2026-12-08",
+  "sources": [
+    "https://www.nps.gov/seki/learn/nature/sherman.htm",
+    "https://bigtree.cnre.vt.edu/detail.cfm?AutofieldforPrimaryKey=2115",
+    "https://bigtree.cnre.vt.edu/measure.cfm"
+  ],
+  "trees": [
+    {
+      "name": "シャーマン将軍の木",
+      "species": "Sequoiadendron giganteum",
+      "place": "米カリフォルニア州",
+      "source": "https://www.nps.gov/seki/learn/nature/sherman.htm",
+      "pageUpdated": "2025-11-25",
+      "measuredYear": null,
+      "heightFt": 274.9,
+      "averageCrownFt": 106.5,
+      "heightM": 83.8,
+      "averageCrownM": 32.5,
+      "trunkDiameterM": 11.1,
+      "trunkBasis": "根元の最大直径（公表値）",
+      "maxBaseDiameterFt": 36.5
+    },
+    {
+      "name": "カンバーランドのホワイトオーク",
+      "species": "Quercus alba",
+      "place": "米バージニア州",
+      "source": "https://bigtree.cnre.vt.edu/detail.cfm?AutofieldforPrimaryKey=2115",
+      "record": 2115,
+      "measuredYear": 2025,
+      "heightFt": 69,
+      "averageCrownFt": 137,
+      "trunkGirthIn": 272,
+      "heightM": 21.031200000000002,
+      "averageCrownM": 41.757600000000004,
+      "trunkDiameterM": 2.199139341666573,
+      "trunkBasis": "地面と最下枝の間の最小周囲長 ÷ π（円相当・換算）"
+    }
+  ]
+}
