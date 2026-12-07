@@ -1,0 +1,20 @@
+.ec103 .ec-panel{align-items:start}
+.ec103 .rd-hero h1{max-width:none;width:auto;overflow-wrap:normal}
+.ec103 .rd-hero h1 span{display:inline-block;white-space:nowrap}
+.ec103 [hidden]{display:none!important}
+.ec103 .ec-figure{min-width:0;margin:0;padding:10px;border-radius:16px;background:#edf6ff;color:#112957;border:1px solid #c6d5ed}
+.ec103 .ec-figure svg{display:block;width:100%;height:auto}
+.ec103 .ec-data{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 5px 9px}
+.ec103 .ec-data span{display:block;font-size:clamp(.65rem,1.5vw,.9rem);font-weight:700}
+.ec103 .ec-data strong{display:block;font-size:clamp(1.22rem,3vw,2.05rem);font-variant-numeric:tabular-nums;white-space:nowrap;color:#0033AD}
+.ec103 .ec-data div:first-child strong{color:#1c6577}
+.ec103 .ec-figure figcaption{padding:5px 6px;font-size:.78rem;line-height:1.55;color:#294671}
+.ec103 .ec-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.ec103 .ec-table{width:100%;border-collapse:collapse;font-size:.85rem;margin:1rem 0}
+.ec103 .ec-table th,.ec103 .ec-table td{padding:.4rem .3rem;border-bottom:1px solid #c7d7e9;text-align:left}
+.ec103 .ec-table caption{text-align:left;font-weight:700}
+@media(max-width:415px){.ec103 .rd-hero h1{font-size:clamp(1.6rem,7.5vw,2rem)}}
+.ec103 .ec-data strong{font-size:clamp(.89rem,2.45vw,1.58rem)}
+.ec103 .ec-data div:first-child strong{color:#0033AD}.ec103 .ec-data div:last-child strong{color:#206a66}
+.ec103 button:focus-visible{outline:3px solid #89e5ff;outline-offset:3px}
+.ec103 .ec-table td{white-space:nowrap}
