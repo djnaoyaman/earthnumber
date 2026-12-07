@@ -1,0 +1,21 @@
+.eh104 .eh-panel{align-items:start}
+.eh104 .rd-hero h1{max-width:none;width:auto;overflow-wrap:normal}
+.eh104 .rd-hero h1 span{display:inline-block;white-space:nowrap}
+.eh104 [hidden]{display:none!important}
+.eh104 .eh-figure{min-width:0;margin:0;padding:10px;border-radius:16px;background:#edf6ff;color:#112957;border:1px solid #c6d5ed}
+.eh104 .eh-figure svg{display:block;width:100%;height:auto}
+.eh104 .eh-figure figcaption{padding:5px 6px;font-size:.78rem;line-height:1.55;color:#294671}
+.eh104 .eh-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.eh104 .eh-table{width:100%;border-collapse:collapse;font-size:.85rem;margin:1rem 0}
+.eh104 .eh-table th,.eh104 .eh-table td{padding:.4rem .3rem;border-bottom:1px solid #c7d7e9;text-align:left}
+.eh104 .eh-table caption{text-align:left;font-weight:700}
+@media(max-width:415px){.eh104 .rd-hero h1{font-size:clamp(1.6rem,7.5vw,2rem)}}
+.eh104 button:focus-visible{outline:3px solid #89e5ff;outline-offset:3px}
+.eh104 .eh-table td{white-space:nowrap}
+.eh104 .eh-readout{display:grid;margin:.65rem 0;color:#e2f8ff}.eh104 .eh-readout strong{color:#a3edff;font-size:clamp(1.65rem,5vw,2.7rem);font-variant-numeric:tabular-nums}.eh104 input[type=range]{display:block;width:100%;min-height:38px;margin:0;accent-color:#8ee9ff}.eh104 input:focus-visible{outline:3px solid #89e5ff;outline-offset:3px}.eh104 .eh-limits{display:flex;justify-content:space-between;font-size:.78rem;color:#def0ff}.eh104 .rd-hero h1 span{white-space:normal;display:block}.eh104 .rd-hero h1{overflow-wrap:anywhere}.eh104 .eh-table th,.eh104 .eh-table td{font-variant-numeric:tabular-nums}
+.eh104 .eh-panel{grid-template-areas:"intro figure" "controls figure";row-gap:8px}
+.eh104 .eh-panel .rd-intro{grid-area:intro}
+.eh104 .eh-figure{grid-area:figure}
+.eh104 .eh-operate{grid-area:controls}
+.eh104 .eh-operate:has(#eh-controls[hidden]){display:none}
+@media(max-width:699px){.eh104 .eh-panel{grid-template-areas:"intro" "figure" "controls";gap:12px}}
