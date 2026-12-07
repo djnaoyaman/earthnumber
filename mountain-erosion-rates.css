@@ -1,0 +1,20 @@
+.er102 .er-panel{align-items:start}
+.er102 .rd-hero h1{max-width:none;width:auto;overflow-wrap:normal}
+.er102 .rd-hero h1 span{display:inline-block;white-space:nowrap}
+.er102 [hidden]{display:none!important}
+.er102 input[type=range]{width:100%;min-height:44px;accent-color:#8ee9ff;display:block;margin:0}
+.er102 .er-limits{display:flex;justify-content:space-between;color:#dbeaff;font-size:.78rem;margin-top:-.3rem}
+.er102 .er-years{display:block;color:#9defff;font-size:clamp(1.9rem,4.8vw,3rem);font-weight:800;font-variant-numeric:tabular-nums}
+.er102 .er-figure{min-width:0;margin:0;padding:10px;border-radius:16px;background:#edf6ff;color:#112957;border:1px solid #c6d5ed}
+.er102 .er-figure svg{display:block;width:100%;height:auto}
+.er102 .er-data{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 5px 9px}
+.er102 .er-data span{display:block;font-size:clamp(.65rem,1.5vw,.9rem);font-weight:700}
+.er102 .er-data strong{display:block;font-size:clamp(1.22rem,3vw,2.05rem);font-variant-numeric:tabular-nums;white-space:nowrap;color:#0033AD}
+.er102 .er-data div:first-child strong{color:#1c6577}
+.er102 .er-figure figcaption{padding:5px 6px;font-size:.78rem;line-height:1.55;color:#294671}
+.er102 .er-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.er102 .er-table{width:100%;border-collapse:collapse;font-size:.85rem;margin:1rem 0}
+.er102 .er-table th,.er102 .er-table td{padding:.4rem .3rem;border-bottom:1px solid #c7d7e9;text-align:left}
+.er102 .er-table caption{text-align:left;font-weight:700}
+.er102 input:focus-visible,.er102 button:focus-visible{outline:3px solid #89e5ff;outline-offset:3px}
+@media(max-width:415px){.er102 .rd-hero h1{font-size:clamp(1.6rem,7.5vw,2rem)}}
