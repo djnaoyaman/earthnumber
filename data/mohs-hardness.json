@@ -1,0 +1,78 @@
+{
+  "checked": "2026-12-07",
+  "citation": "https://doi.org/10.2138/am.2006.1844",
+  "unit": "GPa",
+  "method": "Broz et al. 2006 Table 3, Microhardness (Vickers microindentation)",
+  "minerals": [
+    {
+      "rank": 1,
+      "name": "滑石",
+      "gpa": 0.14,
+      "sd": 0.03,
+      "color": "#53866f"
+    },
+    {
+      "rank": 2,
+      "name": "石膏",
+      "gpa": 0.61,
+      "sd": 0.15,
+      "color": "#9c7764"
+    },
+    {
+      "rank": 3,
+      "name": "方解石",
+      "gpa": 1.49,
+      "sd": 0.11,
+      "color": "#ac6c38"
+    },
+    {
+      "rank": 4,
+      "name": "蛍石",
+      "gpa": 2.0,
+      "sd": 0.1,
+      "color": "#8275aa"
+    },
+    {
+      "rank": 5,
+      "name": "燐灰石",
+      "gpa": 5.43,
+      "sd": 0.33,
+      "color": "#166b81"
+    },
+    {
+      "rank": 6,
+      "name": "正長石",
+      "gpa": 6.87,
+      "sd": 0.66,
+      "color": "#a25f54"
+    },
+    {
+      "rank": 7,
+      "name": "石英",
+      "gpa": 12.2,
+      "sd": 0.6,
+      "color": "#58809a"
+    },
+    {
+      "rank": 8,
+      "name": "トパーズ",
+      "gpa": 17.6,
+      "sd": 1.0,
+      "color": "#997420"
+    },
+    {
+      "rank": 9,
+      "name": "コランダム",
+      "gpa": 19.6,
+      "sd": 0.5,
+      "color": "#98404a"
+    },
+    {
+      "rank": 10,
+      "name": "ダイヤモンド",
+      "gpa": null,
+      "sd": null,
+      "color": "#53718b"
+    }
+  ]
+}

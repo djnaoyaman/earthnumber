@@ -1,0 +1,18 @@
+.mh108 [hidden]{display:none!important}
+.mh108 .rd-hero h1{max-width:none;width:auto}.mh108 .rd-hero h1 span{display:block}
+.mh108 .mh-compare{margin-top:1.25rem}.mh108 .rd-panel{align-items:center}
+.mh108 .mh-sheet{min-width:0;margin:0;padding:clamp(.75rem,2vw,1.25rem);background:#edf5ff;color:#12305b;border-radius:15px}
+.mh108 .mh-sheet h3{font-size:clamp(.97rem,2.3vw,1.19rem);margin:0}
+.mh108 .mh-sheet figcaption{margin-top:.62rem;font-size:.82rem;line-height:1.6}
+.mh108 .mh-rocks{display:block;width:100%;height:auto;max-width:39rem;margin:.2rem auto 0}
+.mh108 .mh-rocks text{fill:#274471;font-size:20px;font-weight:800}
+.mh108 .mh-outcome{min-height:2.8em;line-height:1.45;margin:.36rem 0;padding:.52em .72em;background:#d6e8fb;color:#082952;border-radius:.45rem;font-weight:750}
+.mh108 .mh-selects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:1rem 0 .58rem}
+.mh108 .mh-selects label{min-width:0;font-size:.84rem;color:#d6e7ff}
+.mh108 select{display:block;width:100%;min-height:44px;font:inherit;border:1px solid #bdd9ff;border-radius:.45rem;background:#f3f8ff;color:#0d2d58;padding:.2rem .36rem}
+.mh108 .rd-buttons button{min-height:44px}.mh108 .mh-controls :focus-visible{outline:3px solid #a7ebff;outline-offset:3px}
+.mh108 .mh-gauges p{display:flex;justify-content:space-between;align-items:baseline;gap:.3rem;flex-wrap:wrap;margin:.65em 0 .18em}.mh108 .mh-gauges strong{font-size:clamp(.85rem,2vw,1.28rem);color:#0033ad;font-variant-numeric:tabular-nums}
+.mh108 .mh-bar{height:1rem;background:#cbdcf4;border-radius:.28rem;overflow:hidden}.mh108 .mh-bar>span{height:100%;background:#0033ad;display:block}.mh108 .mh-b>span{background:#624896}
+.mh108 #mh-gap{font-weight:750;margin:.8em 0 0;font-size:.93rem}
+.mh108 .mh-table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}.mh108 .mh-table :is(th,td){text-align:left;border-bottom:1px solid #c7d7e9;padding:.42em .3em}
+@media(max-width:415px){.mh108 .rd-hero h1{font-size:clamp(1.6rem,7.4vw,2rem)}}
