@@ -1,0 +1,35 @@
+{
+  "checkedJst": "2026-12-08",
+  "initialPercent": 100,
+  "defaultGa": 4.54,
+  "limitGa": 14,
+  "formula": "100 * 2 ** (-timeGa / halfLifeGa)",
+  "parent": [
+    {
+      "id": "u238",
+      "symbol": "²³⁸U",
+      "name": "ウラン238",
+      "end": "鉛206",
+      "halfLifeGa": 4.47
+    },
+    {
+      "id": "u235",
+      "symbol": "²³⁵U",
+      "name": "ウラン235",
+      "end": "鉛207",
+      "halfLifeGa": 0.704
+    },
+    {
+      "id": "th232",
+      "symbol": "²³²Th",
+      "name": "トリウム232",
+      "end": "鉛208",
+      "halfLifeGa": 14
+    }
+  ],
+  "source": [
+    "https://wwwrcamnl.wr.usgs.gov/isoig/isopubs/itchch18.html",
+    "https://pubs.usgs.gov/gip/geotime/age.html",
+    "https://www.usgs.gov/educational-resources/geologic-age-using-radioactive-decay-determine-geologic-age"
+  ]
+}

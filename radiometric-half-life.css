@@ -1,0 +1,22 @@
+.rh111 [hidden]{display:none!important}
+.rh111 .rd-hero h1{width:auto;max-width:none}
+.rh111 .rh-sheet{min-width:0;margin:0;padding:clamp(.75rem,2.4vw,1.25rem);background:#edf5ff;color:#16305d;border-radius:16px}
+.rh111 .rh-figure-time{font-size:clamp(1.22rem,3vw,2.1rem);font-weight:850;margin:0 0 .7rem;line-height:1.2;color:#0033ad}
+.rh111 .rh-row+.rh-row{margin-top:.93rem}
+.rh111 .rh-row-title{display:flex;align-items:baseline;justify-content:space-between;gap:.25rem;flex-wrap:wrap}
+.rh111 .rh-value{color:#0033ad;font-size:clamp(1.18rem,3vw,2rem);font-weight:840;font-variant-numeric:tabular-nums}
+.rh111 .rh-beads{display:block;width:100%;height:clamp(23px,4vw,42px)}
+.rh111 .rh-half{font-size:.79rem;margin:.2em 0 0}
+.rh111 .rh-sheet figcaption{margin-top:.85rem;font-size:.84rem;line-height:1.6}
+.rh111 #rh-controls{margin-top:1em}
+.rh111 #rh-controls label{display:flex;justify-content:space-between;gap:.35rem;flex-wrap:wrap;font-size:.91rem}
+.rh111 #rh-time{font-weight:800}
+.rh111 #rh-years{width:100%;display:block;margin:0;min-height:44px;accent-color:#7ddaff}
+.rh111 .rh-end{display:flex;justify-content:space-between;font-size:.8rem}
+.rh111 #rh-controls button{min-height:44px}
+.rh111 #rh-controls [aria-pressed=true]{background:#e0f5ff;color:#092d61}
+.rh111 #rh-controls :focus-visible{outline:3px solid #a7ebff;outline-offset:3px}
+.rh111 .rh-table{width:100%;max-width:42rem;border-collapse:collapse;margin:1rem 0;font-size:.89rem;font-variant-numeric:tabular-nums}
+.rh111 .rh-table caption{text-align:left;font-weight:800;margin-bottom:.35rem}
+.rh111 .rh-table :is(th,td){text-align:left;padding:.4em .46em;border-bottom:1px solid #bfcde5}
+.rh111 main nav[aria-label="隣接する展示"]{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
