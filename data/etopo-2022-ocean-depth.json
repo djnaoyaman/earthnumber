@@ -1,0 +1,73 @@
+{
+  "dataset": "NOAA ETOPO 2022 v1 60 arc-second Ice Surface",
+  "sourceBytes": 465969062,
+  "sourceSHA256": "9d27d4b8ea8e76977e2988bca667d7c8fa68b927355feffcddd6b4875a7fd08e",
+  "oceanMask": "Natural Earth Ocean 1:10m 5.1.1, cell centers",
+  "maskedAreaKm2": 363223823.8914612,
+  "maskedCells": 156133852,
+  "excludedPositiveHeightKm2": 2378015.539977264,
+  "excludedPositiveHeightCells": 2627633,
+  "eligibleAreaKm2": 360845808.3514839,
+  "eligibleCells": 153506219,
+  "thresholds": [
+    {
+      "belowM": 100,
+      "km2": 19000606.25705613
+    },
+    {
+      "belowM": 200,
+      "km2": 25547459.702904
+    },
+    {
+      "belowM": 500,
+      "km2": 33989342.218974546
+    },
+    {
+      "belowM": 1000,
+      "km2": 41246991.008837916
+    },
+    {
+      "belowM": 2000,
+      "km2": 57326470.970976494
+    },
+    {
+      "belowM": 3000,
+      "km2": 88132350.41452715
+    },
+    {
+      "belowM": 4000,
+      "km2": 168475776.38005823
+    },
+    {
+      "belowM": 6000,
+      "km2": 357174295.404827
+    },
+    {
+      "belowM": 10000,
+      "km2": 360843979.9787944
+    }
+  ],
+  "shelfStudy": {
+    "source": "Harris et al. (2014), Marine Geology 352:4–24, Table 5",
+    "doi": "10.1016/j.margeo.2014.01.011",
+    "mappedOceanKm2": 361883510,
+    "classes": [
+      {
+        "class": "shelf",
+        "km2": 32242540
+      },
+      {
+        "class": "slope",
+        "km2": 19606260
+      },
+      {
+        "class": "abyss",
+        "km2": 306595900
+      },
+      {
+        "class": "hadal",
+        "km2": 3437930
+      }
+    ]
+  }
+}
