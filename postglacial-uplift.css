@@ -1,0 +1,16 @@
+.lu101 .lu-panel{align-items:start}
+.lu101 .rd-hero h1{max-width:none;width:auto;overflow-wrap:normal}
+.lu101 .rd-hero h1 span{display:inline-block;white-space:nowrap}
+.lu101 [hidden]{display:none!important}
+.lu101 .lu-range{width:100%;min-height:44px;accent-color:#8ee9ff;display:block;margin:0}
+.lu101 .lu-limits{display:flex;justify-content:space-between;font-size:.78rem;color:#dbecff;margin-top:-.3rem}
+.lu101 .lu-value{display:block;color:#9defff;font-size:clamp(2rem,5vw,3.35rem);font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.lu101 .lu-figure{min-width:0;margin:0;padding:9px;border-radius:16px;background:#edf6ff;color:#112957;border:1px solid #c6d5ed}
+.lu101 .lu-figure svg{display:block;width:100%;height:auto}
+.lu101 .lu-figure figcaption{padding:4px 6px 3px;font-size:.78rem;line-height:1.55;color:#294671}
+.lu101 .lu-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.lu101 .lu-table{width:100%;border-collapse:collapse;font-size:.91rem;margin:1rem 0}
+.lu101 .lu-table th,.lu101 .lu-table td{padding:.4rem .3rem;border-bottom:1px solid #c7d7e9;text-align:left}
+.lu101 .lu-table caption{text-align:left;font-weight:700}
+.lu101 input:focus-visible,.lu101 button:focus-visible{outline:3px solid #89e5ff;outline-offset:3px}
+@media(max-width:415px){.lu101 .rd-hero h1{font-size:clamp(1.6rem,7.5vw,2rem)}}
