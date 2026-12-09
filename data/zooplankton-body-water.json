@@ -1,0 +1,100 @@
+{
+  "exhibit": 123,
+  "source": {
+    "doi": "https://doi.org/10.4319/lo.2013.58.5.1843",
+    "table": "Table 1, Dry (% wet)",
+    "view": "https://backend.orbit.dtu.dk/ws/files/58334889/Ki_rboe.pdf#page=5",
+    "year": 2013,
+    "weight_basis": "wet mass, whole sampled organism",
+    "group_summary": "one average value per species before taxon averages",
+    "computed_value": "100 - Dry (% wet); reflected 95% confidence interval around taxon mean",
+    "publisher": "https://aslopubs.onlinelibrary.wiley.com/doi/10.4319/lo.2013.58.5.1843",
+    "pdf_printed_page": 1846,
+    "verified_against_publisher_pdf_visual": true,
+    "coverage": "six selected groups from Table 1; one column used",
+    "sample_size_definition": "species entering the Dry (% wet) group mean",
+    "notes": "Reduction is not a direct water measurement. Adhering water, residual hydration, and salt affect interpretations."
+  },
+  "groups": [
+    {
+      "key": "ctenophore",
+      "label": "クシクラゲ類",
+      "original_group": "Ctenophores",
+      "dry": "4.0",
+      "loss": "96.0",
+      "ci": [
+        "95.6",
+        "96.4"
+      ],
+      "sampled_species": 14,
+      "dry_95_ci_half_width_percentage_points": "0.4"
+    },
+    {
+      "key": "cnidarian",
+      "label": "クラゲなどの刺胞動物",
+      "original_group": "Cnidarians",
+      "dry": "4.1",
+      "loss": "95.9",
+      "ci": [
+        "95.6",
+        "96.2"
+      ],
+      "sampled_species": 47,
+      "dry_95_ci_half_width_percentage_points": "0.3"
+    },
+    {
+      "key": "tunicate",
+      "label": "浮遊性の尾索動物",
+      "original_group": "Tunicates",
+      "dry": "5.4",
+      "loss": "94.6",
+      "ci": [
+        "92.7",
+        "96.5"
+      ],
+      "sampled_species": 9,
+      "dry_95_ci_half_width_percentage_points": "1.9"
+    },
+    {
+      "key": "chaetognath",
+      "label": "ヤムシ類",
+      "original_group": "Chaetognaths",
+      "dry": "9.3",
+      "loss": "90.7",
+      "ci": [
+        "89.1",
+        "92.3"
+      ],
+      "sampled_species": 12,
+      "dry_95_ci_half_width_percentage_points": "1.6"
+    },
+    {
+      "key": "copepod",
+      "label": "カイアシ類",
+      "original_group": "Copepods",
+      "dry": "16.2",
+      "loss": "83.8",
+      "ci": [
+        "81.4",
+        "86.2"
+      ],
+      "sampled_species": 26,
+      "dry_95_ci_half_width_percentage_points": "2.4"
+    },
+    {
+      "key": "krill",
+      "label": "オキアミ類",
+      "original_group": "Euphausiids",
+      "dry": "22.8",
+      "loss": "77.2",
+      "ci": [
+        "75.8",
+        "78.6"
+      ],
+      "sampled_species": 7,
+      "dry_95_ci_half_width_percentage_points": "1.4",
+      "printed_group_label": "Euphausids"
+    }
+  ],
+  "verified_on": "2026-12-09"
+}

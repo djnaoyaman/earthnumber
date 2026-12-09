@@ -1,0 +1,40 @@
+.water123 main{max-width:1160px}
+.water123 .water-card{margin:1.4rem 0 0;padding:clamp(13px,3vw,33px);border:1px solid #bccde9;border-radius:14px;background:#fff;min-width:0}
+.water123 .water-card h2{margin:.15em 0 .5em;color:var(--blue);font-size:clamp(1.28rem,2.6vw,2.05rem)}
+.water123 .water-kicker{font-size:.82rem;font-weight:750;color:var(--blue);letter-spacing:.06em;margin:0}
+.water123 .water-picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1rem;margin:1.1rem 0 1.35rem;border:0;padding:0;min-inline-size:0}
+.water123 .water-picks legend{color:var(--blue);font-weight:750;padding:0 0 .5rem}
+.water123 .water-picks label{display:grid;gap:.2rem;font-size:.88rem;min-width:0}
+.water123 select{width:100%;min-width:0;min-height:44px;padding:.28rem .65rem;color:#162b50;border:1px solid #9bb2dc;border-radius:6px;background:#fff;font:inherit}
+.water123 :is(select,summary):focus-visible{outline:3px solid #99552f;outline-offset:3px}
+.water123 .water-fig{margin:.7rem 0;padding:clamp(9px,2.2vw,22px);background:#f4f8ff;border:1px solid #c2d1ed;border-radius:11px}
+.water123 .water-fig figcaption{font-size:.88rem;color:var(--muted);line-height:1.55}
+.water123 .water-axis{display:flex;justify-content:space-between;gap:.2rem;color:#274877;font-weight:720;font-size:.8rem;margin:1.15rem 0 .2rem}
+.water123 .water-row{margin:0 0 1.15rem}
+.water123 .water-row-title{display:flex;align-items:center;gap:.55rem;margin:0 0 .32rem;color:#20395f}
+.water123 .water-letter{border:1px solid #789bd9;border-radius:50%;width:1.65rem;height:1.65rem;display:grid;place-items:center;color:var(--blue);background:#fff;font-size:.84rem}
+.water123 .water-bar{position:relative;background:repeating-linear-gradient(135deg,#e7b25f 0 5px,#ffe0a6 5px 11px);height:clamp(26px,3vw,38px);border-radius:6px;overflow:hidden;border:1px solid #2055ae}
+.water123 .water-bar span{display:block;width:var(--loss);height:100%;background:#124db4;border-inline-end:1px solid #0b3c8d}
+.water123 .water-bar::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),#ffffff9a calc(25% - 1px) 25%);pointer-events:none}
+.water123 .water-amounts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1rem;margin:.45rem 0 0;font-variant-numeric:tabular-nums}
+.water123 .water-amounts dt{font-size:.84rem;color:#294477}
+.water123 .water-amounts dd{margin:0;white-space:nowrap;color:#193d77}
+.water123 .water-amounts strong{font-size:clamp(1.18rem,4vw,1.75rem)}
+.water123 .water-legend{display:flex;flex-wrap:wrap;gap:.3rem .85rem;list-style:none;padding:0;margin:.35rem 0 0;color:#263e68;font-size:.82rem}
+.water123 .water-color{display:inline-block;width:.9rem;height:.72rem;border:1px solid #285898;margin-inline-end:.32rem;vertical-align:baseline}
+.water123 .water-color.loss{background:#124db4}.water123 .water-color.dry{background:repeating-linear-gradient(135deg,#e7b25f 0 3px,#ffe0a6 3px 7px)}
+.water123 .water-result{font-weight:630;margin:.8rem 0;color:#132e55}
+.water123 .water-card .water-note{margin:.5rem 0 .1rem;color:var(--muted);font-size:.92rem}
+.water123 .water-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.94rem}
+.water123 .water-table caption{text-align:left;font-size:.86rem;color:var(--muted);margin-bottom:.5rem}
+.water123 .water-table th,.water123 .water-table td{border-bottom:1px solid #c9d5ee;padding:.5rem .32rem;text-align:center;overflow-wrap:anywhere}
+.water123 .water-table th:first-child{width:43%;text-align:left}
+.water123 .water-table td{font-variant-numeric:tabular-nums;white-space:nowrap}
+.water123 details{margin-top:1rem}.water123 summary{cursor:pointer;color:var(--blue);font-weight:650}
+.water123 nav{margin:1.3rem 0 0}
+@media(max-width:550px){.water123 .water-picks{grid-template-columns:minmax(0,1fr)}.water123 .water-table{font-size:.8rem}}
+
+
+.water123 .water-picks[hidden]{display:none}
+.water123 main>nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin:1.4rem 0 .25rem}
+.water123 main>nav a{display:inline-flex;align-items:center;min-height:44px}
