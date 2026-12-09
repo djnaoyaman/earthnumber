@@ -1,0 +1,98 @@
+{
+  "id": 122,
+  "source": {
+    "analysis_doi": "https://doi.org/10.3390/biology11071067",
+    "table": "Supplementary Table S1, worksheet Лист1, rows 4–820",
+    "origin_doi": "https://doi.org/10.1111/brv.12350",
+    "publisher_supplement": "https://mdpi-res.com/d_attachment/biology/biology-11-01067/article_deploy/biology-11-01067-s001.zip",
+    "spreadsheet_sha256": "0a8dc016831a90bbd238ce599686f66aced66f1800bf79e53b53680bbc3e8e50",
+    "credit": "Gavrilov, Golubeva, Warrack & Bushuev (2022), Biology 11(7):1067, supplemental mammalian dataset from Genoud, Isler & Martin (2018)",
+    "publisher_article_license": "https://creativecommons.org/licenses/by/4.0/",
+    "public_use": "Own aggregate chart and six cited examples; the original workbook is not redistributed.",
+    "publisher_landing": "https://www.mdpi.com/2079-7737/11/7/1067"
+  },
+  "units": {
+    "mass_g": "g",
+    "oxygen_ml_h": "mL O₂/h",
+    "regression_mass": "kg"
+  },
+  "model": {
+    "kind": "OLS on log10 values, 1 data row per species, no weights or phylogenetic correction",
+    "log10_coefficient": 2.7155738262969202,
+    "power": 0.7346448469338132,
+    "coefficient": 519.4859741136765,
+    "r2_log10": 0.9557904580238562,
+    "tenfold_whole": 5.428062591834264,
+    "tenfold_per_kg": 0.5428062591834264,
+    "scope": "unweighted descriptive species comparison, no phylogenetic correction; not growth in an individual"
+  },
+  "population": {
+    "record_count": 817,
+    "original_ALL_n": 817,
+    "original_SELECT_n": 549,
+    "groups": {
+      "Eutheria": 730,
+      "Marsupialia": 84,
+      "Monotremata": 3
+    },
+    "method_limit": "records compiled from literature, including estimates not meeting the original SELECT basal metabolic criteria; not 817 standardized measurements"
+  },
+  "examples": {
+    "Mus musculus": {
+      "label": "ハツカネズミ",
+      "mass_g": 22.8,
+      "oxygen_ml_h": 35.3,
+      "row": 624
+    },
+    "Rattus norvegicus": {
+      "label": "ドブネズミ",
+      "mass_g": 224.3,
+      "oxygen_ml_h": 283.7,
+      "row": 640
+    },
+    "Ornithorhynchus anatinus": {
+      "label": "カモノハシ",
+      "mass_g": 1284,
+      "oxygen_ml_h": 475,
+      "row": 818
+    },
+    "Castor canadensis": {
+      "label": "アメリカビーバー",
+      "mass_g": 15270,
+      "oxygen_ml_h": 4688,
+      "row": 431
+    },
+    "Elephas maximus": {
+      "label": "アジアゾウ",
+      "mass_g": 3672000,
+      "oxygen_ml_h": 425347,
+      "row": 303
+    },
+    "Orcinus orca": {
+      "label": "シャチ",
+      "mass_g": 4037500,
+      "oxygen_ml_h": 387196,
+      "row": 30
+    }
+  },
+  "binned_display": {
+    "x_log10_bounds": [
+      -3,
+      4
+    ],
+    "x_intervals": 28,
+    "whole_y_log10_bounds": [
+      0,
+      6
+    ],
+    "whole_y_intervals": 24,
+    "per_kg_y_log10_bounds": [
+      1,
+      4
+    ],
+    "per_kg_y_intervals": 12,
+    "scale": "cell darkness is log(1+count) relative to the largest bin in either chart",
+    "counts_total_per_view": 817
+  },
+  "verified_on": "2026-12-09"
+}
