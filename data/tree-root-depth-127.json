@@ -1,0 +1,39 @@
+{
+  "exhibit": 127,
+  "studyId": "10.3390/f12081117",
+  "table": 1,
+  "location": "愛知県田原市、渥美半島の海岸林",
+  "taxon": "Pinus thunbergii",
+  "metric": "地表を基準に、掘り出した根で記録された最大の深さ",
+  "cases": [
+    {
+      "id": "A",
+      "original": "Root System 1",
+      "ageYears": 45,
+      "heightM": 10.8,
+      "depthCm": 126,
+      "depthToHeightPercent": 11.7
+    },
+    {
+      "id": "B",
+      "original": "Root System 2",
+      "ageYears": 50,
+      "heightM": 11.4,
+      "depthCm": 106,
+      "depthToHeightPercent": 9.3
+    }
+  ],
+  "context": {
+    "studyId": "10.1080/13416979.2024.2431756",
+    "observations": 43,
+    "note": "国内の10論文をまとめた名古屋大学発表の図1。2本の比較だけでは傾向を判断しない。",
+    "source": "https://doi.org/10.1080/13416979.2024.2431756",
+    "figure": "https://www.nagoya-u.ac.jp/researchinfo/result/upload_images/20241202_env.pdf#page=3"
+  },
+  "id": "tree-root-depth",
+  "checkedOn": "2026-12-10",
+  "dateOfExcavation": "2014-01",
+  "speciesCommonName": "クロマツ",
+  "source": "https://www.mdpi.com/1999-4907/12/8/1117",
+  "measurementNote": "地表から掘り出した根の最も深い位置までの鉛直距離。根に沿った長さや樹種としての最大到達深さではない。"
+}

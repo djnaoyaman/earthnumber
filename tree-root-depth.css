@@ -1,0 +1,27 @@
+.root127{--root-blue:#0033ad;--root-border:#c6d5ed}
+.root127 .r-part{display:inline-block;max-width:100%}
+.root127 .r-card{background:#fff;border:1px solid var(--root-border);border-radius:14px;margin:0 0 1.1rem;padding:clamp(.85rem,3.1vw,1.75rem);box-sizing:border-box}
+.root127 .r-card h2,.root127 .r-card h3{margin:.25em 0 .55em;line-height:1.4}
+.root127 .r-card h3{font-size:1.1rem}
+.root127 .r-card p{line-height:1.75;overflow-wrap:anywhere}
+.root127 .r-kicker{letter-spacing:.11em;font-weight:700;font-size:.76rem;color:#33578c;margin:0}
+.root127 .r-control:not([hidden]){display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin:1rem 0;padding:.75rem;background:#edf4ff;border-radius:8px;color:#1b3768}
+.root127 select{max-width:100%;min-height:44px;font:inherit;padding:.4rem .5rem;background:white;border:1px solid #839cc4;border-radius:5px;color:#143568}
+.root127 a:focus-visible,.root127 select:focus-visible,.root127 summary:focus-visible{outline:3px solid var(--root-blue);outline-offset:3px}
+.root127 figure{margin:1.25rem auto 1rem;width:min(100%,610px)}
+.root127 .root-figure{display:block;width:100%;height:auto}
+.root127 .root-figure text{font-family:system-ui,sans-serif}
+.root127 .r-tick{font-size:14px;fill:#344866}
+.root127 .r-main{font-size:19px;font-weight:800}
+.root127 figcaption{margin:.65rem 0;font-size:.87rem;color:#344d68}
+.root127 .r-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:min(2.5vw,1rem);margin:1rem 0}
+.root127 .r-metrics>div{padding:clamp(.45rem,2vw,1rem);border:1px solid #cfdbef;border-radius:.6rem;background:#f4f8ff}
+.root127 .r-metrics dt,.root127 .r-metrics dd{margin:0;font-size:clamp(.79rem,2.5vw,1rem);line-height:1.5}
+.root127 .r-metrics dd span{display:block;color:#385b74}
+.root127 .r-metrics strong{color:var(--root-blue);font-size:clamp(.9rem,3vw,1.27rem);white-space:nowrap}
+.root127 .r-note{background:#edf4ff;padding:.6rem .8rem;border-radius:6px;color:#263f68}
+.root127 details{margin-top:1rem;padding:.55rem .7rem;background:#eef5ff;border:1px solid #c8d7ef;border-radius:6px}
+.root127 summary{cursor:pointer;font-weight:600;color:#153b74}
+.root127 .r-sources{padding-left:1.2rem}.root127 .r-sources li{margin:.7rem 0}
+
+.root127 [hidden]{display:none!important}.root127 .r-sources a{overflow-wrap:anywhere}.root127 .r-note{padding:.75rem .85rem}.root127 .r-control label{font-weight:700}.root127 summary{min-height:30px}.root127 nav[aria-label="隣接する展示"]{display:flex;flex-wrap:wrap;gap:1rem}.root127 .r-card a:focus-visible{outline-offset:2px}
