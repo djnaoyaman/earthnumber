@@ -31,7 +31,7 @@ function filterMenu(){
   $$('#menuLinks a').forEach(a=>{a.hidden=!!query&&!a.dataset.search.normalize('NFKC').includes(query);if(!a.hidden)count++});
   $$('#menuLinks .menu-category').forEach(g=>g.hidden=![...g.querySelectorAll('a')].some(a=>!a.hidden));
   $$('#menuLinks .menu-level-group').forEach(g=>g.hidden=![...g.querySelectorAll('a')].some(a=>!a.hidden));
-  $('#menuSearchCount').textContent=count+' / 34 の展示';$('#menuEmpty').hidden=count!==0;
+  $('#menuSearchCount').textContent=count+' / '+EARTH_CATALOG.exhibits.length+' の展示';$('#menuEmpty').hidden=count!==0;
 }
 $('#menuSearch').addEventListener('input',filterMenu);$('#clearMenuSearch').onclick=()=>{$('#menuSearch').value='';filterMenu();$('#menuSearch').focus()};
 $('#menu').addEventListener('click',e=>{if(e.target.closest('a'))toggleMenu(false)});
