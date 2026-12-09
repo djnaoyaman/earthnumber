@@ -1,0 +1,87 @@
+{
+  "exhibit": 120,
+  "backlog_id": 89,
+  "verified_on": "2026-12-09",
+  "year_days": 365.2425,
+  "axis": {
+    "transform": "log10",
+    "minimum_years": 0.027379070069885075,
+    "maximum_years": 10000.0,
+    "no_zero": true
+  },
+  "rows": [
+    {
+      "slug": "nematode",
+      "name": "線虫 <i lang=\"la\">C. elegans</i>",
+      "unit": "個体群の平均",
+      "value": "16.7 日",
+      "years": 0.045723047016708075,
+      "note": "20 ℃で観察した野生型 N2 系統の実験での平均寿命。野外の種全体の平均ではありません。",
+      "src": "https://doi.org/10.1186/1472-6785-9-14",
+      "source": "Muschiol ら（2009）表1"
+    },
+    {
+      "slug": "shark",
+      "name": "ニシオンデンザメ",
+      "unit": "1個体の年齢推定",
+      "value": "約 272〜512 年",
+      "years": 392,
+      "low": 272,
+      "high": 512,
+      "note": "研究で最も大型だった全長5.02 mの雌。眼の水晶体を調べた推定で、論文の95.4%確率範囲は272〜512年で、その中央は392年です。",
+      "src": "https://doi.org/10.1126/science.aaf1703",
+      "source": "Nielsen ら（2016）"
+    },
+    {
+      "slug": "clam",
+      "name": "二枚貝 <i lang=\"la\">Arctica islandica</i>",
+      "unit": "1個体の記録",
+      "value": "507 年",
+      "years": 507,
+      "note": "アイスランド北方の海の標本 061294。貝殻に刻まれた毎年の成長線を、複数の貝の記録と照合して年齢を求めました。",
+      "src": "https://doi.org/10.1016/j.palaeo.2012.01.016",
+      "source": "Butler ら（2013）・標本 061294",
+      "specimen_id": "061294"
+    },
+    {
+      "slug": "eelgrass",
+      "name": "海草のアマモ",
+      "unit": "1クローンの年齢推定",
+      "value": "約 1,400 年",
+      "years": 1403,
+      "note": "フィンランドの1クローン。成長しながら枝分かれした株に残る遺伝的な差から、共通の始まりを推定。葉1枚や株1本の年齢ではありません。論文本文では1,403年。",
+      "src": "https://doi.org/10.1038/s41559-024-02439-z",
+      "source": "Yu ら（2024）図4・補足データ1"
+    },
+    {
+      "slug": "coral",
+      "name": "深海の黒サンゴの一種",
+      "unit": "1群体の年齢推定",
+      "value": "約 4,265 年",
+      "years": 4265,
+      "low": 4221,
+      "high": 4309,
+      "note": "ハワイで採集した <i lang=\"la\">Leiopathes</i> 属の1群体。放射性炭素で、土台の骨格の中心を測定。ポリプ1匹の寿命ではありません。原著の換算値は4,265 ±44暦年。",
+      "src": "https://doi.org/10.1073/pnas.0810875106",
+      "source": "Roark ら（2009）Results",
+      "taxonomy": "Leiopathes sp. (Antipatharia)",
+      "taxonomy_src": "https://www.godac.jamstec.go.jp/bismal/j/view/9058648"
+    }
+  ],
+  "generation": {
+    "study": "Muschiol et al. Table 1",
+    "generation_hours": 90,
+    "generation_days": 3.75,
+    "lifespan_days": 16.7,
+    "temperature_c": 20,
+    "population_model": "published T measure"
+  },
+  "related_eelgrass_example": {
+    "country": "Estonia",
+    "same_clone_shoots": 3,
+    "spread_metres_approx": 20,
+    "estimated_clone_age_years": 352,
+    "shown_on_chart": false,
+    "source": "Yu et al. (2024), Results, Supplementary Fig. 15"
+  }
+}
