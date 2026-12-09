@@ -1,0 +1,72 @@
+{
+  "id": "life-temperature-pressure",
+  "number": 126,
+  "checked_on": "2026-12-10",
+  "sources": [
+    {
+      "author": "Takai ほか（2008）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2490668/",
+      "doi": "10.1073/pnas.0712334105",
+      "evidence": "増殖を比較した結果、図1・2"
+    },
+    {
+      "author": "Mykytczuk ほか（2013）",
+      "url": "https://academic.oup.com/ismej/article/7/6/1211/7590143",
+      "doi": "10.1038/ismej.2013.8",
+      "evidence": "低温での増殖、凍土試験での代謝測定"
+    },
+    {
+      "author": "Jamieson ほか（2023）",
+      "url": "https://research-repository.uwa.edu.au/en/publications/new-maximum-depth-record-for-bony-fish-teleostei-scorpaeniformes-/",
+      "doi": "10.1016/j.dsr.2023.104132",
+      "evidence": "伊豆・小笠原海溝の8,336 mの映像観察"
+    }
+  ],
+  "observations": [
+    {
+      "id": "hot-lower",
+      "taxon": "Methanopyrus kandleri strain 116",
+      "temperature_C": 116,
+      "pressure_MPa": 0.4,
+      "endpoint": "cell proliferation in lab"
+    },
+    {
+      "id": "hot-higher",
+      "taxon": "Methanopyrus kandleri strain 116",
+      "temperature_C": 122,
+      "pressure_MPa": 20,
+      "endpoint": "cell proliferation in lab"
+    },
+    {
+      "id": "cold-growth",
+      "taxon": "Planococcus halocryophilus Or1",
+      "temperature_C": -15,
+      "endpoint": "growth and division in lab"
+    },
+    {
+      "id": "cold-metabolism",
+      "taxon": "Planococcus halocryophilus Or1",
+      "temperature_C": -25,
+      "endpoint": "metabolic signal in frozen permafrost microcosm; no growth conclusion"
+    },
+    {
+      "id": "fish-observed",
+      "taxon": "Liparidae",
+      "depth_m": 8336,
+      "site": "Izu–Ogasawara Trench",
+      "endpoint": "juvenile recorded in situ on video; no specimen at this depth",
+      "measured_pressure": false
+    }
+  ],
+  "illustrative_pressure_conversion": {
+    "reference": "sea surface",
+    "method": "rho*g*h",
+    "rho_kg_m3": 1025,
+    "g_m_s2": 9.81,
+    "h_m": 8336,
+    "MPa": 83.8206,
+    "air_pressure_excluded": true,
+    "constant_density_approximation": true
+  },
+  "scope": "Selected primary-source examples, not absolute limits. Temperature points are not an interval of continuous growth. Separately observed or measured endpoints cannot be combined into an organism tolerance ranking."
+}
