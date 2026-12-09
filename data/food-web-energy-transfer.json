@@ -1,0 +1,63 @@
+{
+  "exhibit": 121,
+  "backlog": 90,
+  "scenario": {
+    "description": "illustrative, not fitted or a natural range",
+    "producer_kj": 1000,
+    "first_and_second_bounds_pct": [
+      1,
+      30
+    ],
+    "default_pct": [
+      10,
+      10
+    ],
+    "first_kj": "1000*p/100",
+    "second_kj": "1000*p*q/10000",
+    "presets": [
+      [
+        5,
+        20
+      ],
+      [
+        20,
+        5
+      ],
+      [
+        10,
+        10
+      ]
+    ]
+  },
+  "lake_carbon_research": {
+    "author": "Karpowicz et al.",
+    "year": 2021,
+    "doi": "10.1002/ece3.7651",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8216980/",
+    "section": "Methods 2.4; Results 3.5 and Figure 7",
+    "region": "Northeastern Poland",
+    "dates": [
+      "2019-07-22",
+      "2019-08-01"
+    ],
+    "lake_count": 30,
+    "metric": "Ratio of estimated carbon production per day at the two levels, expressed as percent",
+    "numerator": "secondary production of crustacean zooplankton",
+    "denominator": "gross primary production of phytoplankton",
+    "min_pct": 0.34,
+    "mean_pct": 6.55,
+    "max_pct": 25.8,
+    "sd_pct_points": 6.4
+  },
+  "historic_model_summary": {
+    "author": "Pauly and Christensen",
+    "year": 1995,
+    "source": "https://doi.org/10.1038/374255a0",
+    "figure": 2,
+    "trophic_models": 48,
+    "model_estimates": 140,
+    "mean_pct": 10.13,
+    "sd_pct_points": 5.81
+  },
+  "verified_on": "2026-12-09"
+}

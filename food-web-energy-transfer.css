@@ -1,0 +1,42 @@
+.web121 { --fw-blue:#0033ad; --fw-ink:#162e47; --fw-teal:#116e73; --fw-soft:#eef4fe; --fw-border:#ccd9ee; }
+.web121 .fw-card { margin:1.8rem 0; padding:clamp(.95rem,3.5vw,2rem); border:1px solid var(--fw-border); border-radius:1.25rem; background:white; color:var(--fw-ink); }
+.web121 .fw-card h2 { margin:.35rem 0 1rem; color:var(--fw-blue); }
+.web121 .fw-card a,.web121 main > section a { overflow-wrap:anywhere; }
+.web121 .fw-kicker { margin:0; color:var(--fw-blue); font-size:.83rem; font-weight:700; letter-spacing:.07em; }
+.web121 .fw-controls { margin:1.2rem 0; min-inline-size:0; padding:.85rem 1rem .65rem; border:1px solid var(--fw-border); border-radius:.9rem; background:var(--fw-soft); }
+.web121 .fw-controls legend { padding:0 .35rem; font-weight:700; }
+.web121 .fw-sliders { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.web121 .fw-sliders label,.web121 .fw-sliders span { display:block; font-size:.95rem; }
+.web121 .fw-sliders strong { color:var(--fw-blue); font-variant-numeric:tabular-nums; }
+.web121 .fw-sliders input { display:block; width:100%; min-height:44px; margin:0; accent-color:var(--fw-blue); cursor:pointer; }
+.web121 .fw-presets { display:flex; flex-wrap:wrap; gap:.45rem; margin-top:1rem; }
+.web121 .fw-presets button { background:white; border:1px solid var(--fw-blue); border-radius:.5rem; color:var(--fw-blue); padding:.45rem .65rem; min-height:44px; font:inherit; font-size:.9rem; cursor:pointer; }
+.web121 .fw-controls:disabled { opacity:.8; }
+.web121 .fw-controls :focus-visible,.web121 summary:focus-visible { outline:3px solid #9a4b00; outline-offset:2px; }
+.web121 #trial-help { margin:.7rem 0 0; font-size:.86rem; }
+.web121 .fw-model,.web121 .fw-observed { margin:1.25rem 0 1rem; }
+.web121 .fw-model > figcaption { margin:0 0 .9rem; font-size:.9rem; }
+.web121 .fw-line { margin:.8rem 0; }
+.web121 .fw-line > div:first-child { display:flex; justify-content:space-between; gap:.55rem; align-items:baseline; }
+.web121 .fw-line > div:first-child span { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.web121 .fw-track { height:.8rem; background:#e3ebf7; overflow:hidden; margin-top:.32rem; }
+.web121 .fw-track > b { display:block; width:var(--share); height:100%; background:var(--fw-blue); }
+.web121 .fw-last > b { background:var(--fw-teal); }
+.web121 .fw-axis { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); font-size:.82rem; font-variant-numeric:tabular-nums; }
+.web121 .fw-axis span:not(:first-child):not(:last-child) { text-align:center; }
+.web121 .fw-axis span:last-child { text-align:right; }
+.web121 .fw-result { background:var(--fw-soft); margin-top:.8rem; padding:.7rem; border-radius:.6rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.web121 .fw-take { margin-bottom:1rem; }
+.web121 .fw-details { border-top:1px solid var(--fw-border); padding-top:.45rem; }
+.web121 .fw-details summary { cursor:pointer; font-weight:700; min-height:44px; padding:.5rem 0; }
+.web121 .fw-survey-track { position:relative; height:1.15rem; background:#eff5f5; border-bottom:1px solid #82a4a4; }
+.web121 .fw-survey-track > b { position:absolute; inset:.57rem 14% auto 1.1333333%; height:.17rem; background:var(--fw-teal); }
+.web121 .fw-survey-track > i { position:absolute; top:.26rem; left:21.8333333%; transform:translateX(-50%); width:.78rem; height:.78rem; border-radius:50%; background:var(--fw-teal); }
+.web121 .fw-survey-axis { grid-template-columns:repeat(4,minmax(0,1fr)); display:flex; justify-content:space-between; }
+.web121 .fw-measures { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.4rem; margin-top:1rem; line-height:1.3; font-size:.81rem; }
+.web121 .fw-measures span { background:#eff5f5; padding:.5rem; border-radius:.5rem; }
+.web121 .fw-measures strong { display:block; color:var(--fw-teal); font-size:clamp(.96rem,3vw,1.35rem); white-space:nowrap; }
+@media(max-width:560px) { .web121 .fw-sliders { grid-template-columns:1fr; gap:.65rem; } .web121 .fw-presets button { flex:0 1 auto; } }
+
+.web121 main>nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin:1.4rem 0 .25rem}
+.web121 main>nav a{display:inline-flex;align-items:center;min-height:44px}
