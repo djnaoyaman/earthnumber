@@ -1,0 +1,20 @@
+.c116{--plot-dark:#0b2146}
+.c116 .c116-panel{display:block;background:var(--plot-dark);color:#f2f7ff;padding:clamp(1rem,4vw,2rem)}
+.c116 .c116-panel h2{margin-top:0;color:#fff}
+.c116 .c116-panel a{color:#aad8ff;text-decoration:underline}
+.c116 .stores{padding:0;margin:1.25rem 0 0;list-style:none}
+.c116 .stores li{margin-bottom:1.1rem}
+.c116 .stores li p{font-size:.85rem;line-height:1.5;color:#d4e2f6;margin:.4rem 0}
+.c116 .amount{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.15rem 1rem;margin-bottom:.3rem}
+.c116 .amount strong{font-size:1.3rem;font-variant-numeric:tabular-nums}
+.c116 .amount small{font-size:.76em}
+.c116 .track{height:1.24rem;position:relative;background:#1c3457;box-shadow:inset 1px 0 #89a3c6;background-image:linear-gradient(to right,transparent calc(100% - 1px),#6484ac calc(100% - 1px));background-size:calc(100% / 3) 100%}
+.c116 .bar{display:block;height:100%;width:var(--bar)}
+.c116 .soil{background:#f0bf7a}.c116 .air{background:#82caff}.c116 .plant{background:#9dd6a6}
+.c116 .range{position:absolute;top:calc(50% - .26rem);left:var(--lo);width:var(--range-width);height:.52rem;background:linear-gradient(transparent 35%,white 35% 65%,transparent 65%);border-inline:2px solid white;filter:drop-shadow(0 0 1px #071f51)}
+.c116 .scale-title,.c116 .legend{font-size:.83rem;color:#d4e2f6;margin:.55rem 0}
+.c116 .ticks{display:flex;justify-content:space-between;border-top:1px solid #89a3c6;padding-top:.35rem;font-size:.85rem;font-variant-numeric:tabular-nums}
+.c116 .annual strong{font-size:clamp(1.2rem,4vw,1.65rem)}
+.c116 summary{cursor:pointer;min-height:44px;padding-block:.5rem}
+
+.c116 main>nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin:1.4rem 0 .25rem}.c116 main>nav a{display:inline-flex;align-items:center;min-height:44px}

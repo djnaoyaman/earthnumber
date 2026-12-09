@@ -1,0 +1,48 @@
+{
+  "scope": "資料・参照時期の異なる規模比較。世界総量や同年観測ではない。",
+  "unit_stock": "Pg C",
+  "unit_flow": "Pg C/年",
+  "stocks": [
+    {
+      "label": "土壌有機炭素",
+      "value": 1325,
+      "scope": "全球の土壌表面から深さ1 mまで。凍土域と熱帯泥炭地の補正を含む。深い土・無機炭素は除く。",
+      "reference": "https://doi.org/10.5194/soil-1-351-2015",
+      "published": 2015
+    },
+    {
+      "label": "大気中の二酸化炭素に含まれる炭素",
+      "value": 870,
+      "scope": "AR6 第5章 図5.12の591と279を加えた概数。279は1750年以降の増分で、別個の貯蔵庫ではない。",
+      "reference": "https://www.ipcc.ch/report/ar6/wg1/figures/chapter-5/figure-5-12/",
+      "published": 2021,
+      "period": "2019年まで（1750年ごろ591、1750年以降の累積増加279）",
+      "baseline": 591,
+      "change": 279
+    },
+    {
+      "label": "陸上植生の炭素",
+      "value": 450,
+      "range": [
+        380,
+        536
+      ],
+      "scope": "陸上の現存植生についての7推定の平均。範囲はその7推定の幅で、信頼区間ではない。",
+      "reference": "https://doi.org/10.1038/nature25138",
+      "published": 2018
+    }
+  ],
+  "flow": {
+    "label": "大気中CO₂炭素の年間の純増",
+    "value": 5.1,
+    "uncertainty": 0.02,
+    "period": "2010–2019の平均",
+    "reference": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/",
+    "locator": "Table 5.1"
+  },
+  "limits": [
+    "推定方法と参照時期が異なる規模比較で、同一年の観測や3項目の世界総量ではない。",
+    "炭素だけの重さ。CO₂の重さとは別。",
+    "図5.12の土壌1700・凍土1200を本展示の土壌1325に足さない。"
+  ]
+}
