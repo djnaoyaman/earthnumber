@@ -1,0 +1,9 @@
+{
+  "study": "Field, Behrenfeld, Randerson and Falkowski (1998), Primary Production of the Biosphere: Integrating Terrestrial and Oceanic Components, Table 1",
+  "doi": "10.1126/science.281.5374.237",
+  "pdf": "https://orca.science.oregonstate.edu/references/Science%201998.pdf",
+  "whole": {"land": 56.4, "ocean": 48.5, "unit": "Pg C/年"},
+  "area": {"land": 426, "ocean": 140, "unit": "g C/m²/年", "landDenominator": "恒久氷に覆われた陸地を除く"},
+  "definition": "光合成で有機物に取り込んだ炭素から、生産者自身の呼吸による損失を引いた正味の生産量。",
+  "caveat": "1998年論文が示したモデル推定。現在値や蓄積量、長期に隔離された炭素量ではない。"
+}
