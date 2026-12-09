@@ -1,0 +1,95 @@
+{
+  "scope": "Fowler et al. (2013) Fig. 1 / Table 1 / section 2; 2010-era global synthesis from mixed baseline periods (pre-industrial land natural; 2000-era input for combustion); not an exact 2010 census or a contemporary estimate",
+  "units": "Tg N per year = million metric tonnes of nitrogen element per year, not ammonia mass",
+  "totals": {
+    "natural": 203,
+    "human": 210,
+    "sum": 413
+  },
+  "detailAxisTgNPerYear": 150,
+  "groups": [
+    {
+      "key": "nature",
+      "label": "自然の働き",
+      "total": 203,
+      "rows": [
+        {
+          "key": "sea",
+          "label": "海の微生物",
+          "n": 140,
+          "note": "海水に溶けた窒素分子を微生物が別の形に変えます。論文が採用した量は約140。"
+        },
+        {
+          "key": "land",
+          "label": "陸の微生物",
+          "n": 58,
+          "note": "自然の陸域に対する工業化前の推計を使用。推計幅は40〜100。"
+        },
+        {
+          "key": "flash",
+          "label": "雷",
+          "n": 5,
+          "note": "雷によって空気中の窒素から窒素酸化物がつくられる。推計幅は2〜10。"
+        }
+      ]
+    },
+    {
+      "key": "human",
+      "label": "人の活動に伴うもの",
+      "total": 210,
+      "rows": [
+        {
+          "key": "factory",
+          "label": "工場でアンモニアをつくる",
+          "n": 120,
+          "note": "ハーバー・ボッシュ法。肥料と工業の原料になるアンモニアに含まれる窒素の重さ。"
+        },
+        {
+          "key": "crop",
+          "label": "農業で働く微生物",
+          "n": 60,
+          "note": "マメ科作物と共生する微生物など。作物・放牧地を含む推計50〜70の中央の値。工場の生産ではない。"
+        },
+        {
+          "key": "burn",
+          "label": "燃焼で新たにできる分",
+          "n": 30,
+          "note": "燃焼に伴う窒素酸化物のうち、大気中の窒素から新たに生じる分。同論文が採った概数。"
+        }
+      ]
+    }
+  ],
+  "caveat": "30 newly fixed through combustion is not all NOx emissions; do not add the table 2 emission total",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3682748/",
+      "label": "Fowler ほか（2013）図1・表1・第2節：世界の窒素固定の推計、自然と人の活動の区分",
+      "alternate": "https://nora.nerc.ac.uk/id/eprint/504565/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3682739/",
+      "label": "Vitousek ほか（2013）：自然の陸域の生物的窒素固定（工業化前の推計）"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3682741/",
+      "label": "Voss ほか（2013）：海の窒素循環と窒素固定量の推計"
+    }
+  ],
+  "exhibit": 131,
+  "plan": 100,
+  "checkedOn": "2026-12-10",
+  "chartEncoding": {
+    "totals": "same-length arrows, width at 0.1 SVG units per Tg N per year, compares central values only",
+    "details": "shared linear 0–150 Tg N per year"
+  },
+  "naturalTotalUncertainty": {
+    "value": 50,
+    "unit": "Tg N per year",
+    "qualifier": "as reported in §2(c); the synthesis does not present this as a confidence interval for the difference"
+  },
+  "notes": [
+    "Natural total combines a pre-industrial land baseline with marine and lightning estimates.",
+    "The natural and anthropogenic totals are not strictly contemporaneous measurements.",
+    "Central values reproduced, not the source graphic."
+  ]
+}
