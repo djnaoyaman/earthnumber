@@ -122,7 +122,11 @@ URL https://djnaoyaman.github.io/earthnumber/#cycles
 
 出典 https://www.fao.org/newsroom/detail/global-deforestation-slows--but-forests-remain-under-pressure--fao-report-shows/en
 
-出典 https://www.cger.nies.go.jp/gcp/news/20251113.html
+FAO FRA 2025では2015–2025年の森林面積の純減少は年平均412万ha。別の系列であるGCB 2026（査読中）の2025年推計では、海が11.7 ± 2.6 Gt CO₂/年、陸域が13.2 ± 3.3 Gt CO₂/年を大気から正味で取り込む。要約のGtC値を44/12倍した概算で、±は1標準偏差。陸域は森林以外も含み、土地利用変化に伴う排出は別項目。
+
+出典 https://doi.org/10.5194/essd-2026-895
+
+出典 https://globalcarbonbudget.org/the-data-hub-2026/the-latest-gcb-data-2026/
 
 ## 光は1秒で、 地球を約7.5周。
 

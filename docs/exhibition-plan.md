@@ -30,6 +30,8 @@
 
 データの新しさは資料ごとに判断する。08の森林純減は2015–2025年平均の412万ha/年、23の海底測量は2026年版28.7%として公表資料と一致。確認した日に数字の対象年を書き換えない。[FAO](https://www.fao.org/interactive/2025/forest-resources-assessment/en/) ／ [GEBCO](https://www.gebco.net/news/release-gebco2026-grid)
 
+**2026-12-10・展示08の更新**：炭素の棒を、GCB 2025版の2024年推計から、[GCB 2026の査読中原稿](https://doi.org/10.5194/essd-2026-895)が公表する2025年推計へ変更。海洋3.2 ± 0.7、陸域3.6 ± 0.9 GtC/年を44/12倍して表示。公表要約の丸め値を使い、[GCP公式配布表](https://globalcarbonbudget.org/the-data-hub-2026/the-latest-gcb-data-2026/)の2025年行も照合した。FAO FRA 2025の森林面積純減（2015–2025年平均）と計算式・操作は維持。
+
 ## 作品とサイトの構成
 
 | 鑑賞する場所 | 最初に見せるもの | 次にできること |
