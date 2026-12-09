@@ -1,0 +1,53 @@
+.water130{--root-blue:#0033ad;--root-border:#c6d5ed}
+.water130 .r-part{display:inline-block;max-width:100%}
+.water130 .r-card{background:#fff;border:1px solid var(--root-border);border-radius:14px;margin:0 0 1.1rem;padding:clamp(.85rem,3.1vw,1.75rem);box-sizing:border-box}
+.water130 .r-card h2,.water130 .r-card h3{margin:.25em 0 .55em;line-height:1.4}
+.water130 .r-card h3{font-size:1.1rem}
+.water130 .r-card p{line-height:1.75;overflow-wrap:anywhere}
+.water130 .r-kicker{letter-spacing:.11em;font-weight:700;font-size:.76rem;color:#33578c;margin:0}
+.water130 .r-control:not([hidden]){display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin:1rem 0;padding:.75rem;background:#edf4ff;border-radius:8px;color:#1b3768}
+.water130 select{max-width:100%;min-height:44px;font:inherit;padding:.4rem .5rem;background:white;border:1px solid #839cc4;border-radius:5px;color:#143568}
+.water130 a:focus-visible,.water130 select:focus-visible,.water130 summary:focus-visible{outline:3px solid var(--root-blue);outline-offset:3px}
+.water130 figure{margin:1.25rem auto 1rem;width:min(100%,610px)}
+.water130 figcaption{margin:.65rem 0;font-size:.87rem;color:#344d68}
+.water130 .r-note{background:#edf4ff;padding:.6rem .8rem;border-radius:6px;color:#263f68}
+.water130 details{margin-top:1rem;padding:.55rem .7rem;background:#eef5ff;border:1px solid #c8d7ef;border-radius:6px}
+.water130 summary{cursor:pointer;font-weight:600;color:#153b74}
+.water130 .r-sources{padding-left:1.2rem}.water130 .r-sources li{margin:.7rem 0}
+
+.water130 table{width:100%;border-collapse:collapse;table-layout:fixed}
+.water130 table caption{text-align:left;font-weight:700;color:#223b61;margin-bottom:.4em}
+.water130 th,.water130 td{padding:clamp(.25em,1.8vw,.6em);line-height:1.45;font-size:clamp(.72rem,2.2vw,1rem);border-bottom:1px solid #d6e2f2;text-align:left;overflow-wrap:anywhere}
+.water130 thead th{background:#edf4ff;color:#183b72}
+.water130 [hidden]{display:none!important}
+.water130 .water-chart{background:#f0f6ff;border:1px solid #b7cee9;border-radius:10px;color:#173868;padding:clamp(.65rem,2.8vw,1.2rem);margin-top:.75rem}
+.water130 .water-chart h3{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.25rem .6rem;margin:0 0 .8rem;font-size:1.16rem}
+.water130 .water-chart h3 span{font-size:.82rem;color:#2c548b;font-weight:650}
+.water130 .water-mode fieldset{margin:.7rem 0 0;padding:.15rem 0;border:0;min-inline-size:0}
+.water130 .water-mode legend{padding:0;font-weight:700;font-size:.85rem;color:#264577}
+.water130 .water-switch{display:flex;flex-wrap:wrap;gap:.45rem .65rem}
+.water130 .water-switch label{display:flex;align-items:center;gap:.45rem;min-height:44px;border:1px solid #adc5e7;background:#f6f9ff;border-radius:8px;padding:.35rem .55rem;color:#214577;font-weight:750;font-size:.9rem;cursor:pointer}
+.water130 .water-switch label:has(:checked){border-color:#0033ad;background:#e7efff;color:#0033ad}
+.water130 .water-switch input{min-width:1rem;min-height:1rem;accent-color:#0033ad;margin:0}
+.water130 .water-switch label:has(:focus-visible){outline:3px solid #0033ad;outline-offset:2px}
+.water130 .water-rail-row{margin:.8rem 0 1rem}
+.water130 .water-rail-row>div:first-child{display:flex;align-items:baseline;justify-content:space-between;gap:.3rem .7rem;flex-wrap:wrap}
+.water130 .water-rail-row b{font-size:.96rem}
+.water130 .water-rail-row strong{font-size:clamp(1.2rem,3.25vw,1.8rem);color:#0033ad;font-variant-numeric:tabular-nums;line-height:1.1}
+.water130 .water-rail-row p{margin:.13rem 0 .35rem;font-size:.82rem;color:#345989}
+.water130 .water-rail{display:block;height:1.35rem;background:#f8fbff;border:1px solid #adc5e7;border-radius:5px;overflow:hidden}
+.water130 .water-rail span{display:block;width:var(--share);height:100%;background:#99bee6}
+.water130 .water-rail .withdrawal{background:#0033ad}
+.water130 .water-figtext,.water130 .water-axis-note{font-size:.9rem;margin:.7rem 0 .1rem}
+.water130 .water-share{width:100%;height:2.25rem;display:flex;border-radius:5px;overflow:hidden;margin:.75rem 0}
+.water130 .water-share span{flex:0 0 var(--share);min-width:0;display:grid;place-items:center;color:white;border-right:1px solid #f0f6ff}
+.water130 .water-share span:last-child{border:0}
+.water130 .water-share b{font-variant-numeric:tabular-nums;font-size:clamp(.7rem,2.2vw,1rem)}
+.water130 .ag{background:#0033ad}.water130 .ind{background:#1672a6}.water130 .mun{background:#396592}
+.water130 .water-key-list{margin:.3rem 0;display:grid;gap:.4rem}
+.water130 .water-key-list div{padding:.4rem 0;border-bottom:1px solid #c8d9f0}
+.water130 .water-key-list div:last-child{border-bottom:0}
+.water130 .water-key-list dt{font-weight:750;display:flex;align-items:center;gap:.5rem}
+.water130 .water-key-list dd{margin:0 0 0 1.28rem;font-size:.87rem}
+.water130 .water-key{width:.78rem;height:.78rem;border-radius:3px;flex:none}
+.water130 .water-note{overflow:hidden;clip-path:inset(50%);width:1px;height:1px;position:absolute;white-space:nowrap;margin:0}

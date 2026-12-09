@@ -1,0 +1,60 @@
+{
+  "scope": "world; 2022 withdrawal from UN SDG report 2025 Extended Goal6 Table 2; resource benchmark is a long-term annual estimate, not 2022",
+  "resourcesKm3PerYearApprox": 43000,
+  "withdrawal2022Km3": 3985.8,
+  "ratioIllustrativePercent": 9.3,
+  "sectorShareSource": "UN WWDR 2026 p.10, rounded shares in 2022",
+  "sectors": [
+    {
+      "key": "ag",
+      "label": "農業",
+      "share": 72,
+      "km3": 2850.4,
+      "example": "田畑のかんがい、家畜の飲み水や飼育施設、水産養殖など。"
+    },
+    {
+      "key": "ind",
+      "label": "工業",
+      "share": 15,
+      "km3": 608.67,
+      "example": "工場での製造や冷却など。"
+    },
+    {
+      "key": "mun",
+      "label": "生活用など",
+      "share": 13,
+      "km3": 527.65,
+      "example": "家庭のほか、公共施設や事業所に水道から供給される水など。"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000397159",
+      "label": "UNESCO／UN-Water『世界水発展報告書 2026』p.10（世界の再生可能な淡水資源と2022年の構成比）",
+      "directPage": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_f260c654-d79c-459a-878e-3c1a02df5be7?_=397159eng.pdf#page=25"
+    },
+    {
+      "url": "https://unstats.un.org/sdgs/report/2025/extended-report/Extended-Report-2025_Goal-6.pdf#page=6",
+      "label": "国連SDGs報告書2025 詳細版・目標6、表2（FAOによる2022年の総取水量と部門別の値）",
+      "summary": "https://unstats.un.org/sdgs/report/2025/goal-06/"
+    },
+    {
+      "url": "https://www.fao.org/aquastat/en/overview/methodology/water-resources/",
+      "label": "FAO AQUASTAT：水資源量の定義・長期平均"
+    },
+    {
+      "url": "https://www.fao.org/aquastat/en/overview/methodology/water-use/",
+      "label": "FAO AQUASTAT：取水の定義と部門区分"
+    },
+    {
+      "url": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/642-water-stress/en",
+      "label": "FAO：水ストレスの定義（SDG 6.4.2）"
+    }
+  ],
+  "exhibit": 130,
+  "checkedOn": "2026-12-10",
+  "withdrawalYear": 2022,
+  "sectorRowsSumKm3": 3986.72,
+  "differenceFromPublishedTotalKm3": 0.92,
+  "warning": "Sector shares follow rounded shares published separately in WWDR 2026, not a recomputation from Table 2. The difference in published sector values is unexplained. Resource quantity is a long-term annual benchmark, not stored water or a 2022 measurement. The cross-source ratio is a magnitude comparison, not water stress, consumption, or available surplus."
+}
