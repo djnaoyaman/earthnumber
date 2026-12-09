@@ -1,0 +1,59 @@
+{
+  "scope": "Three measured cases from different locations and times on horizontal receiving surfaces. Values are not typical levels or lighting design standards.",
+  "unit": "lx",
+  "measure": "horizontal photopic illuminance",
+  "comparison": [
+    {
+      "key": "moon",
+      "label": "明るい満月の夜",
+      "short": "満月の夜",
+      "lux": 0.26,
+      "shown": "0.26",
+      "qualifier": "実測・1時点",
+      "description": "オーストリア・ウィーンの中心から49 km離れた野原。2016年11月14日23:25、月の高さ55.5°。地面と平行な面で測った値。大きく明るい満月に近い、例外的な条件です。",
+      "note": "同じ観測で照度計を月に正対させた0.30 lxは、面の向きが違うので使いません。",
+      "ref": "https://doi.org/10.1093/astrogeo/atx025",
+      "read": "Kyba・Mohar・Posch（2017）「How bright is moonlight?」観測記録",
+      "open": "https://gfzpublic.gfz.de/pubman/item/item_2022891_4/component/file_2029888/2022891.pdf#page=2"
+    },
+    {
+      "key": "street",
+      "label": "街灯のある自転車道",
+      "short": "自転車道",
+      "lux": 14.87,
+      "shown": "14.87",
+      "qualifier": "実測・区間平均",
+      "description": "スウェーデン・リンシェーピングの自転車道。2019年11月25日、現地で測った水平照度を、報告書の全区間で平均した値です。",
+      "note": "同じ道の最小値は2.20 lx。本文の10 lxは要求水準で、実測の平均ではありません。",
+      "ref": "https://www.energimyndigheten.se/forskning-och-innovation/data-om-finansiering-av-forskning-och-innovation/projektdatabas/sokresultat/GetDocument/?documentName=BELYSA_Final+report240627.pdf&id=94a1f559-caaa-4942-99c2-37dd7f506c14#page=41",
+      "read": "スウェーデン・エネルギー庁 BELYSA 最終報告（2024）表7",
+      "projectReport": "https://www.energimyndigheten.se/forskning-och-innovation/data-om-finansiering-av-forskning-och-innovation/projektdatabas/sokresultat/?registrationnumber=2019-002011",
+      "table": 7,
+      "page": 41,
+      "aggregation": "arithmetic mean of point values from the whole studied shared-use path",
+      "minLux": 2.2
+    },
+    {
+      "key": "day",
+      "label": "晴れた夏の昼",
+      "short": "晴れた昼",
+      "lux": 96000,
+      "shown": "約96,000",
+      "qualifier": "実測・観測期間平均（丸め）",
+      "description": "イランのエシュテハールド、ハマダーン、ケルマーン。2007年7〜8月の晴れた15日、9〜15時に測った屋外の水平照度の平均を、約96,000 lxとしています。",
+      "note": "太陽から直接届く光だけでなく、空から散って届く光も含む値。曇りの日や日陰には当てはめられません。",
+      "ref": "https://scialert.net/fulltext/?doi=tasr.2009.158.166#results",
+      "read": "ShekariとGolmohammadi（2009）水平・鉛直照度の実測比較、観測方法と結果",
+      "period": "2007-07-12 to 2007-08-01, 15 clear days",
+      "time": "09:00–15:00 local time",
+      "condition": "three stations, global horizontal outdoor illuminance; measured mean rounded by paper; not predictions"
+    }
+  ],
+  "axis": {
+    "min": 0.1,
+    "max": 100000,
+    "logBase": 10
+  },
+  "exhibit": 129,
+  "checkedOn": "2026-12-10"
+}
