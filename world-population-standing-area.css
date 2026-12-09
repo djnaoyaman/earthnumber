@@ -1,0 +1,31 @@
+.pop128{--root-blue:#0033ad;--root-border:#c6d5ed}
+.pop128 .r-part{display:inline-block;max-width:100%}
+.pop128 .r-card{background:#fff;border:1px solid var(--root-border);border-radius:14px;margin:0 0 1.1rem;padding:clamp(.85rem,3.1vw,1.75rem);box-sizing:border-box}
+.pop128 .r-card h2,.pop128 .r-card h3{margin:.25em 0 .55em;line-height:1.4}
+.pop128 .r-card h3{font-size:1.1rem}
+.pop128 .r-card p{line-height:1.75;overflow-wrap:anywhere}
+.pop128 .r-kicker{letter-spacing:.11em;font-weight:700;font-size:.76rem;color:#33578c;margin:0}
+.pop128 .r-control:not([hidden]){display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin:1rem 0;padding:.75rem;background:#edf4ff;border-radius:8px;color:#1b3768}
+.pop128 select{max-width:100%;min-height:44px;font:inherit;padding:.4rem .5rem;background:white;border:1px solid #839cc4;border-radius:5px;color:#143568}
+.pop128 a:focus-visible,.pop128 select:focus-visible,.pop128 summary:focus-visible{outline:3px solid var(--root-blue);outline-offset:3px}
+.pop128 figure{margin:1.25rem auto 1rem;width:min(100%,610px)}
+.pop128 .pop-map{display:block;width:100%;height:auto}
+.pop128 .pop-map text{font-family:system-ui,sans-serif}
+.pop128 .r-tick{font-size:14px;fill:#344866}
+.pop128 .r-main{font-size:19px;font-weight:800}
+.pop128 figcaption{margin:.65rem 0;font-size:.87rem;color:#344d68}
+.pop128 .r-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:min(2.5vw,1rem);margin:1rem 0}
+.pop128 .r-metrics>div{padding:clamp(.45rem,2vw,1rem);border:1px solid #cfdbef;border-radius:.6rem;background:#f4f8ff}
+.pop128 .r-metrics dt,.pop128 .r-metrics dd{margin:0;font-size:clamp(.79rem,2.5vw,1rem);line-height:1.5}
+.pop128 .r-metrics dd span{display:inline}
+.pop128 .r-metrics strong{color:var(--root-blue);font-size:clamp(.9rem,3vw,1.27rem);white-space:nowrap}
+.pop128 .r-note{background:#edf4ff;padding:.6rem .8rem;border-radius:6px;color:#263f68}
+.pop128 details{margin-top:1rem;padding:.55rem .7rem;background:#eef5ff;border:1px solid #c8d7ef;border-radius:6px}
+.pop128 summary{cursor:pointer;font-weight:600;color:#153b74}
+.pop128 .r-sources{padding-left:1.2rem}.pop128 .r-sources li{margin:.7rem 0}
+
+.pop128 .map-label{font-size:16px;font-weight:750;fill:#1b3d68;paint-order:stroke;stroke:#eaf4ff;stroke-width:3px}
+.pop128 table{width:100%;border-collapse:collapse;table-layout:fixed}
+.pop128 table caption{text-align:left;font-weight:700;color:#223b61;margin-bottom:.4em}
+.pop128 th,.pop128 td{padding:clamp(.25em,1.8vw,.6em);line-height:1.45;font-size:clamp(.72rem,2.2vw,1rem);border-bottom:1px solid #d6e2f2;text-align:left;overflow-wrap:anywhere}
+.pop128 thead th{background:#edf4ff;color:#183b72}

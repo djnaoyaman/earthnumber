@@ -1,0 +1,41 @@
+{
+  "population": 8300678395,
+  "asOf": "2026-07-01",
+  "variant": "Medium",
+  "sheetCell": "Medium variant!M20",
+  "populationSource": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/EXCEL_FILES/1_General/WPP2024_GEN_F01_DEMOGRAPHIC_INDICATORS_COMPACT.xlsx",
+  "tokyoKm2": 2199.94,
+  "tokyoAsOf": "2026-01-01",
+  "map": "Natural Earth 1:10m land 5.1.1",
+  "lat": 35.681,
+  "lon": 139.767,
+  "metersPerUnit": 400,
+  "cases": [
+    {
+      "person": 0.25,
+      "personSideCm": 50.0,
+      "km2": 2075.16959875,
+      "edge": 45.55402944581303,
+      "tokyo": 0.9432846344673037
+    },
+    {
+      "person": 0.5,
+      "personSideCm": 70.71067811865476,
+      "km2": 4150.3391975,
+      "edge": 64.42312626301211,
+      "tokyo": 1.8865692689346074
+    },
+    {
+      "person": 1,
+      "personSideCm": 100,
+      "km2": 8300.678395,
+      "edge": 91.10805889162606,
+      "tokyo": 3.773138537869215
+    }
+  ],
+  "exhibit": 128,
+  "checkedOn": "2026-12-10",
+  "tokyoSource": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_01_sanko.pdf#page=1",
+  "mapSource": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+  "scope": "Population is the WPP medium projection for 1 July 2026. Assigned area is hypothetical. Not measured crowd occupancy, practical assembly capacity, or living space."
+}
