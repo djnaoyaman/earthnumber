@@ -1,0 +1,48 @@
+{
+  "concept": 86,
+  "working_title": "海でつくられた酸素、差し引きでどれくらい？",
+  "status": "source ledger for exhibit 117",
+  "source": {
+    "authors": [
+      "P. D. Quay",
+      "C. Peacock",
+      "K. Björkman",
+      "D. M. Karl"
+    ],
+    "year": 2010,
+    "doi": "10.1029/2009GB003665",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GB003665",
+    "publisher_locator": "§4.4 [49]–[50], equation (4); SD convention [25]",
+    "sampling": "monthly cruises March 2006–February 2008; Station ALOHA, subtropical North Pacific, surface mixed layer",
+    "methods": {
+      "gross": "dissolved oxygen triple isotopes, ¹⁷Δ-GOP",
+      "net": "dissolved oxygen/argon ratio, O₂/Ar-derived NCP",
+      "numerator": "net community oxygen production: gross minus community respiration expressed on the same oxygen basis",
+      "denominator": "gross oxygen production, not net primary production or atmospheric inventory"
+    }
+  },
+  "seasonal_values": {
+    "summer": {
+      "ratio": "0.22",
+      "sd": "0.08",
+      "normalized_per100": 22,
+      "uncertainty_percentage_points": 8,
+      "low_visual": 14,
+      "high_visual": 30
+    },
+    "winter": {
+      "ratio": "0.12",
+      "sd": "0.05",
+      "published_in_main_chart": false,
+      "limitation": "likely underestimated because entrainment elevates the mixed-layer isotope signal"
+    }
+  },
+  "scope_guards": [
+    "For summer retain the source’s season name rather than assigning months; §4.3 [50] doesn't explicitly give the months and other calculations use different labels.",
+    "One SD, not a confidence interval or minimum–maximum of raw observations.",
+    "No interpretation as net export to air or global oxygen supply.",
+    "No 0–200 m annual mean in same axis; not the same layer or time aggregation.",
+    "Do not present 78 as independently measured; do not mix with 115 carbon or 116 carbon stocks."
+  ],
+  "display": 117
+}
