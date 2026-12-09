@@ -1,0 +1,65 @@
+{
+  "id": "leaf-stomata",
+  "source": {
+    "citation": "Monda et al. (2016) Plant Physiology 170:1435–1444, Table I and Materials and Methods, p.1442",
+    "doi": "10.1104/pp.15.01450",
+    "publisher": "https://academic.oup.com/plphys/article/170/3/1435/6114054",
+    "table": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4775119/#T1",
+    "checked_on": "2026-12-10"
+  },
+  "scope": "Rosette leaves of two Arabidopsis thaliana accessions. Table I combines data from adaxial and abaxial epidermal tissues; values are not assigned to one surface and not presented as the sum of counts over both sides of a specific leaf.",
+  "stats": "mean ± standard error in both arrays; rounded counts only for symbolic comparison",
+  "units": {
+    "density": "mm^-2",
+    "pore_length": "µm",
+    "max_pore_area": "µm² (model estimate, not observed opening)",
+    "area_fraction_pct": "% (maximum pore model)"
+  },
+  "geometry": "Equal area square symbols, not a specimen map. Pore plot uses identical length scale, schematic ellipse minor/major ratio 0.5; measured length means and tabulated mean of the maximum pore area are not interchangeable. Gas paths are qualitative, not a flow measurement.",
+  "groups": [
+    {
+      "id": "col",
+      "label": "Col（二倍体）",
+      "density": [
+        182.13,
+        7.12
+      ],
+      "pore_length": [
+        7.79,
+        0.26
+      ],
+      "max_pore_area": [
+        26.13,
+        1.8
+      ],
+      "area_fraction_pct": [
+        0.48,
+        0.03
+      ],
+      "count": 182,
+      "color": "#0033ad"
+    },
+    {
+      "id": "me0",
+      "label": "Me-0",
+      "density": [
+        104.15,
+        3.46
+      ],
+      "pore_length": [
+        14.87,
+        0.5
+      ],
+      "max_pore_area": [
+        93.52,
+        5.92
+      ],
+      "area_fraction_pct": [
+        0.97,
+        0.06
+      ],
+      "count": 104,
+      "color": "#007b78"
+    }
+  ]
+}
