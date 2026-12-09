@@ -1,0 +1,60 @@
+{
+  "exhibit": 119,
+  "verified_on": "2026-12-09",
+  "backlog_id": 88,
+  "habitable_region_volume_km3": {
+    "min": 2000000000,
+    "max": 2300000000,
+    "legacy_table_rounded_ocean_for_comparison_km3": 1000000000,
+    "continental_85_c_km3": 700000000,
+    "continental_122_c_km3": 1000000000,
+    "marine_sediments_km3": 300000000,
+    "oceanic_crust_max_model_120_c_approx_km3": 1000000000,
+    "source": "Magnabosco et al., 2019, Deep Carbon, Table 17.1",
+    "url": "https://www.cambridge.org/core/books/deep-carbon/biogeography-ecology-and-evolution-of-deep-life/FC59FEA2D8660E6555F0AA91822FE417",
+    "scope_note": "Modelled habitable region, not number or volume of organisms, not porewater volume, not verified occupancy, not a statistical interval."
+  },
+  "world_ocean_water_km3": {
+    "value": 1335000000,
+    "source": "Eakins and Sharman, 2010, NOAA ETOPO1 volumes, Table 1",
+    "url": "https://www.ncei.noaa.gov/sites/default/files/2023-01/World%20Ocean%20Volumes.pdf#page=2"
+  },
+  "ratio_at_display_precision": [
+    1.5,
+    1.7
+  ],
+  "deep_life_carbon_mass_gigatonnes": {
+    "min": 15,
+    "max": 23,
+    "source": "Deep Carbon Observatory, 2018 AGU report as published by Marine Biological Laboratory",
+    "url": "https://www.mbl.edu/news/team-totals-immense-amount-carbon-zombie-bacteria-other-deep-life-microbes",
+    "scope_note": "Separate biomass estimate; not wet mass, rock mass, cell count, productivity or a statistical interval."
+  },
+  "marine_sediments_carbon_mass_gigatonnes_separate_estimate": {
+    "value": 4.1,
+    "source": "Kallmeyer et al., 2012, PNAS doi:10.1073/pnas.1203849109",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479597/",
+    "scope_note": "Different source, not a subtractable component of the DCO reported range.",
+    "cells_estimate": "2.9e29",
+    "carbon_mass_per_cell_as_fg_c_assumed": 14,
+    "unrounded_reconstruction_gigatonnes_carbon": "4.06",
+    "prior_published_cell_estimate": "35.5e29",
+    "change_in_estimated_cell_count_percent_rounded": -92,
+    "explanation": "Changed geographic sampling, including low-density open-ocean gyres, and accounted for measured sediment thickness rather than observing temporal decline."
+  },
+  "related_estimates_no_addition": [
+    {
+      "reference": "Magnabosco et al. 2018",
+      "doi": "10.1038/s41561-018-0221-6",
+      "continental_subsurface_cells": [
+        "2e29",
+        "6e29"
+      ],
+      "whole_earth_prokaryotic_biomass_all_habitats_pg_c": [
+        23,
+        31
+      ],
+      "note": "23–31 Pg C is not continental or total deep biomass."
+    }
+  ]
+}

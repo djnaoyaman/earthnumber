@@ -1,0 +1,31 @@
+.deep119{--db-rule:#bfcbe4;--db-pale:#e8effa;--db-ink:#0e234d;--db-muted:#415473;--db-blue:#0033ad}
+.deep119 .db-card{margin:28px 0 12px;padding:17px 15px;border:1px solid var(--db-rule);border-radius:15px;background:#fbfcff;color:var(--db-ink)}
+.deep119 .db-kicker{margin:0 0 6px;color:var(--db-blue);font-weight:750;letter-spacing:.035em;font-size:.87rem}.deep119 .db-card h2{margin:0 0 .45rem;color:var(--db-ink);line-height:1.48}
+.deep119 .db-card p,.deep119 .db-explain p,.deep119 .db-card figcaption{line-height:1.76}
+.deep119 .db-label{display:flex;justify-content:space-between;align-items:baseline;gap:.18rem .72rem;flex-wrap:wrap;margin:1.25rem 0 .38rem;font-variant-numeric:tabular-nums;font-size:clamp(.86rem,3.5vw,1.05rem)}
+.deep119 .db-label span{color:var(--db-blue);font-weight:750}.deep119 .db-track,.deep119 .db-c-track{position:relative;display:flex;background:var(--db-pale);min-height:30px;border-radius:5px;overflow:hidden}
+.deep119 .db-track i{height:30px;display:block}.deep119 .db-ocean{background:#257299}.deep119 .db-underground{background:#0033ad}
+.deep119 .db-hatch{background:repeating-linear-gradient(135deg,#244ca9 0 3px,#d2dff8 3px 7px);border-left:1px solid #fbfcff;border-right:2px solid #244ca9}
+.deep119 .db-ticks{display:flex;justify-content:space-between;font-size:.82rem;color:var(--db-muted);margin-top:3px;font-variant-numeric:tabular-nums}
+.deep119 .db-unit{margin:1px 0;color:var(--db-muted);font-size:.86rem;text-align:right}.deep119 .db-card figcaption{margin-top:.85rem;color:var(--db-muted);font-size:.88rem}
+.deep119 .db-c-track{margin-top:1.4rem;min-height:30px;align-items:center;overflow:visible}.deep119 .db-c-range{height:.38rem;position:absolute;border-radius:5px;background:#235c48}
+.deep119 .db-c-range::before,.deep119 .db-c-range::after{content:"";position:absolute;top:50%;transform:translate(-50%,-50%);width:11px;height:11px;border:2px solid #235c48;background:white;border-radius:50%}
+.deep119 .db-c-range::before{left:0}.deep119 .db-c-range::after{left:100%}
+.deep119 .db-details{padding:0 13px;margin:14px 0;border:1px solid var(--db-rule);border-radius:9px;background:#f8fbff}
+.deep119 .db-details summary{color:#12356d;font-weight:720;padding:11px 0;min-height:44px;cursor:pointer;line-height:1.6}
+.deep119 .db-details p{margin:0 0 .85rem;overflow-wrap:anywhere;line-height:1.76}.deep119 .db-details li,.deep119 .db-steps li{line-height:1.75;margin:.43rem 0;overflow-wrap:anywhere}.deep119 .db-details a{font-size:inherit}
+.deep119 .db-conditions{display:grid;gap:.5rem;grid-template-columns:minmax(0,1fr);margin:0 0 .95rem}.deep119 .db-conditions div{padding:.6rem;background:#eaf0ff;border-radius:6px}.deep119 .db-conditions dt{color:var(--db-muted);font-size:.9rem}.deep119 .db-conditions dd{margin:0;color:var(--db-ink);font-weight:740}
+.deep119 .db-explain{margin-top:34px}.deep119 .db-explain h2{margin-bottom:.5rem}.deep119 :focus-visible{outline:3px solid var(--db-blue);outline-offset:3px}
+@media(min-width:720px){.deep119 .db-card{padding:22px 26px}.deep119 .db-conditions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.deep119 .db-ticks{display:block;position:relative;height:1.3rem}
+.deep119 .db-ticks span{position:absolute;left:var(--at);transform:translateX(-50%)}
+.deep119 .db-ticks span:first-child{transform:none}.deep119 .db-ticks span:last-child{transform:translateX(-100%)}
+.deep119 .db-ticks:not(.db-c-ticks) span:nth-child(2){--at:20%}.deep119 .db-ticks:not(.db-c-ticks) span:nth-child(3){--at:40%}.deep119 .db-ticks:not(.db-c-ticks) span:nth-child(4){--at:60%}.deep119 .db-ticks:not(.db-c-ticks) span:nth-child(5){--at:80%}
+.deep119 .db-c-ticks span:nth-child(2){--at:33.333333%}.deep119 .db-c-ticks span:nth-child(3){--at:66.666667%}.deep119 .db-ticks span:first-child{--at:0%}.deep119 .db-ticks span:last-child{--at:100%}
+.deep119 .db-ticks span:first-child{--at:0%}.deep119 .db-ticks span:last-child{--at:100%}
+.deep119 .db-track i{box-sizing:border-box;flex:none}
+
+.deep119 .db-example-line{padding:.6rem .8rem;border-inline-start:3px solid #0033ad;background:#e5eefc;color:#0a1f5c;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.deep119 .db-example-line sup{line-height:0}
+
+.deep119 main>nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin:1.4rem 0 .25rem}
+.deep119 main>nav a{display:inline-flex;align-items:center;min-height:44px}
