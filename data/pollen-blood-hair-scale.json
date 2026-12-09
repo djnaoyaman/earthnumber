@@ -1,0 +1,64 @@
+{
+  "id": "pollen-blood-hair-scale",
+  "sources_checked_on": "2026-12-10",
+  "uom": "µm",
+  "diagram": "horizontal width only, drawn schematically; plotted dimensions are not a statistic common to the three sources",
+  "ratios": {
+    "hair_to_rbc": "7.92",
+    "pollen_to_rbc": "3.85"
+  },
+  "measures": [
+    {
+      "id": "rbc",
+      "label": "ヒトの赤血球",
+      "plot_um": "7.55",
+      "kind": "固定・染色した血液塗抹標本の平均径",
+      "variation_um": [
+        "5.2",
+        "10.0"
+      ],
+      "variation_label": "2,750個で観察された細胞径の範囲",
+      "n_cells": 2750,
+      "n_smears": 11,
+      "n_people": 6,
+      "source": "https://dm5migu4zj3pb.cloudfront.net/manuscripts/100000/100099/JCI27100099.pdf#page=3",
+      "year": 1927,
+      "method": "ocular micrometer on fixed, stained blood films; each observation measured 250 cells",
+      "source_doi": "10.1172/JCI100099"
+    },
+    {
+      "id": "pollen",
+      "label": "スギの花粉",
+      "plot_um": "29.1",
+      "kind": "中村資料の測定範囲の中点（平均ではない）",
+      "variation_um": [
+        "26.7",
+        "31.5"
+      ],
+      "variation_label": "高知市で採集された中村資料39番の粒径の記載範囲",
+      "source": "https://www.omnh.jp/collection/Pollen/Sub2_PollenMophology_English.html",
+      "name": "Cryptomeria japonica",
+      "specimen": "39",
+      "collection_date": "1970-03-10",
+      "location": "Kochi city"
+    },
+    {
+      "id": "hair",
+      "label": "ヒトの髪の毛",
+      "plot_um": "59.8",
+      "kind": "側頭部の毛幹幅の平均",
+      "sd_um": "8.7",
+      "variation_label": "平均の周りのばらつきを示す標準偏差。実測の最小・最大ではない",
+      "n_people": 90,
+      "age_years": [
+        18,
+        48
+      ],
+      "sample": "adult volunteers in Egypt",
+      "method": "trichoscopy (×50 for image-based analysis)",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9672870/#Tab1",
+      "year": 2022,
+      "source_doi": "10.1159/000524861"
+    }
+  ]
+}
