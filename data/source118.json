@@ -1,0 +1,50 @@
+{
+  "display": 118,
+  "project": 87,
+  "axis_depth_km": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "basis": "陸は地表下、海は海底下。海水の深さを含めず、同一の縦縮尺を用いる。",
+  "confirmed": "2026-12-09",
+  "observations": [
+    {
+      "place": "南アフリカ・ムポネン",
+      "zero": "地表",
+      "kind": "地下水採取点",
+      "reported_depth_m": 2825,
+      "source": "https://doi.org/10.1126/science.1127376",
+      "year": 2006
+    },
+    {
+      "place": "下北半島沖",
+      "zero": "海底",
+      "kind": "異なる手がかりが報告されたおおよその範囲",
+      "displayed_range_km": [
+        1.5,
+        2.5
+      ],
+      "deepest_sample_with_intact_cells_m": 2458,
+      "drilling_and_sediment_recovery_max_m": 2466,
+      "note": "帯全体の連続検出を示さない。2,458 mと2,466 mは同じ図の目盛りではどちらも約2.5 km。",
+      "source": "https://www.sciencemagazinedigital.org/sciencemagazine/24_july_2015?pg=94",
+      "locator": "Science vol. 349, p.420",
+      "doi": "10.1126/science.aaa6882",
+      "year": 2015
+    },
+    {
+      "place": "南海トラフ・C0023",
+      "zero": "海底",
+      "kind": "調査到達深度の概数（生命確認の最深記録ではない）",
+      "displayed_depth_km": 1.2,
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/33273103/",
+        "https://doi.org/10.14379/iodp.proc.370.101.2017"
+      ],
+      "year": 2020
+    }
+  ],
+  "scope": "三つの調査事例であり、地球全体の生息限界や世界記録、同じ種類の証拠を示すものではない。"
+}
