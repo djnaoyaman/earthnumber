@@ -289,7 +289,7 @@ URL https://djnaoyaman.github.io/earthnumber/#cloud
 青い立方体は選んだ一辺、破線は一辺 2.0 km の基準。点は水滴を表す記号で、数や大きさは実物を表していません。自然の雲の形や実際の水滴の量はさまざまです。
 
 出典 https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh
-参考 https://giovanni.gsfc.nasa.gov/giovanni/doc/glossary/Giovanni_Variable_Definitions_Glossary.html#cloud-liquid-water
+参考 https://giovanni.gsfc.nasa.gov/giovanni/doc/glossary/Giovanni_Variable_Definitions_Glossary.html#h.xrqgo1pbnp89
 
 ## 宇宙から、小さなちりが 地球に届いている。
 
