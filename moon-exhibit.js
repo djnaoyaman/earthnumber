@@ -19,7 +19,7 @@
     meters.textContent = distance;
     scales.style.setProperty('--moon-total', (years * 100 / maximum) + '%');
     scales.style.setProperty('--moon-first', Math.min(100, years) + '%');
-    slider.setAttribute('aria-valuetext', yearsText + '、' + distance + 'メートル');
+    slider.setAttribute('aria-valuetext', yearsText + '、' + (years > 0 ? '約' : '') + distance + 'メートル');
     presets.forEach(button => button.setAttribute('aria-pressed', Number(button.dataset.moonYears) === years));
   }
   const playback = gallery.querySelector('[data-command="play"]');
@@ -31,6 +31,7 @@
     slider.value = button.dataset.moonYears;
     slider.dispatchEvent(new Event('input', {bubbles: true}));
   }));
+  [slider, ...presets, ...gallery.querySelectorAll('[data-player=moon] button')].forEach(control => { control.disabled = false; });
   window.earthMoon = {render};
   render();
 })();

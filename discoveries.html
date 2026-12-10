@@ -32,7 +32,7 @@
           <path class="moon-crosshair" d="M113 0v19m0 120v20M32 79h21m120 0h25"/>
         </svg>
       </div>
-      <p class="moon-reading"><span class="moon-reading-label"><output id="moonYearsLabel" for="moonYears">100年</output>で増えるきょり</span><span class="moon-amount"><span id="moonResult">3.80</span><small>m</small></span></p>
+      <p class="moon-reading"><span class="moon-reading-label"><output id="moonYearsLabel" for="moonYears">100年</output>分の増加量（試算）</span><span class="moon-amount"><span id="moonResult">3.80</span><small>m</small></span></p>
       <div class="moon-scales" id="moonScales" style="--moon-total:10%;--moon-first:100%">
         <div class="moon-scale moon-scale-total">
           <div class="moon-scale-head"><span>全体のものさし</span><span>0〜38 m</span></div>
@@ -45,22 +45,22 @@
           <div class="moon-ticks" aria-hidden="true"><span>0</span><span>0.95</span><span>1.90</span><span>2.85</span><span>3.80 m</span></div>
         </div>
       </div>
-      <figcaption id="moon-caption">測っているのは、地球から月までのきょりの<strong>増えた分だけ</strong>。今の平均の速さ（1年に約3.8 cm）を使った計算です。</figcaption>
+      <figcaption id="moon-caption">図に出るのは、月までのきょりそのものではなく<strong>増える分</strong>。測距から求めた長期の平均（1年に約3.8 cm）が一定だとして計算しています。</figcaption>
     </figure>
     <div class="moon-controls">
-      <div><label for="moonYears">くらべる年数を変える</label><input id="moonYears" max="1000" min="0" type="range" value="100" aria-valuetext="100年、3.80メートル"></div>
+      <div><label for="moonYears">くらべる年数を変える</label><input id="moonYears" max="1000" min="0" type="range" value="100" aria-valuetext="100年、約3.80メートル" disabled></div>
       <div class="moon-presets" aria-label="年数の見本">
-        <button type="button" data-moon-years="1" aria-pressed="false">1年</button>
-        <button type="button" data-moon-years="10" aria-pressed="false">10年</button>
-        <button type="button" data-moon-years="100" aria-pressed="true">100年</button>
-        <button type="button" data-moon-years="1000" aria-pressed="false">1,000年</button>
+        <button type="button" data-moon-years="1" aria-pressed="false" disabled>1年</button>
+        <button type="button" data-moon-years="10" aria-pressed="false" disabled>10年</button>
+        <button type="button" data-moon-years="100" aria-pressed="true" disabled>100年</button>
+        <button type="button" data-moon-years="1000" aria-pressed="false" disabled>1,000年</button>
       </div>
     </div>
-    <noscript><p>この図は100年分（3.80 m）です。ほかの年数を試すにはJavaScriptを有効にしてください。</p></noscript>
+    <noscript><p>この図は100年分（約3.80 m）の試算です。JavaScriptなしでも、1年分は約0.038 m、1,000年分は約38 mと比べられます。</p></noscript>
   </div>
-  <div class="play-set" data-player="moon"><button aria-label="年数を0に戻す" data-command="reset" type="button">⏪</button><button aria-label="停止" data-command="stop" type="button">■</button><button aria-label="再生" aria-pressed="false" data-command="play" type="button">▶</button><button aria-label="速く進む" data-command="fast" type="button">⏩</button><output>手動で操作できます</output></div>
-  <details class="science-detail"><summary>もっとくわしく・計算のきまり</summary><p class="note">地球からレーザー光を送り、月の<ruby>反射板<rt>はんしゃばん</rt></ruby>から返るまでの時間で、きょりを調べます。NASAが示す代表値は年3.8 cm。増えるきょり［m］＝ 0.038 × 年数。この式は今の平均の速さが一定だと仮定したくらべ方で、過去や未来の実際のきょりを予測しません。月の絵は目もりとは別の<ruby>模式図<rt>もしきず</rt></ruby>で、月そのものの大きさや地球からの全体のきょりを表していません。再生では100年分を約10秒で進めます。</p></details>
-  <div class="moon-links"><a class="source" href="https://ilrs.gsfc.nasa.gov/science/scienceContributions/lunar.html" rel="noopener noreferrer" target="_blank">出典：NASA · 月レーザー<ruby>測距<rt>そっきょ</rt></ruby> ↗</a><a href="discoveries.html#moon-recession">この展示のURL ↗</a><a href="#rain-volume">次：雨の水量 ↗</a><a href="moon.html">共有画像と授業の問い ↗</a></div>
+  <div class="play-set" data-player="moon"><button aria-label="年数を0に戻す" data-command="reset" type="button" disabled>⏪</button><button aria-label="停止" data-command="stop" type="button" disabled>■</button><button aria-label="再生" aria-pressed="false" data-command="play" type="button" disabled>▶</button><button aria-label="速く進む" data-command="fast" type="button" disabled>⏩</button><output>手動で操作できます</output></div>
+  <details class="science-detail"><summary>もっとくわしく・計算のきまり</summary><p class="note">地球の観測所から月面の<ruby>反射板<rt>はんしゃばん</rt></ruby>へレーザー光を送り、返ってくるまでの往復時間（平均で約2.5秒）を測ります。単純に考えると、光の速さ×往復時間÷2が片道のきょりです。長年の観測を重ねて、月が年に約3.8 cm遠ざかる傾向を求めました。増えるきょり［m］＝ 0.038 × 年数。この式は今の平均の速さが一定だと仮定したくらべ方で、過去や未来の実際のきょりを予測しません。月の絵は目もりとは別の<ruby>模式図<rt>もしきず</rt></ruby>で、月そのものの大きさや地球からの全体のきょりを表していません。再生では100年分を約10秒で進めます。</p></details>
+  <div class="moon-links"><a class="source" href="https://ilrs.gsfc.nasa.gov/science/scienceContributions/lunar.html" rel="noopener noreferrer" target="_blank">出典：ILRS · 月レーザー<ruby>測距<rt>そっきょ</rt></ruby> ↗</a><a class="source" href="https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/" rel="noopener noreferrer" target="_blank">NASA：往復時間と距離の変化 ↗</a><a href="discoveries.html#moon-recession">この展示のURL ↗</a><a href="#rain-volume">次：雨の水量 ↗</a><a href="moon.html">共有画像と授業の問い ↗</a></div>
 </section><section class="exhibit water" data-genre="water" data-level="basic" id="rain-volume" data-rain-area="100" data-rain-mm="1" data-liters="100" data-tile-liters="1">
 <div class="section-head"><span>33 / RAINFALL</span><span>雨1 mmは、少ない？</span><a class="learning-badge" href="exhibits.html?level=basic&amp;genre=water">基本的知識 / 海洋・水循環</a></div>
 <div class="rain-gallery">
@@ -140,7 +140,7 @@
 <div class="play-set" data-player="ocean"><button aria-label="海面に戻す" data-command="reset" type="button">⏪</button><button aria-label="停止" data-command="stop" type="button">■</button><button aria-label="再生" aria-pressed="false" data-command="play" type="button">▶</button><button aria-label="速く進む" data-command="fast" type="button">⏩</button><output>手動で操作できます</output></div>
 <details class="science-detail"><summary>もっとくわしく・計算のきまり</summary><p class="note">絶対圧力 P = P₀ + ρgh。P₀（海面の標準大気圧）=101,325 Pa、海水の<ruby>密度<rt>みつど</rt></ruby>ρ=1,025 kg/m³、重力加速度g=9.80665 m/s²を一定とする模型です。水だけの増加分（ゲージ圧）はρgh。海面では1.0 atm＋0.0 atm、水深100 mでは1.0 atm＋約9.9 atm＝約10.9 atm。深海では海水の圧縮などで実測とずれるため、表示は精密な観測値ではありません。艇の形・大きさは模式で、潜れる深さを示すものではありません。通常再生は模型の水深を毎秒200 mずつ進めます。</p></details>
 <div class="oc-links"><a class="source" href="https://oceanservice.noaa.gov/facts/pressure.html" rel="noopener noreferrer" target="_blank">出典：NOAA · 深さと海の圧力 ↗</a><a href="#rain-volume">前：雨1 mmの水量</a><a href="index.html#water">次：すべての水を一滴に ↗</a></div>
-</section></main><div class="brand-strip"><span>EARTH NUMBER</span><div class="brand-logos"><a aria-label="MINERALion公式サイト（別タブで開く）" href="https://mineralion.jp/" rel="noopener noreferrer" target="_blank"><img alt="MINERALion" height="162" loading="lazy" src="assets/mineralion-logo.png" width="888"/></a><a aria-label="THEMAROX公式サイト（別タブで開く）" href="https://themarox.jp/" rel="noopener noreferrer" target="_blank"><img alt="THEMAROX™" height="300" loading="lazy" src="assets/themarox-logo.png" width="273"/></a></div></div><footer><a class="footer-brand" href="#"><img class="brand-lockup" src="assets/earth-number-logo-reversed.svg?v=20261031-c" width="360" height="154" alt="Earth Number" decoding="async"/></a><a href="exhibits.html">全35展示を見る ↗</a><span>ONE PLANET. COUNTLESS DISCOVERIES.</span><a href="author.html">作者と作品 ↗</a><button aria-label="このページを共有" class="share-button" data-share="" type="button">SHARE ↗</button><a href="#">BACK TO TOP ↑</a><span aria-live="polite" class="share-status" role="status"></span><span class="brand-updated">最終更新：<time datetime="2026-10-31">2026.10.31</time>（ブランド表示）</span></footer><script src="ocean-exhibit.js?v=20261204-1"></script><script src="moon-exhibit.js?v=20261204-1"></script><script src="rain-exhibit.js?v=20261204-1"></script><script>
+</section></main><div class="brand-strip"><span>EARTH NUMBER</span><div class="brand-logos"><a aria-label="MINERALion公式サイト（別タブで開く）" href="https://mineralion.jp/" rel="noopener noreferrer" target="_blank"><img alt="MINERALion" height="162" loading="lazy" src="assets/mineralion-logo.png" width="888"/></a><a aria-label="THEMAROX公式サイト（別タブで開く）" href="https://themarox.jp/" rel="noopener noreferrer" target="_blank"><img alt="THEMAROX™" height="300" loading="lazy" src="assets/themarox-logo.png" width="273"/></a></div></div><footer><a class="footer-brand" href="#"><img class="brand-lockup" src="assets/earth-number-logo-reversed.svg?v=20261031-c" width="360" height="154" alt="Earth Number" decoding="async"/></a><a href="exhibits.html">全35展示を見る ↗</a><span>ONE PLANET. COUNTLESS DISCOVERIES.</span><a href="author.html">作者と作品 ↗</a><button aria-label="このページを共有" class="share-button" data-share="" type="button">SHARE ↗</button><a href="#">BACK TO TOP ↑</a><span aria-live="polite" class="share-status" role="status"></span><span class="brand-updated">最終更新：<time datetime="2026-10-31">2026.10.31</time>（ブランド表示）</span></footer><script src="ocean-exhibit.js?v=20261204-1"></script><script src="moon-exhibit.js?v=20261204-1-recession32"></script><script src="rain-exhibit.js?v=20261204-1"></script><script>
 'use strict';const q=s=>document.querySelector(s);const inputs={moon:q('#moonYears'),rain:q('#rainMm'),ocean:q('#oceanDepth')};let playing={moon:false,rain:false,ocean:false},rates={moon:1,rain:1,ocean:1};
 function fitNumbers(){document.querySelectorAll('.new-number').forEach(e=>{e.style.removeProperty('font-size');if(e.scrollWidth>e.clientWidth)e.style.fontSize=(parseFloat(getComputedStyle(e).fontSize)*e.clientWidth/e.scrollWidth*.95)+'px'})}window.addEventListener('resize',fitNumbers);document.fonts.ready.then(fitNumbers);function update(){requestAnimationFrame(fitNumbers);window.earthMoon?.render();window.earthRain?.render();window.earthOcean?.render();}
 Object.values(inputs).forEach(i=>i.addEventListener('input',update));q('#rainArea').addEventListener('change',update);
