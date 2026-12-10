@@ -18,7 +18,6 @@ $('.rotation-diagram').innerHTML='<div class="day-comparison"><span>1秒を、10
 $('.sonar-sweep')?.remove();appendSvgLabel($('#seafloorGrid'),'青287マス ÷ 全部1000マス = 28.7%。マスの場所は、実際の地図とは関係ありません。');
 // Geophysical plates: move a single measured plate, so distance and direction agree.
 const plateUpdate=updatePlate;updatePlate=function(){plateUpdate();const dist=+$('#plateSpeed').value*+$('#plateYears').value/100;$('.plate-left').style.transform='none';$('.plate-right').style.transform=`translateX(${dist*1.3}px)`;$('.plate-left').textContent='くらべる位置';$('.plate-right').textContent='動く板 →'};$('#plateSpeed').oninput=updatePlate;$('#plateYears').oninput=updatePlate;updatePlate();$('.plate-scene>span').textContent='図では1 mを1.3 pxにして、板が進む向きときょりをくらべます。';
-const cloudHandler=$('#cloudSize').oninput;$('#cloudSize').oninput=()=>{cloudHandler();$('#cloudObject').style.scale=+$('#cloudSize').value/2};$('#cloudSize').oninput();$('#cloudObject>span').textContent='小さな水のつぶ';
 // Temperature bars share a zero-degree baseline; lengths are 6000 : 5500.
 $$('.heat-compare>div>div')[0].style.width='100%';$$('.heat-compare>div>div')[1].style.width=(5500/6000*100)+'%';appendSvgLabel($('.heat-compare'),'どちらも0℃からの温度でくらべた棒です。');
 // The moving ants remain an illustration; a quantitative strip answers the slider.

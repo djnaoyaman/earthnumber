@@ -1,0 +1,27 @@
+/* Only exhibit 20. The card, logo, headline and surrounding page are unchanged. */
+#cloud #cloud20-control input{margin-bottom:.15rem}
+#cloud .cloud20-range{display:block;font-size:.8rem;color:#273e69;margin-top:.22rem}
+#cloud .cloud20-result > p{font-weight:650;line-height:1.5;color:#1a335f}
+#cloud .cloud20-result .value{font-size:clamp(2.9rem,9vw,7.25rem);white-space:nowrap}
+#cloud .cloud20-model{box-sizing:border-box;min-width:0;max-width:100%;margin:1.1rem 0 .8rem;background:#f6f9ff;border:1px solid #d4e2f2;border-radius:.72rem;padding:clamp(.6rem,2vw,1.1rem);color:#213b64}
+#cloud .cloud20-figure{display:block;width:min(100%,31rem);height:auto;margin:0 auto}
+#cloud .cloud20-figure path{stroke-width:1.8;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+#cloud #cloud20-cube .cloud20-front{fill:#e2f1ff;stroke:#3679cb}
+#cloud #cloud20-cube .cloud20-side{fill:#a9d3fc;stroke:#3679cb}
+#cloud #cloud20-cube .cloud20-top{fill:#f7fcff;stroke:#3679cb}
+#cloud .cloud20-reference{fill:none;stroke:#567a9f;stroke-dasharray:5 5;opacity:.58}
+#cloud .cloud20-drops{fill:#2873cf}
+#cloud #cloud20-caption{display:flex;flex-wrap:wrap;gap:.38rem 1rem;border-block-start:1px solid #d9e4f1;padding-block-start:.58rem;font-size:.88rem;line-height:1.55}
+#cloud #cloud20-caption span:last-child{flex-basis:100%}
+#cloud #cloud20-caption i{display:inline-block;width:.7em;height:.7em;border-radius:2px;background:#3679cb}
+#cloud #cloud20-caption span:nth-child(2) i{background:transparent;border:1px dashed #567a9f}
+#cloud .cloud20-equation{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;margin:0 0 .8rem}
+#cloud .cloud20-equation div{box-sizing:border-box;padding:.6rem clamp(.38rem,2vw,.95rem);background:#f6f9ff;border:1px solid #d4e2f2;border-radius:.48rem;min-width:0}
+#cloud .cloud20-equation dt{margin:0;font-size:.79rem;line-height:1.35;font-weight:650;color:#36537a}
+#cloud .cloud20-equation dd{margin:.28rem 0 0;font-size:clamp(.93rem,3.25vw,1.52rem);white-space:nowrap;font-weight:780;font-variant-numeric:tabular-nums;color:#003395}
+#cloud .cloud20-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:520px){
+ #cloud .cloud20-equation{grid-template-columns:1fr}
+ #cloud .cloud20-equation div{display:grid;grid-template-columns:minmax(0,1fr) minmax(8.4rem,auto);align-items:center;gap:.25rem .4rem}
+ #cloud .cloud20-equation dd{margin:0;text-align:right}
+}

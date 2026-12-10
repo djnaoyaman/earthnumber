@@ -2,7 +2,30 @@
 chapters.push(['cloud','雲の水滴の重さ','WEATHER'],['dust','宇宙からの塵','COSMIC'],['rotation','一日の長さの変化','GEOPHYSICS'],['seafloor','海底の未測量領域','OCEAN'],['gold','海水中の金','OCEAN'],['ridge','海底の山脈','OCEAN'],['plates','プレートの動く速さ','GEOLOGY'],['coreheat','地球内部の温度','GEOLOGY'],['fungus','巨大な菌類個体','BIOLOGY'],['ants','地球のアリの数','BIOLOGY'],['bacteria','体内の細菌の数','BIOLOGY'],['minerals','鉄と地球のミネラル','ELEMENTS']);renderMenu();refreshSources();
 const newIds=['cloud','dust','rotation','seafloor','gold','ridge','plates','coreheat','fungus','ants','bacteria','minerals'];newIds.forEach(id=>sectionObserver.observe($('#'+id)));
 const openedAt=performance.now();
-$('#cloudSize').oninput=()=>{const km=+$('#cloudSize').value,mass=500*km**3;$('#cloudLabel').textContent=km.toFixed(1)+' km';$('#cloudNum').textContent=mass.toLocaleString('en-US',{maximumFractionDigits:0});$('#cloudElephants').textContent='5 tのゾウなら、'+(mass/5).toLocaleString('ja-JP',{maximumFractionDigits:0})+'頭分。';$('#cloudObject').style.scale=.5+km*.4};$('#cloudSize').oninput();
+{
+ const slider=document.getElementById('cloudSize');
+ const format=(value,maximumFractionDigits)=>value.toLocaleString('ja-JP',{maximumFractionDigits});
+ const redraw=()=>{
+  const tenths=Math.round(Number(slider.value)*10);
+  const side=tenths/10;
+  const volume=tenths**3/1000;
+  const mass=tenths**3/2;
+  const sideLabel=side.toFixed(1)+' km';
+  const volumeLabel=format(volume,3)+' km³';
+  const amount=format(mass,1);
+  $('#cloudLabel').textContent=sideLabel;
+  $('#cloud20-edge').textContent=sideLabel;
+  $('#cloud20-volume').textContent=volumeLabel;
+  $('#cloudNum').textContent=amount;
+  $('#cloud20-mass').textContent=amount+' t';
+  $('#cloud20-cube').setAttribute('transform','translate(190 155) scale('+(tenths/20)+') translate(-190 -155)');
+  slider.setAttribute('aria-valuetext',sideLabel);
+  return '一辺'+sideLabel+'。体積'+volumeLabel+'。水滴は'+amount+'トン。空気・水蒸気・氷を除く。';
+ };
+ slider.addEventListener('input',redraw);
+ slider.addEventListener('change',()=>{$('#cloud20-announcement').textContent=redraw()});
+ redraw();
+}
 $('#dustScene').insertAdjacentHTML('beforeend',Array.from({length:24},(_,i)=>`<i style="left:${(i*47)%100}%;animation-delay:${-i*.43}s;animation-duration:${4+i%5}s"></i>`).join(''));let dustElapsed=0,dustLast=performance.now();setInterval(()=>{const now=performance.now();if(!allMotionPaused&&!document.hidden)dustElapsed+=(now-dustLast)/1000;dustLast=now;$('#dustNum').textContent=(dustElapsed*100000/86400).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});$('#plateNano').textContent=(dustElapsed*(+$('#plateSpeed').value)*1e7/(365.25*86400)).toFixed(1)},100);
 $('#rotationYears').oninput=()=>{const y=+$('#rotationYears').value;$('#rotationLabel').textContent=y.toLocaleString('ja-JP')+'年';$('#rotationNum').textContent=(y/100*1.8).toFixed(1)};
 $('#seafloorGrid').innerHTML=Array.from({length:1000},(_,i)=>`<i class="${(i*47)%1000<287?'mapped':''}"></i>`).join('');

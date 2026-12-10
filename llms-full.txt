@@ -278,19 +278,18 @@ OECDの2019年使用量460 Mt（繊維・添加剤を含む）。廃プラスチ
 
 出典 https://www.oecd.org/en/publications/global-plastics-outlook_de747aef-en/full-report/component-7.html
 
-## ふわふわの雲にも、 たくさんの水。
+## 雲の水滴をぜんぶ集めたら何トン？
 
 URL https://djnaoyaman.github.io/earthnumber/#cloud
 
-雲は、とても小さな水のつぶなどが集まったものです。大きさを決めて、雲の中の水だけの重さを計算します。
+白い雲を立方体に見立て、小さな液体の水滴だけの質量を見積もります。空気、水蒸気、氷の質量は入れていません。
 
-やってみよう 雲の大きさを変えよう。図の雲と、水の重さの数字が変わります。
+米国地質調査所（USGS、2019年）の積雲の計算例に従い、液体の水が 1 m³ あたり 0.5 g ずつ入っていると仮定。一辺 1.0 km なら、体積 1 km³ で水滴 500,000 kg（500 t）。一辺 2.0 km なら、体積 8 km³、水滴 4,000 t。幅・高さ・奥行きがそれぞれ2倍で、体積と水滴の質量は8倍です。
 
-USGSの積雲の例に基づく水滴質量の模型です。積乱雲すべての重さではなく、雲に含まれる空気や水蒸気の質量は除いています。微小な水滴の落下の遅さや上昇気流などが関わり、500トンの塊が浮いているわけではありません。ゾウ1頭5 tは比較の仮定です。
-
-雲の種類や中の水の量で、重さは変わります。小さな水のつぶは、上向きの空気の流れなどに支えられています。
+青い立方体は選んだ一辺、破線は一辺 2.0 km の基準。点は水滴を表す記号で、数や大きさは実物を表していません。自然の雲の形や実際の水滴の量はさまざまです。
 
 出典 https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh
+参考 https://giovanni.gsfc.nasa.gov/giovanni/doc/glossary/Giovanni_Variable_Definitions_Glossary.html#cloud-liquid-water
 
 ## 宇宙から、小さなちりが 地球に届いている。
 
