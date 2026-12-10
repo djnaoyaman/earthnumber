@@ -16,7 +16,7 @@ const dnaHandler=$('#dnaCells').oninput;function drawDna(){const n=+$('#dnaCells
 // Stop a rotating grid from pretending to demonstrate changes in day length.
 const dayHandler=$('#rotationYears').oninput;$('#rotationYears').oninput=()=>{dayHandler();const ms=+$('#rotationYears').value/100*1.8;$('#dayRuler').style.setProperty('--day-fill',ms/1000*100+'%');$('#dayReadout').textContent=ms.toFixed(1)+'ミリ秒は、1秒の'+(ms/10).toFixed(2)+'%です。';$('#rotationYears').setAttribute('aria-valuetext',$('#rotationLabel').textContent+'。換算した差は約'+ms.toFixed(1)+'ミリ秒。')};$('#rotationYears').oninput();
 // Temperature bars share a zero-degree baseline; lengths are 6000 : 5500.
-$$('.heat-compare>div>div')[0].style.width='100%';$$('.heat-compare>div>div')[1].style.width=(5500/6000*100)+'%';appendSvgLabel($('.heat-compare'),'どちらも0℃からの温度でくらべた棒です。');
+// #coreheat uses the same zero-based SVG figure with or without JavaScript.
 // The moving ants remain an illustration; a quantitative strip answers the slider.
 const antKey=document.createElement('p');antKey.id='antCompare';antKey.className='visual-key';$('#antParade').insertAdjacentElement('afterend',antKey);const antHandler=$('#antPeople').oninput;$('#antPeople').oninput=()=>{antHandler();antKey.textContent='人が'+$('#antPeople').value+'億人いると考えると、1人あたりアリ'+$('#antNum').textContent+'万匹分です。'};$('#antPeople').oninput();
 // Each marker represents exactly one trillion cells, with equal shapes and size.
