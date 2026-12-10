@@ -42,7 +42,21 @@ $('#plateElapsed').hidden=false;
 updatePlate();
 const antSvg='<svg viewBox="0 0 60 40"><path d="M12 20L5 7M12 20L4 32M27 20L22 5M27 20L22 36M40 20L49 8M40 20L50 34" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="20" rx="6" ry="5" fill="currentColor"/><ellipse cx="27" cy="20" rx="7" ry="5" fill="currentColor"/><ellipse cx="43" cy="20" rx="10" ry="7" fill="currentColor"/></svg>';
 $('#antParade').innerHTML=Array.from({length:18},(_,i)=>`<i style="animation-delay:${-i*.4}s;left:${i%9*11}%;top:${i<9?18:61}%">${antSvg}</i>`).join('');const antPeople=$('#antPeople');antPeople.disabled=false;antPeople.oninput=()=>{const p=+antPeople.value;$('#antPeopleLabel').textContent=p+'億人';$('#antNum').textContent=(2e16/(p*1e8)/1e4).toFixed(0);$('#ant-example').textContent='アリ約2京匹 ÷ 人'+p+'億人。';};
-$('#microScene').innerHTML=Array.from({length:38},(_,i)=>`<i style="left:${(i*29.2)%94}%;top:${(i*37.3)%85}%;animation-delay:${-i*.7}s;transform:rotate(${i*37}deg)"></i>`).join('');$$('[data-bacteria]').forEach(b=>b.onclick=()=>{$('#bacteriaNum').textContent=b.dataset.bacteria;$$('[data-bacteria]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b)});$('#microScene').classList.toggle('human-cells',b.dataset.bacteria==='30')});
+$('#microScene').innerHTML=Array.from({length:38},(_,i)=>`<i style="left:${(i*29.2)%94}%;top:${(i*37.3)%85}%;animation-delay:${-i*.7}s;transform:rotate(${i*37}deg)"></i>`).join('');{
+ const buttons=$$('#bacteriaTabs [data-bacteria]');
+ for(const b of buttons){
+  b.disabled=false;
+  b.addEventListener('click',()=>{
+   const human=b.dataset.bacteria==='30';
+   const label=human?'ヒト細胞':'細菌';
+   $('#bacteriaNum').textContent=b.dataset.bacteria;
+   $('#bacteriaWhat').textContent=label+'の数（推計）';
+   $('#bacteriaAnnounce').textContent=label+'は約'+b.dataset.bacteria+'兆個';
+   for(const x of buttons){x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));}
+   $('#microScene').classList.toggle('human-cells',human);
+  });
+ }
+}
 const minerals=[['Fe','鉄',32.1,26,'核の主要成分。マントルや地殻にも鉱物中の元素として含まれます。'],['Mg','マグネシウム',13.9,12,'マントルのケイ酸塩鉱物を構成する主要元素のひとつ。'],['Si','ケイ素',15.1,14,'酸素などと結びつき、岩石を構成する多くの鉱物の骨格に。'],['Ca','カルシウム',1.5,20,'ケイ酸塩鉱物や炭酸塩鉱物などに含まれる元素。'],['Al','アルミニウム',1.4,13,'長石など、地殻の多くの鉱物を構成します。'],['Ni','ニッケル',1.8,28,'鉄とともに核の主要な金属元素のひとつ。'],['S','硫黄',2.9,16,'硫化物などに含まれ、核の軽元素としても議論されます。'],['O','酸素',30.1,8,'地球全体でも大きな割合を占める元素。大半は気体ではなく鉱物中にあります。']];
 $('#mineralTable').innerHTML=minerals.map((m,i)=>`<button data-mineral="${i}" aria-pressed="${i===0}" class="${i===0?'active':''}"><small>${m[3]}</small><strong>${m[0]}</strong><span>${m[1]}</span><b>${m[2]}%</b></button>`).join('');
 function selectMineral(i){const m=minerals[i],mass=5.9722e24*m[2]/100,exp=Math.floor(Math.log10(mass));$('#mineralTitle').textContent=m[0]+' / '+m[1];$('#mineralPct').textContent=m[2];$('#mineralMantissa').textContent=(mass/10**exp).toFixed(2);$('#mineralExponent').textContent=exp;$('#mineralText').textContent=m[4];$('#mineralFill').style.width=m[2]+'%';$$('[data-mineral]').forEach((b,k)=>{b.classList.toggle('active',i===k);b.setAttribute('aria-pressed',i===k)})}$$('[data-mineral]').forEach(b=>b.onclick=()=>selectMineral(+b.dataset.mineral));selectMineral(0);
