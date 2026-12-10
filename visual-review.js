@@ -44,7 +44,6 @@ mammalLegend.forEach(button => {
   });
 });
 // One common baseline makes the ridge's total length comparable to Earth's circumference.
-const ridge=$('#ridge .ridge-lines');ridge.setAttribute('viewBox','0 0 1000 200');ridge.innerHTML='<text x="0" y="25" fill="currentColor" font-size="18">海の底の山なみ　65,000 km</text><rect x="0" y="40" width="1000" height="30" fill="#0033AD"/><text x="0" y="110" fill="currentColor" font-size="18">地球を1周　40,075 km</text><rect x="0" y="125" width="616.54" height="30" fill="#819CCF"/>';ridge.setAttribute('aria-label','同じ縮尺の棒で比較。中央海嶺65000km、赤道1周40075km。約1.62周分。');
 // All branches belong to one connected underground individual.
 const trunk=document.createElementNS(svgNS,'path');trunk.setAttribute('d','M50 130H950');trunk.setAttribute('stroke','currentColor');trunk.setAttribute('fill','none');$('#fungusNetwork').prepend(trunk);
 $('#bacteria .science-detail .note').textContent='Sender et al.（2016）のモデルによる概数。個人差や体格、年齢、測定法で変わり、すべての人で細菌が多いという意味ではありません。比は約1.3対1で、同じ桁の数。細菌の推定質量は約0.2 kgです。図は1つの印を1兆個分とし、実際の大きさは表していません。';
