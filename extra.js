@@ -25,6 +25,26 @@ if (speciesToggle&&speciesGrid&&speciesNum&&speciesState) {
     speciesGrid.classList.toggle('highlight-known',showKnown);
   };
 }
-$('#plasticDiameter').oninput=()=>{const cm=+$('#plasticDiameter').value,d=cm/100,lengthKm=460e9/950/(Math.PI*(d/2)**2)/1000,laps=lengthKm/40075;$('#plasticLabel').textContent=cm+' cm';$('#plasticNum').textContent=laps.toLocaleString('en-US',{maximumFractionDigits:0});$('#plasticLength').textContent='総延長 約'+lengthKm.toLocaleString('ja-JP',{maximumFractionDigits:0})+' km';{const path=$('.plastic-loops path');if(path)path.style.strokeWidth=Math.max(1,cm/3)}};$('#plasticDiameter').oninput();
+const plasticDiameterInput=$('#plasticDiameter');
+const plasticRopeForDiameter=cm=>{
+  const crossSection=Math.PI*(cm/200)**2;
+  const lengthKm=460e9/950/crossSection/1000;
+  return {lengthKm,laps:lengthKm/40075};
+};
+function updatePlasticRope(){
+  const cm=Number(plasticDiameterInput.value);
+  const {lengthKm,laps}=plasticRopeForDiameter(cm);
+  $('#plasticLabel').textContent=cm+' cm';
+  $('#plasticNum').textContent=laps.toLocaleString('en-US',{maximumFractionDigits:0});
+  $('#plasticLength').textContent='総延長 約'+lengthKm.toLocaleString('ja-JP',{maximumFractionDigits:0})+' km';
+  const cells=Math.min(1600,laps/100), rows=Math.floor(cells/40), remainder=cells-rows*40;
+  const solid=Math.floor(remainder), end=(remainder-solid)*23+solid*25;
+  $('#rope-filled-rows').setAttribute('height',rows*4.5);
+  $('#rope-filled-tail').setAttribute('y',rows*4.5);
+  $('#rope-filled-tail').setAttribute('width',end);
+}
+plasticDiameterInput.oninput=updatePlasticRope;
+updatePlasticRope();
+plasticDiameterInput.disabled=false;
 // Consistent selected states for assistive technology.
 $$('.segmented,.layer-buttons,.time-buttons,.mammal-blocks').forEach(group=>{const sync=()=>group.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.classList.contains('active')||b.classList.contains('chosen')));group.addEventListener('click',sync);sync()});
