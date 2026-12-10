@@ -29,7 +29,17 @@ const openedAt=performance.now();
 $('#dustCounter')?.removeAttribute('hidden');
 $('#dustScene').insertAdjacentHTML('beforeend',Array.from({length:24},(_,i)=>`<i style="left:${(i*47)%100}%;animation-delay:${-i*.43}s;animation-duration:${4+i%5}s"></i>`).join(''));let dustElapsed=0,dustLast=performance.now();setInterval(()=>{const now=performance.now();if(!allMotionPaused&&!document.hidden)dustElapsed+=(now-dustLast)/1000;dustLast=now;$('#dustNum').textContent=(dustElapsed*100000/86400).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});$('#plateNano').textContent=(dustElapsed*(+$('#plateSpeed').value)*1e7/(365.25*86400)).toFixed(1)},100);
 $('#rotationYears').oninput=()=>{const y=+$('#rotationYears').value;$('#rotationLabel').textContent=y.toLocaleString('ja-JP')+'年';$('#rotationNum').textContent=(y/100*1.8).toFixed(1)};
-function updatePlate(){const speed=+$('#plateSpeed').value,y=+$('#plateYears').value;$('#plateSpeedLabel').textContent=speed+' cm / 年';$('#plateYearsLabel').textContent=y+'年';$('#plateNum').textContent=(speed*y/100).toFixed(1);$('.plate-left').style.transform=`translateX(${-y/1000*50}px)`;$('.plate-right').style.transform=`translateX(${y/1000*50}px)`}$('#plateSpeed').oninput=updatePlate;$('#plateYears').oninput=updatePlate;updatePlate();
+function updatePlate(){
+ const speed=+$('#plateSpeed').value, years=+$('#plateYears').value, metres=speed*years/100;
+ $('#plateSpeedLabel').textContent=speed+' cm / 年';
+ $('#plateYearsLabel').textContent=years+'年';
+ $('#plateNum').textContent=metres.toFixed(1);
+ $('#plateMoving').setAttribute('transform','translate('+Number((metres*1.4).toFixed(3))+' 0)');
+ $('#plateDiagramTitle').textContent='Aを基準に、Bが右へ'+metres.toFixed(1)+' m移動した模式図。';
+}
+for(const id of ['plateSpeed','plateYears']){const input=$('#'+id);input.disabled=false;input.addEventListener('input',updatePlate);}
+$('#plateElapsed').hidden=false;
+updatePlate();
 let branches='';function branch(x,y,len,a,depth){if(depth<0)return;const xx=x+Math.cos(a)*len,yy=y+Math.sin(a)*len;branches+=`<path d="M${x} ${y}L${xx} ${yy}" fill="none" stroke="#547E77" stroke-width="${Math.max(.6,depth*.5)}" style="animation-delay:${(6-depth)*.12}s"/>`;branch(xx,yy,len*.65,a-.55,depth-1);branch(xx,yy,len*.65,a+.55,depth-1)}for(let i=0;i<7;i++)branch(80+i*140,130,48,i%2?-.8:.7,5);$('#fungusNetwork').innerHTML=branches;
 const antSvg='<svg viewBox="0 0 60 40"><path d="M12 20L5 7M12 20L4 32M27 20L22 5M27 20L22 36M40 20L49 8M40 20L50 34" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="20" rx="6" ry="5" fill="currentColor"/><ellipse cx="27" cy="20" rx="7" ry="5" fill="currentColor"/><ellipse cx="43" cy="20" rx="10" ry="7" fill="currentColor"/></svg>';
 $('#antParade').innerHTML=Array.from({length:18},(_,i)=>`<i style="animation-delay:${-i*.4}s;left:${i%9*11}%;top:${i<9?18:61}%">${antSvg}</i>`).join('');$('#antPeople').oninput=()=>{const p=+$('#antPeople').value;$('#antPeopleLabel').textContent=p+'億人';$('#antNum').textContent=(2e16/(p*1e8)/1e4).toFixed(0)};
