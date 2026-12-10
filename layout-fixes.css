@@ -44,3 +44,11 @@
     margin: 5px 0 0;
   }
 }
+
+/* #18: keep the equal squares aligned under readable Japanese labels. */
+#humanmass .mass-balance{align-items:flex-start}
+#humanmass .mass-balance>div{display:grid;grid-template-rows:3em auto auto auto;justify-items:center;min-width:0}
+#humanmass .mass-balance h3{align-self:end;margin:0;font-size:clamp(.85rem,2vw,1.2rem);line-height:1.35}
+#humanmass .mass-balance>.balance-symbol{align-self:center}
+#humanmass .mass-balance .balance-shape{max-width:100%;height:auto;aspect-ratio:1;margin:18px auto}
+#humanmass .mass-balance p{margin:.5em 0 0;font-size:clamp(.75rem,1.5vw,.9rem);line-height:1.5}
