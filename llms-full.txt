@@ -160,15 +160,21 @@ URL https://djnaoyaman.github.io/earthnumber/#stars
 
 URL https://djnaoyaman.github.io/earthnumber/#solar
 
-地球には太陽から光のエネルギーが届きます。その量を、人間が1年に使ったエネルギーとくらべます。
+地球に届く太陽の光と、2025年に世界が1年で供給したエネルギー。太陽の光は何分で同じ量になるでしょう？
 
-やってみよう 時間を増やそう。棒が真ん中の線に届くと、人間の約1年分です。
+2025年の世界供給量に相当：約57.7分。
 
-太陽放射1,361 W/m² × 地球の断面積πR²（R=6,371 km）≒ 1.735×10¹⁷ W。620 EJを割ると約59.5分。比較する消費量はEnergy Institute 2024版の2023年統計です。大気上端に入射する総量であり、地表で発電・回収できる量ではありません。
+やってみよう 時間を増やそう。棒が真ん中の線に届くと、世界に供給された約1年分です。棒は2年分まで表示します。
+
+太陽放射1,361 W/m² × 地球の断面積πR²（R＝6,371 km）≒ 1.735×10¹⁷ W。Energy Institute『Statistical Review of World Energy 2026』p.23の世界の総エネルギー供給（TES）は2025年に600.31 EJ（1 EJ＝10¹⁸ J）。この量を入射の速さで割ると約57.7分です。TESは発電などの変換ロスを含む供給量で、家庭や工場で使った最終エネルギー量とは異なります。2025年版から供給量の集計方法が変わり、再生可能エネルギーの一部を化石燃料に置き換えて換算していた旧方式の620 EJ（2023年）とは直接比較できません。
 
 くらべているのは空気の層の外側に届く光です。その全部を電気に変えて使える、という意味ではありません。
 
 出典 https://www.energyinst.org/statistical-review/resources-and-data-downloads
+
+原表 p.23 https://gegenwind-straubenhardt.de/rc_images/2026_07_28_statistical_review_of_world_energy_2026.pdf#page=24
+
+集計方法 https://www.energyinst.org/__data/assets/file/0007/1827619/Methodology.pdf
 
 出典 https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science
 

@@ -7,7 +7,7 @@ $('.air-zoom')?.remove();$('.air-earth span').textContent='青いふちが、く
 $('#starField').classList.add('counted-stars');$('#starField').innerHTML='<i></i>'.repeat(1000);const starsHandler=()=>{const n=+$('#starExponent').value,count=10**(n-21);$('#starPower').textContent=n;$('#starLabel').textContent='1の後ろに0が'+n+'こ並ぶ数';$$('#starField i').forEach((e,i)=>e.classList.toggle('counted',i<count));$('#starField').setAttribute('aria-label',count+'マスを表示。1マスは10の21乗個の星を表します。')};$('#starExponent').oninput=starsHandler;starsHandler();appendSvgLabel($('#starField'),'1段右へ動かすと10倍。1マスに、とてもたくさんの星をまとめて表しています。1マス分の数は「もっとくわしく」で読めます。');
 $('#stars .science-detail .note').append(' この図は1マスを10の21乗個分とし、10・100・1000マスで見積もりの違いを表しています。');
 // No speed-changing sun rays: accumulated energy is represented by the filled bar.
-$('.sun-orbit').setAttribute('aria-hidden','true');$$('.solar-legend span')[1].textContent='人間が2023年の1年に使った量';
+$('.sun-orbit').setAttribute('aria-hidden','true');
 // One row is one model second: all 44 markers advance together, with no flashing.
 let flashReview=0;const flashUpdate=()=>{const f=Math.floor(flashTime*44)%44;$$('#flashDots i').forEach((e,i)=>e.classList.toggle('on',i<f))};setInterval(()=>{if(!allMotionPaused)flashUpdate()},100);appendSvgLabel($('#flashDots'),'44この点で1秒分。点が全部そろうと、次の1秒を数えます。強い点滅はさせていません。');
 $('.quake-ripple')?.remove();
