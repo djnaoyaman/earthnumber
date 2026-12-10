@@ -69,4 +69,6 @@
   }
   window.earthRain=Object.freeze({render});
   render();
+  area.disabled=depth.disabled=false;
+  root.querySelectorAll('[data-player="rain"] button').forEach(button=>{button.disabled=false;});
 })();
