@@ -13,7 +13,18 @@ let flashVisible=false,flashTime=0,flashLast=performance.now();$('#flashDots').i
 $('#magnitude').oninput=()=>{const m=+$('#magnitude').value,ratio=10**(1.5*(m-6));$('#magLabel').textContent='M'+m.toFixed(1);$('#quakeNum').textContent=ratio.toLocaleString('en-US',{maximumFractionDigits:1});$('#quakeCircle').style.width=(Math.sqrt(ratio)*2)+'px';$('#quakeCircle').style.height=(Math.sqrt(ratio)*2)+'px';$('#quakeCircle span').textContent='M'+m.toFixed(1)};$('#magnitude').oninput();
 $$('[data-mass]').forEach(b=>b.onclick=()=>{const kg=b.dataset.mass==='kg';$('#massPower').textContent=kg?'18':'15';$('#massUnit').textContent=kg?'kg（キログラム） ≈ 510京 kg':'t（トン） ≈ 5,100兆トン';$$('[data-mass]').forEach(x=>x.classList.toggle('active',x===b))});
 $('#dnaCells').oninput=()=>{const n=+$('#dnaCells').value,km=n*1e12*2/1000;$('#dnaLabel').textContent=n+'兆個';$('#dnaNum').textContent=(km/(2*149597870.7)).toFixed(1);$('#dnaLength').textContent='総延長 約'+(km/1e8).toLocaleString('ja-JP')+'億 km'};$('#dnaCells').oninput();
-$('#speciesGrid').innerHTML=Array.from({length:100},(_,i)=>`<span class="${i<14?'known':'unknown'}" aria-hidden="true">${i<14?'●':'?'}</span>`).join('');let showKnown=false;$('#speciesToggle').onclick=()=>{showKnown=!showKnown;$('#speciesNum').textContent=showKnown?'14':'86';$('#species .eyebrow').textContent=(showKnown?'DESCRIBED':'UNDESCRIBED')+' / 2011 ESTIMATE';$('#speciesToggle').textContent=(showKnown?'未記載':'記載済み')+'の割合と切り替える ⇄';$('#speciesGrid').classList.toggle('highlight-known',showKnown)};
+const speciesToggle=$('#speciesToggle'), speciesGrid=$('#speciesGrid'), speciesNum=$('#speciesNum'), speciesState=$('#speciesState');
+let showKnown=false;
+if (speciesToggle&&speciesGrid&&speciesNum&&speciesState) {
+  speciesToggle.hidden=false;
+  speciesToggle.onclick=()=>{
+    showKnown=!showKnown;
+    speciesNum.textContent=showKnown?'14':'86';
+    speciesState.textContent=showKnown?'記載済み（2011年）':'未記載と推定（2011年）';
+    speciesToggle.textContent=showKnown?'未記載と推定された約86％を見る ⇄':'記載済みの約14％を見る ⇄';
+    speciesGrid.classList.toggle('highlight-known',showKnown);
+  };
+}
 $('#plasticDiameter').oninput=()=>{const cm=+$('#plasticDiameter').value,d=cm/100,lengthKm=460e9/950/(Math.PI*(d/2)**2)/1000,laps=lengthKm/40075;$('#plasticLabel').textContent=cm+' cm';$('#plasticNum').textContent=laps.toLocaleString('en-US',{maximumFractionDigits:0});$('#plasticLength').textContent='総延長 約'+lengthKm.toLocaleString('ja-JP',{maximumFractionDigits:0})+' km';{const path=$('.plastic-loops path');if(path)path.style.strokeWidth=Math.max(1,cm/3)}};$('#plasticDiameter').oninput();
 // Consistent selected states for assistive technology.
 $$('.segmented,.layer-buttons,.time-buttons,.mammal-blocks').forEach(group=>{const sync=()=>group.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.classList.contains('active')||b.classList.contains('chosen')));group.addEventListener('click',sync);sync()});

@@ -111,7 +111,7 @@
 | [14　地球を包む空気の重さ](https://djnaoyaman.github.io/earthnumber/index.html#airmass) | 目に見えない空気を地球上の薄い殻と質量で結ぶ。kgとtを替えても殻は同じ形を保つ。 |
 | [15　DNAをつないだ長さ](https://djnaoyaman.github.io/earthnumber/index.html#dna) | DNAの糸がほどけ、距離の物差しに重なる。対象細胞数が仮定であることを数字の隣へ置く。 |
 | [16　人・家畜・野生の動物の重さ](https://djnaoyaman.github.io/earthnumber/index.html#mammals) | 炭素質量を共通の面積で比較。390 px幅でラベルとルビが画面内に収まるようにする。 |
-| [17　名前のない生物](https://djnaoyaman.github.io/earthnumber/index.html#species) | 100マスに記載種と未記載の推定を置く。研究年と対象の真核生物を見出しの近くへ。 |
+| [17　地球の種は、どこまで記載された？](https://djnaoyaman.github.io/earthnumber/index.html#species) | 2011年の真核生物推計。記載14％・未記載86％を100マスに、海91％を注釈に示す。無JSでも100マス表示。 |
 | [18　人工物と生命の重さ](https://djnaoyaman.github.io/earthnumber/index.html#humanmass) | 人工物と生物を同じ質量尺度に載せ、比較する年と乾燥質量の条件を一緒に見せる。 |
 | [19　プラスチックの長さ](https://djnaoyaman.github.io/earthnumber/index.html#plastic) | 太さを変えたひもの長さが変わるところを一画面で示す。対象年と仮定した密度を残す。 |
 | [20　雲の水滴の重さ](https://djnaoyaman.github.io/earthnumber/index.html#cloud) | 雲の立方体の一辺と水滴の総質量を連動。雲全体の質量と水の質量を区別する。 |
