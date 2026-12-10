@@ -42,8 +42,6 @@ mammalLegend.forEach(button => {
   });
 });
 // One common baseline makes the ridge's total length comparable to Earth's circumference.
-// All branches belong to one connected underground individual.
-const trunk=document.createElementNS(svgNS,'path');trunk.setAttribute('d','M50 130H950');trunk.setAttribute('stroke','currentColor');trunk.setAttribute('fill','none');$('#fungusNetwork').prepend(trunk);
 $('#bacteria .science-detail .note').textContent='Sender et al.（2016）のモデルによる概数。個人差や体格、年齢、測定法で変わり、すべての人で細菌が多いという意味ではありません。比は約1.3対1で、同じ桁の数。細菌の推定質量は約0.2 kgです。図は1つの印を1兆個分とし、実際の大きさは表していません。';
 // Keep both equal-area energy circles fully visible on a small screen.
 const quakeHandler=$('#magnitude').oninput;function fitQuake(){quakeHandler();const ratio=10**(1.5*(+$('#magnitude').value-6)),unit=Math.min(2,Math.max(.5,($('.quake-area').clientWidth-80)/(Math.sqrt(ratio)+1)));$('.quake-small').style.width=unit+'px';$('.quake-small').style.height=unit+'px';$('#quakeCircle').style.width=Math.sqrt(ratio)*unit+'px';$('#quakeCircle').style.height=Math.sqrt(ratio)*unit+'px'}$('#magnitude').oninput=fitQuake;fitQuake();window.addEventListener('resize',fitQuake);
