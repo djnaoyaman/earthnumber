@@ -1,22 +1,21 @@
-/* Keep annotation and number inside the existing #16 proportional bands.
-   Ruby must follow the label size, not the much larger numeric type. */
-#mammals .mammal-blocks button b rt {
-  font-size: 10px;
+/* Keep #16 proportions separate from full-size, keyboard-friendly controls. */
+#mammals .mammal-approx { font-size: .27em; margin-right: .15em; vertical-align: .3em; }
+#mammals .mammal-blocks { display: grid; gap: 0; height: clamp(56px, 12vw, 150px); }
+#mammals .mammal-blocks > span { min-width: 0; }
+#mammals .mammal-blocks > .chosen { outline: 3px solid #0033ad; outline-offset: -3px; }
+#mammals .mammal-legend { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 10px; }
+#mammals .mammal-legend > button {
+  min-width: 0; min-height: 64px; padding: 7px 3px;
+  color: inherit; background: #fff; border: 1px solid #c5d3e6;
+  border-top: 7px solid var(--mammal-color); line-height: 1.45;
 }
-
-@media (max-width: 760px) {
-  #mammals .mammal-blocks button {
-    padding-inline: 4px;
-  }
-
-  #mammals .mammal-blocks button b {
-    font-size: clamp(24px, 7.5vw, 38px);
-  }
-
-  #mammals .mammal-blocks button:last-child {
-    padding: 5px 0;
-  }
-}
+#mammals .mammal-legend > button[aria-pressed="true"] { border-color: #0033ad; background: #edf4ff; }
+#mammals .mammal-legend > button:focus-visible { outline: 2px solid #0033ad; outline-offset: 1px; }
+#mammals .mammal-legend span, #mammals .mammal-legend b { display: block; }
+#mammals .mammal-name, #mammals .mammal-mass { font-size: clamp(11px, 2.9vw, 16px); }
+#mammals .mammal-mass { white-space: nowrap; }
+#mammals .mammal-legend b { font-size: clamp(13px, 3.5vw, 22px); }
+#mammals #mammalInfo { min-height: 3em; }
 
 /* A fallback font may not be condensed. Size the count to its existing
    column at intermediate widths without changing the desktop composition. */

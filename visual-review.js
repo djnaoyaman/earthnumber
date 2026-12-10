@@ -37,7 +37,19 @@ const forestHandler=$('#forestSeconds').oninput;$('#forestSeconds').oninput=()=>
 // Clear Japanese labels for values changed by interaction.
 const speciesHandler=$('#speciesToggle').onclick;$('#speciesToggle').onclick=()=>{speciesHandler();$('#species .eyebrow').textContent=showKnown?'名前がついている種類（2011年の研究）':'まだ名前がついていない種類（2011年の研究）';$('#speciesToggle').textContent=(showKnown?'まだ名前がない種類':'名前がついた種類')+'を見る ⇄'};
 const plainLayer=[['地殻（外側の岩の層）','厚さは約5〜70 km','海の底では薄く、大陸では厚くなります。図では厚さ35 kmとして描いています。'],['マントル','深さ約2,900 kmまで','ほとんどは固い岩です。とても長い時間では、ゆっくり形を変えて流れます。'],['外核（外側の核）','深さ約2,900〜5,150 km','鉄などを多くふくむ、液体の部分です。中の流れは、地球の磁石のようなはたらきに関係します。'],['内核（中心の核）','深さ約5,150 kmから中心まで','鉄などを多くふくむ、固い部分です。熱くても、とても強い圧力で押されています。']];const reviewedSetLayer=setLayer;setLayer=function(i){reviewedSetLayer(i);$('#layerInfo').innerHTML='<b>'+plainLayer[i][1]+'</b>'+plainLayer[i][2]};$$('[data-layer]').forEach((b,i)=>{b.textContent=plainLayer[i][0];b.onclick=()=>setLayer(i)});setLayer(0);
-$('#mammalInfo').textContent='100こに分けると、家畜が約60こ、人が約36こ、野生が約4こ分です。';$$('[data-mammal]').forEach((b,i)=>b.addEventListener('click',()=>{$('#mammalInfo').textContent=['家畜は、牛やぶたなど、人が飼っている動物です。100こ分のうち約60こ分。','人は、100こ分のうち約36こ分です。','野生のほ乳類は、100こ分のうち約4こ分です。海のくじらなどもふくみます。'][i]}));
+const mammalLegend = document.querySelectorAll('#mammals .mammal-legend [data-mammal]');
+mammalLegend.forEach(button => {
+  const name = button.querySelector('.mammal-name').textContent;
+  const share = button.querySelector('b').textContent;
+  const mass = button.querySelector('.mammal-mass').textContent;
+  button.disabled = false;
+  button.addEventListener('click', () => {
+    mammalLegend.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    document.querySelectorAll('#mammals [data-mammal-band]').forEach(band =>
+      band.classList.toggle('chosen', band.dataset.mammalBand === button.dataset.mammal));
+    document.getElementById('mammalInfo').textContent = name + '：' + share + '（' + mass + '）。' + button.dataset.note;
+  });
+});
 // One common baseline makes the ridge's total length comparable to Earth's circumference.
 const ridge=$('#ridge .ridge-lines');ridge.setAttribute('viewBox','0 0 1000 200');ridge.innerHTML='<text x="0" y="25" fill="currentColor" font-size="18">海の底の山なみ　65,000 km</text><rect x="0" y="40" width="1000" height="30" fill="#0033AD"/><text x="0" y="110" fill="currentColor" font-size="18">地球を1周　40,075 km</text><rect x="0" y="125" width="616.54" height="30" fill="#819CCF"/>';ridge.setAttribute('aria-label','同じ縮尺の棒で比較。中央海嶺65000km、赤道1周40075km。約1.62周分。');
 // All branches belong to one connected underground individual.
