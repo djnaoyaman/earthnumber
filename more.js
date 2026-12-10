@@ -58,8 +58,20 @@ $('#microScene').innerHTML=Array.from({length:38},(_,i)=>`<i style="left:${(i*29
  }
 }
 const minerals=[['Fe','鉄',32.1,26,'核の主要成分。マントルや地殻にも鉱物中の元素として含まれます。'],['Mg','マグネシウム',13.9,12,'マントルのケイ酸塩鉱物を構成する主要元素のひとつ。'],['Si','ケイ素',15.1,14,'酸素などと結びつき、岩石を構成する多くの鉱物の骨格に。'],['Ca','カルシウム',1.5,20,'ケイ酸塩鉱物や炭酸塩鉱物などに含まれる元素。'],['Al','アルミニウム',1.4,13,'長石など、地殻の多くの鉱物を構成します。'],['Ni','ニッケル',1.8,28,'鉄とともに核の主要な金属元素のひとつ。'],['S','硫黄',2.9,16,'硫化物などに含まれ、核の軽元素としても議論されます。'],['O','酸素',30.1,8,'地球全体でも大きな割合を占める元素。大半は気体ではなく鉱物中にあります。']];
-$('#mineralTable').innerHTML=minerals.map((m,i)=>`<button data-mineral="${i}" aria-pressed="${i===0}" class="${i===0?'active':''}"><small>${m[3]}</small><strong>${m[0]}</strong><span>${m[1]}</span><b>${m[2]}%</b></button>`).join('');
-function selectMineral(i){const m=minerals[i],mass=5.9722e24*m[2]/100,exp=Math.floor(Math.log10(mass));$('#mineralTitle').textContent=m[0]+' / '+m[1];$('#mineralPct').textContent=m[2];$('#mineralMantissa').textContent=(mass/10**exp).toFixed(2);$('#mineralExponent').textContent=exp;$('#mineralText').textContent=m[4];$('#mineralFill').style.width=m[2]+'%';$$('[data-mineral]').forEach((b,k)=>{b.classList.toggle('active',i===k);b.setAttribute('aria-pressed',i===k)})}$$('[data-mineral]').forEach(b=>b.onclick=()=>selectMineral(+b.dataset.mineral));selectMineral(0);
+const mineralButtons=$$('#mineralTable [data-mineral]');
+ function selectMineral(i){
+  const m=minerals[i],mass=5.9722e24*m[2]/100,exp=Math.floor(Math.log10(mass));
+  const name=m[1],pct=m[2];
+  $('#mineralTitle').textContent=m[0]+' / '+name;
+  $('#mineralPct').textContent=pct;$('#mineralMantissa').textContent=(mass/10**exp).toFixed(2);
+  $('#mineralExponent').textContent=exp;$('#mineralText').textContent=m[4];
+  $('#mineralFill').style.width=pct+'%';
+  $('#mineralExample').textContent=name+pct+'%なら、そのうち約'+pct+' kgが'+name+'です。';
+  $('#mineralAnnounce').textContent=name+' 約'+pct+'パーセント';
+  mineralButtons.forEach((button,k)=>{button.classList.toggle('active',i===k);button.setAttribute('aria-pressed',String(i===k));});
+ }
+ mineralButtons.forEach(button=>{button.disabled=false;button.addEventListener('click',()=>selectMineral(+button.dataset.mineral));});
+
 // All 34 published exhibits, using the shared learning-level and genre catalog.
 $('#menuLinks').insertAdjacentHTML('beforebegin','<a class="menu-catalog-link" href="exhibits.html">レベル・ジャンルで絞り込む展示一覧 ↗</a>');
 $$('.exhibit').forEach((s,i)=>{s.insertAdjacentHTML('beforeend',`<div class="chapter-nav"><a href="${i===0?'#home':'#'+chapters[i-1][0]}">← ${i===0?'はじめに':chapters[i-1][1]}</a><button class="text-button">全${EARTH_CATALOG.exhibits.length}展示</button><a href="${i===chapters.length-1?'#sources':'#'+chapters[i+1][0]}">${i===chapters.length-1?'データと出典':chapters[i+1][1]} →</a></div>`);s.querySelector('.chapter-nav button').onclick=()=>toggleMenu(true)});
