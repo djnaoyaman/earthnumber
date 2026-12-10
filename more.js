@@ -26,6 +26,7 @@ const openedAt=performance.now();
  slider.addEventListener('change',()=>{$('#cloud20-announcement').textContent=redraw()});
  redraw();
 }
+$('#dustCounter')?.removeAttribute('hidden');
 $('#dustScene').insertAdjacentHTML('beforeend',Array.from({length:24},(_,i)=>`<i style="left:${(i*47)%100}%;animation-delay:${-i*.43}s;animation-duration:${4+i%5}s"></i>`).join(''));let dustElapsed=0,dustLast=performance.now();setInterval(()=>{const now=performance.now();if(!allMotionPaused&&!document.hidden)dustElapsed+=(now-dustLast)/1000;dustLast=now;$('#dustNum').textContent=(dustElapsed*100000/86400).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});$('#plateNano').textContent=(dustElapsed*(+$('#plateSpeed').value)*1e7/(365.25*86400)).toFixed(1)},100);
 $('#rotationYears').oninput=()=>{const y=+$('#rotationYears').value;$('#rotationLabel').textContent=y.toLocaleString('ja-JP')+'年';$('#rotationNum').textContent=(y/100*1.8).toFixed(1)};
 $('#seafloorGrid').innerHTML=Array.from({length:1000},(_,i)=>`<i class="${(i*47)%1000<287?'mapped':''}"></i>`).join('');
