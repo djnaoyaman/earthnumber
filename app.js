@@ -47,7 +47,17 @@ function updateDistance(){
   $$('[data-planet]').forEach((b,i)=>{b.classList.toggle('active',i===planetIndex);b.setAttribute('aria-pressed',i===planetIndex)});
 }
 $$('[data-planet]').forEach(b=>b.onclick=()=>{planetIndex=+b.dataset.planet;updateDistance()});$('#phase').oninput=updateDistance;updateDistance();
-$('#earthSize').oninput=()=>{let cm=+$('#earthSize').value;$('#sizeLabel').textContent=cm+' cm';$('#airNum').textContent=(cm*10*50/12742).toFixed(2)};
+const earthSizeControl = $('#earthSize');
+function updateAtmosphereThickness(){
+  const cm = earthSizeControl.valueAsNumber;
+  const size = cm + ' cm';
+  $('#sizeLabel').textContent = size;
+  earthSizeControl.setAttribute('aria-valuetext', size);
+  $('#airNum').textContent = (cm * 10 * 50 / 12742).toFixed(2);
+}
+updateAtmosphereThickness();
+earthSizeControl.addEventListener('input', updateAtmosphereThickness);
+earthSizeControl.disabled = false;
 const layers=[['地殻','厚さ 約5–70 km','海洋地殻は薄く、大陸地殻は厚い。足元の固い外皮。図では代表値35 kmで描画。',26],['マントル','地表から約2,900 kmまで','ほとんどは固体の岩石。長い時間をかけて流動し、地球内部の熱を運ぶ。',90],['外核','深さ 約2,900–5,150 km','主に鉄の合金からなる液体の層。内部の流れは地球の磁場に関わる。',160],['内核','深さ 約5,150 kmから中心まで','非常に高い圧力のもとで固体となった、主に鉄の合金。',225]];
 $('#layerButtons').innerHTML=layers.map((l,i)=>`<button data-layer="${i}" class="${i===0?'active':''}">${l[0]}</button>`).join('');function setLayer(i){const l=layers[i];$('#layerInfo').innerHTML=`<b>${l[1]}</b>${l[2]}`;$('#layerMarker').setAttribute('cy',l[3]);$$('[data-layer]').forEach((b,k)=>b.classList.toggle('active',i===k))}$$('[data-layer]').forEach(b=>b.onclick=()=>setLayer(+b.dataset.layer));setLayer(0);
 const elements=[['Fe','鉄',32,'#e6ecda'],['O','酸素',30,'#c5dd6d'],['Si','ケイ素',15,'#f8794e'],['Mg','マグネシウム',14,'#b3c4a2'],['＋','その他',9,'#818978']];$('#elementBlocks').innerHTML=elements.map((e,i)=>`<button data-element="${i}" style="flex:${e[2]};background:${e[3]};color:#191c17" aria-label="${e[1]} 約${e[2]}パーセント">${e[0]}<small>${e[2]}%</small><em>${e[1]}</em></button>`).join('');$$('[data-element]').forEach(b=>b.onclick=()=>{const e=elements[+b.dataset.element];$('#elementNum').textContent=e[2];$('#elementInfo').innerHTML=`${e[0]} — ${e[1]}<br>地球全体の質量に占める推定割合。`;$$('[data-element]').forEach(x=>x.classList.toggle('selected',x===b))});
