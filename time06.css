@@ -1,0 +1,16 @@
+#time .time-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;margin-top:1.25rem}
+#time .time-buttons button{display:flex;flex-direction:column;justify-content:space-between;gap:.35rem;min-height:64px;width:100%;padding:.55rem .7rem;border-radius:.55rem;background:#fff;color:#1a2748;text-align:left;font-size:clamp(.79rem,1.25vw,.95rem);line-height:1.45}
+#time .time-buttons button b{font-variant-numeric:tabular-nums;font-weight:600}
+#time .time-buttons button.active{background:#0033ad;color:white;border-color:#0033ad}
+#time .time-buttons button:disabled{opacity:1;cursor:default}
+#time .time-buttons button:focus-visible{outline:3px solid #0033ad;outline-offset:2px}
+#time .time-display{font-size:clamp(2.9rem,13.1vw,12rem);font-variant-numeric:tabular-nums}
+#time .timeline{margin:1.6rem 6px .6rem}
+#time .timeline>span{transform:translateX(-50%)}
+#time .time-scale{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-size:.77rem}
+#time .time-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:660px){#time .time-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#time .time-visual{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:1.25rem 0 0}
+#time .time-visual .time-display{order:-1;margin:0;font-size:clamp(2.45rem,11.75vw,10rem)}
+#time .time-visual .time-orbit{position:static;flex:0 0 auto;width:clamp(60px,19vw,144px);opacity:1}
+#time .time-orbit span{color:#334e73;font-size:.55rem;line-height:1.35}

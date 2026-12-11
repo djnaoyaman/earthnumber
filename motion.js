@@ -6,7 +6,6 @@ const activeSections=new Set();const sectionObserver=new IntersectionObserver(en
 $('#orbitPlay').onclick=()=>{orbitPlaying=!orbitPlaying;$('#orbitPlay').textContent=orbitPlaying?'星を止める Ⅱ':'星の位置を動かす ▶'};$('#phase').addEventListener('input',()=>{orbitPlaying=false;$('#orbitPlay').textContent='星の位置を動かす ▶'});
 const originalSetLayer=setLayer;setLayer=function(i){originalSetLayer(i);$('.cross-section').dataset.layer=i};
 $('#explodeEarth').disabled=false;$('#explodeEarth').onclick=()=>{explode=!explode;$('#explodeEarth').setAttribute('aria-pressed',String(explode));$('.cross-section').classList.toggle('exploded',explode);$('#explodeEarth').textContent=explode?'元の図に戻す −':'層を分けて見る ＋';$('.cross-section>span').textContent=explode?'層の位置をずらして見せています':'地球の中の大きさを、同じ割合で縮めた図'};
-const originalSetTime=setTime;setTime=function(i){originalSetTime(i);const f=1-events[i][1]/4.54e9;$('#dayArc').setAttribute('stroke-dasharray',`${f*534} 534`);$('#clockHand').style.transform=`rotate(${f*360}deg)`};setTime(4);
 function scaleAir(){$('.air-earth').style.transform=`scale(${+$('#earthSize').value/200})`}$('#earthSize').addEventListener('input',scaleAir);scaleAir();
 let prevTime=performance.now(),orbitTime=0;
 function animateFrame(t){const dt=Math.min(.06,(t-prevTime)/1000);prevTime=t;if(!allMotionPaused&&!document.hidden&&orbitPlaying&&activeSections.has('distance')){orbitTime+=dt;$('#phase').value=Math.round((Math.sin(orbitTime*.3-Math.PI/2)+1)*90);updateDistance()}requestAnimationFrame(animateFrame)}requestAnimationFrame(animateFrame);

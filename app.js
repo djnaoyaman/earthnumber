@@ -72,7 +72,30 @@ elementOptions.forEach(button => {
     $('#elementAnnounce').textContent = name + '、約' + percent + 'パーセント。';
   });
 });
-const events=[['地球の誕生',4.54e9,'約45.4億年前'],['生命の証拠',3.5e9,'約35億年前'],['海の生き物が増えた時代',539e6,'約5億3,900万年前'],['鳥以外の恐竜が絶滅',66e6,'約6,600万年前'],['今の私たちと同じ種類の人',300000,'約30万年前'],['現在',0,'いま、この瞬間']];$('#timeButtons').innerHTML=events.map((e,i)=>`<button data-event="${i}" class="${i===4?'active':''}">${e[0]}</button>`).join('');function setTime(i){const e=events[i],s=(1-e[1]/4.54e9)*86400;let h=Math.floor(s/3600),m=Math.floor(s%3600/60),sec=(s%60).toFixed(1).padStart(4,'0');$('#clock').innerHTML=`${String(h).padStart(2,'0')}<span>:</span>${String(m).padStart(2,'0')}<span>:</span>${sec}`;$('#timeTitle').textContent=e[0];$('#timeAge').textContent=e[2];$('#timeProgress').style.width=(s/864)+'%';$('#timeDot').style.left=(s/864)+'%';$$('[data-event]').forEach((b,k)=>b.classList.toggle('active',k===i))}$$('[data-event]').forEach(b=>b.onclick=()=>setTime(+b.dataset.event));setTime(4);
+const timeButtons = [...document.querySelectorAll('#timeButtons button[data-event]')];
+const timeEarthAge = Number(timeButtons[0]?.dataset.ageYears);
+function renderEarthTime(button) {
+  const f = 1 - Number(button.dataset.ageYears) / timeEarthAge;
+  const s = Math.round(f * 86400);
+  const result = [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map(n => String(n).padStart(2, '0')).join(':');
+  const title = button.dataset.eventTitle, age = button.dataset.eventAge;
+  $('#clock').innerHTML = result.split(':').join('<span>:</span>');
+  $('#timeTitle').textContent = title;
+  $('#timeAge').textContent = age;
+  $('#timeAnnounce').textContent = title + '、' + age + '。この時計で' + result + '。';
+  $('#timeProgress').style.width = (f * 100) + '%';
+  $('#timeDot').style.left = (f * 100) + '%';
+  $('#dayArc').setAttribute('stroke-dasharray', (f * 100) + ' 101');
+  $('#clockHand').style.transform = 'rotate(' + (f * 360) + 'deg)';
+  timeButtons.forEach(el => {
+    el.classList.toggle('active', el === button);
+    el.setAttribute('aria-pressed', String(el === button));
+  });
+}
+timeButtons.forEach(button => {
+  button.disabled = false;
+  button.addEventListener('click', () => renderEarthTime(button));
+});
 $('#forestGrid').innerHTML='<span></span>'.repeat(120);$('#forestSeconds').oninput=()=>{const s=+$('#forestSeconds').value,n=4.12e6*10000/(365.25*86400)*s/46755;$('#forestLabel').textContent=s+'秒';$('#forestDomes').textContent=n.toFixed(1);$$('#forestGrid span').forEach((x,i)=>x.classList.toggle('lost',i<Math.min(120,Math.ceil(n))))};$('#forestSeconds').oninput();
 function refreshSources(){const links=$$('.exhibit .source');$('#sourceList').innerHTML=links.map(a=>`<li><a href="${a.href}" target="_blank" rel="noopener">${a.textContent}</a></li>`).join('')+'<li>各模型の値は本文に示した式・前提に基づいて計算。惑星距離は余弦定理、水球は直径比、地球模型上の寸法は平均直径12,742 kmとの比。表示は四捨五入。</li>'}
 renderMenu();refreshSources();
