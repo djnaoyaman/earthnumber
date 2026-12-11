@@ -3,9 +3,26 @@
 const svgNS='http://www.w3.org/2000/svg';
 function appendSvgLabel(parent,text){const p=document.createElement('p');p.className='visual-key';p.textContent=text;parent.insertAdjacentElement('afterend',p)}
 $('.air-zoom')?.remove();$('.air-earth span').textContent='青いふちが、くらべる空気の層';$('.cross-section>span').textContent='地球の中の大きさを、同じ割合で縮めた図';$('.time-orbit>span').textContent='24時間で1周する特別な時計';
-// Tenfold estimates really change the represented count tenfold.
-$('#starField').classList.add('counted-stars');$('#starField').innerHTML='<i></i>'.repeat(1000);const starsHandler=()=>{const n=+$('#starExponent').value,count=10**(n-21);$('#starPower').textContent=n;$('#starLabel').textContent='1の後ろに0が'+n+'こ並ぶ数';$$('#starField i').forEach((e,i)=>e.classList.toggle('counted',i<count));$('#starField').setAttribute('aria-label',count+'マスを表示。1マスは10の21乗個の星を表します。')};$('#starExponent').oninput=starsHandler;starsHandler();appendSvgLabel($('#starField'),'1段右へ動かすと10倍。1マスに、とてもたくさんの星をまとめて表しています。1マス分の数は「もっとくわしく」で読めます。');
-$('#stars .science-detail .note').append(' この図は1マスを10の21乗個分とし、10・100・1000マスで見積もりの違いを表しています。');
+// Mark the selected order of magnitude; all three comparisons exist in the HTML.
+const starsControls = $('#stars .stars-controls');
+const starsSlider = $('#starExponent');
+const starsOutput = $('#starLabel');
+if (starsControls && starsSlider && starsOutput) {
+  const starChoices = {'22':['²²','10'], '23':['²³','100'], '24':['²⁴','1,000']};
+  const showStarComparison = () => {
+    const n = starsSlider.value;
+    if (!starChoices[n]) return;
+    const [exponent, squares] = starChoices[n];
+    starsOutput.textContent = `10${exponent} 個（${squares} マス）`;
+    starsSlider.setAttribute('aria-valuetext', `10の${n}乗個、${squares}マス`);
+    $$('#stars [data-star-case]').forEach(card => {
+      card.toggleAttribute('data-star-active', card.dataset.starCase === n);
+    });
+  };
+  starsSlider.addEventListener('input', showStarComparison);
+  showStarComparison();
+  starsControls.hidden = false;
+}
 // No speed-changing sun rays: accumulated energy is represented by the filled bar.
 $('.sun-orbit').setAttribute('aria-hidden','true');
 // One row is one model second: all 44 markers advance together, with no flashing.
