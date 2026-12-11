@@ -1,0 +1,17 @@
+.d135 .d-controls[hidden],.d135 .d-listen[hidden]{display:none}
+.d135 .d-controls{max-width:40rem;margin:1.25rem auto 1.7rem}
+.d135 fieldset{min-inline-size:0}
+.d135 .d-presets{display:flex;gap:.55rem;flex-wrap:wrap}
+.d135 .d-presets button{font:inherit;font-weight:700;color:#0033ad;background:#f0f5fd;border:1px solid #a5bce7;border-radius:7px;min-height:44px;padding:.4rem .66rem;cursor:pointer}
+.d135 .d-presets button[aria-pressed=true]{color:#fff;background:#0033ad;border-color:#0033ad}
+.d135 .d-presets button:focus-visible{outline:3px solid #0033ad;outline-offset:2px}
+.d135 .d-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.5rem,2vw,1rem);max-width:40rem;margin:1.1rem auto 0}
+.d135 .d-pair>div{display:grid;gap:.15rem;padding:clamp(.5rem,2.5vw,1.25rem);background:#eef4ff;border-top:3px solid #0033ad;border-radius:8px;color:#0a1f5c}
+.d135 .d-pair>div:nth-child(2){border-top-color:#5679b4}
+.d135 .d-pair strong{color:#0033ad;font-size:clamp(1.5rem,6vw,3.4rem);line-height:1.22;white-space:nowrap;font-variant-numeric:tabular-nums}
+.d135 .d-pair small{font-size:.48em}
+.d135 .d-difference,.d135 .d-wave,.d135 .d-listen{max-width:40rem;margin:.8rem auto 1.25rem}
+.d135 .d-wave svg{display:block;width:min(100%,530px);height:auto;margin:auto}
+.d135 .d-wave figcaption{color:#41587a;font-size:.88rem}
+.d135 .d-listen p{margin:.4rem 0}
+.d135 th,.d135 td{overflow-wrap:anywhere}
