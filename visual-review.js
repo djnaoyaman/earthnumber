@@ -25,8 +25,6 @@ if (starsControls && starsSlider && starsOutput) {
 }
 // No speed-changing sun rays: accumulated energy is represented by the filled bar.
 $('.sun-orbit').setAttribute('aria-hidden','true');
-// One row is one model second: all 44 markers advance together, with no flashing.
-let flashReview=0;const flashUpdate=()=>{const f=Math.floor(flashTime*44)%44;$$('#flashDots i').forEach((e,i)=>e.classList.toggle('on',i<f))};setInterval(()=>{if(!allMotionPaused)flashUpdate()},100);appendSvgLabel($('#flashDots'),'44この点で1秒分。点が全部そろうと、次の1秒を数えます。強い点滅はさせていません。');
 $('.quake-ripple')?.remove();
 // DNA slider now changes a distance scale, not an unrelated spinning helix.
 const dnaHandler=$('#dnaCells').oninput;function drawDna(){const n=+$('#dnaCells').value,round=n*1e12*2/1000/(2*149597870.7),width=900*round/70;$('#dnaHelix').innerHTML=`<path d="M50 100H950" stroke="#BFC8E0"/><rect x="50" y="70" width="${width}" height="30" fill="#0033AD"/>${Array.from({length:8},(_,i)=>`<path d="M${50+i*900/7} 100v8" stroke="#0A1F5C"/><text x="${50+i*900/7}" y="137" fill="#0A1F5C" font-size="15" text-anchor="middle">${i*10}</text>`).join('')}<text x="50" y="30" fill="#0A1F5C" font-size="16">地球から太陽までの往復回数</text>`}$('#dnaCells').oninput=()=>{dnaHandler();drawDna()};$('#dnaHelix').setAttribute('aria-label','つないだDNAの長さを、地球と太陽の間の往復回数で表す棒グラフ');drawDna();
@@ -61,4 +59,3 @@ $('#bacteria .science-detail .note').textContent='Sender et al.（2016）のモ�
 const quakeHandler=$('#magnitude').oninput;function fitQuake(){quakeHandler();const ratio=10**(1.5*(+$('#magnitude').value-6)),unit=Math.min(2,Math.max(.5,($('.quake-area').clientWidth-80)/(Math.sqrt(ratio)+1)));$('.quake-small').style.width=unit+'px';$('.quake-small').style.height=unit+'px';$('#quakeCircle').style.width=Math.sqrt(ratio)*unit+'px';$('#quakeCircle').style.height=Math.sqrt(ratio)*unit+'px'}$('#magnitude').oninput=fitQuake;fitQuake();window.addEventListener('resize',fitQuake);
 // Keep the previous/next navigation as plain Japanese, using the catalog's reviewed titles.
 $$('.exhibit').forEach((sec,i)=>{const nav=sec.querySelector('.chapter-nav');if(!nav)return;const links=nav.querySelectorAll('a');if(i>0){const p=EARTH_CATALOG.exhibits.find(e=>e.id===chapters[i-1][0]);if(p)links[0].textContent='← '+p.title}if(i<chapters.length-1){const n=EARTH_CATALOG.exhibits.find(e=>e.id===chapters[i+1][0]);if(n)links[1].textContent=n.title+' →'}});
-$('#lightning .visual-key').textContent='44この点で1秒分。点は左からふえ、次の1秒でまたはじめからです。点の場所は、雷が光った場所ではありません。';

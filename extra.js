@@ -69,7 +69,26 @@ const stopLight = (() => {
 })();
 // Deterministic star texture; no claim of individual star counts.
 const solarWatts=1361*Math.PI*(6371e3)**2;$('#solarMinutes').oninput=()=>{const m=+$('#solarMinutes').value,ratio=solarWatts*m*60/(Number($("#solar").dataset.supplyEj)*1e18);$('#solarLabel').textContent=m+'分';$('#solarFill').style.width=Math.min(100,ratio*50)+'%';$('#solarPercent').textContent=(ratio*100).toFixed(0)+'% / 世界の1年分'};$('#solarMinutes').oninput();
-let flashVisible=false,flashTime=0,flashLast=performance.now();$('#flashDots').innerHTML='<i></i>'.repeat(44);new IntersectionObserver(entries=>{flashVisible=entries[0].isIntersecting;flashLast=performance.now()},{threshold:.1}).observe($('#lightning'));setInterval(()=>{const now=performance.now();if(flashVisible&&!document.hidden&&!(typeof allMotionPaused!=='undefined'&&allMotionPaused))flashTime+=(now-flashLast)/1000;flashLast=now;$('#flashCount').textContent=Math.floor(flashTime*44).toLocaleString('en-US');$$('#flashDots i').forEach((x,i)=>x.classList.toggle('on',i<(Math.floor(flashTime*44)%44)))},250);$('#resetFlash').onclick=()=>flashTime=0;
+// A fixed 44-dot example works without JavaScript. Only the optional number advances.
+{
+ const box=$('#lightning-timer'), count=$('#flashCount'), run=$('#playFlash'), status=$('#lightning-timer-status');
+ let playing=false, elapsed=0, last=performance.now(), visible=true, total=-1;
+ const stoppedGlobally=()=>document.body.classList.contains('motion-paused');
+ const paint=()=>{const value=Math.floor(elapsed*44);if(value!==total){total=value;count.textContent=value.toLocaleString('ja-JP');}};
+ const tick=()=>{const now=performance.now();if(playing&&visible&&!document.hidden&&!stoppedGlobally())elapsed+=Math.min(.5,(now-last)/1000);last=now;paint();};
+ const stop=()=>{playing=false;run.textContent='数え始める';};
+ box.hidden=false;
+ if('IntersectionObserver' in window)new IntersectionObserver(([e])=>{tick();visible=e.isIntersecting;last=performance.now();}).observe(box);
+ run.addEventListener('click',()=>{
+  tick();
+  if(playing){stop();run.textContent='途中から数える';status.textContent='カウントを止めました。';return;}
+  if(stoppedGlobally()){status.textContent='「動きを再開」を選ぶと、カウントを始められます。';return;}
+  playing=true;last=performance.now();run.textContent='カウントを止める';status.textContent='';
+ });
+ $('#resetFlash').addEventListener('click',()=>{stop();elapsed=0;last=performance.now();paint();status.textContent='0回に戻しました。';});
+ document.addEventListener('visibilitychange',()=>{last=performance.now();});
+ setInterval(tick,250);
+}
 $('#magnitude').oninput=()=>{const m=+$('#magnitude').value,ratio=10**(1.5*(m-6));$('#magLabel').textContent='M'+m.toFixed(1);$('#quakeNum').textContent=ratio.toLocaleString('en-US',{maximumFractionDigits:1});$('#quakeCircle').style.width=(Math.sqrt(ratio)*2)+'px';$('#quakeCircle').style.height=(Math.sqrt(ratio)*2)+'px';$('#quakeCircle span').textContent='M'+m.toFixed(1)};$('#magnitude').oninput();
 $$('[data-mass]').forEach(b=>b.onclick=()=>{const kg=b.dataset.mass==='kg';$('#massPower').textContent=kg?'18':'15';$('#massUnit').textContent=kg?'kg（キログラム） ≈ 510京 kg':'t（トン） ≈ 5,100兆トン';$$('[data-mass]').forEach(x=>x.classList.toggle('active',x===b))});
 $('#dnaCells').oninput=()=>{const n=+$('#dnaCells').value,km=n*1e12*2/1000;$('#dnaLabel').textContent=n+'兆個';$('#dnaNum').textContent=(km/(2*149597870.7)).toFixed(1);$('#dnaLength').textContent='総延長 約'+(km/1e8).toLocaleString('ja-JP')+'億 km'};$('#dnaCells').oninput();
