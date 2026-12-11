@@ -26,7 +26,6 @@ if (starsControls && starsSlider && starsOutput) {
 // No speed-changing sun rays: accumulated energy is represented by the filled bar.
 $('.sun-orbit').setAttribute('aria-hidden','true');
 // DNA slider now changes a distance scale, not an unrelated spinning helix.
-const dnaHandler=$('#dnaCells').oninput;function drawDna(){const n=+$('#dnaCells').value,round=n*1e12*2/1000/(2*149597870.7),width=900*round/70;$('#dnaHelix').innerHTML=`<path d="M50 100H950" stroke="#BFC8E0"/><rect x="50" y="70" width="${width}" height="30" fill="#0033AD"/>${Array.from({length:8},(_,i)=>`<path d="M${50+i*900/7} 100v8" stroke="#0A1F5C"/><text x="${50+i*900/7}" y="137" fill="#0A1F5C" font-size="15" text-anchor="middle">${i*10}</text>`).join('')}<text x="50" y="30" fill="#0A1F5C" font-size="16">地球から太陽までの往復回数</text>`}$('#dnaCells').oninput=()=>{dnaHandler();drawDna()};$('#dnaHelix').setAttribute('aria-label','つないだDNAの長さを、地球と太陽の間の往復回数で表す棒グラフ');drawDna();
 // Stop a rotating grid from pretending to demonstrate changes in day length.
 const dayHandler=$('#rotationYears').oninput;$('#rotationYears').oninput=()=>{dayHandler();const ms=+$('#rotationYears').value/100*1.8;$('#dayRuler').style.setProperty('--day-fill',ms/1000*100+'%');$('#dayReadout').textContent=ms.toFixed(1)+'ミリ秒は、1秒の'+(ms/10).toFixed(2)+'%です。';$('#rotationYears').setAttribute('aria-valuetext',$('#rotationLabel').textContent+'。換算した差は約'+ms.toFixed(1)+'ミリ秒。')};$('#rotationYears').oninput();
 // Temperature bars share a zero-degree baseline; lengths are 6000 : 5500.

@@ -133,7 +133,24 @@ if (massTabs && massPower && massUnit) {
   });
   massTabs.hidden=false;
 }
-$('#dnaCells').oninput=()=>{const n=+$('#dnaCells').value,km=n*1e12*2/1000;$('#dnaLabel').textContent=n+'兆個';$('#dnaNum').textContent=(km/(2*149597870.7)).toFixed(1);$('#dnaLength').textContent='総延長 約'+(km/1e8).toLocaleString('ja-JP')+'億 km'};$('#dnaCells').oninput();
+// One representative nuclear-DNA length, not a human-body estimate.
+const dnaCells=$('#dnaCells'), dnaLabel=$('#dnaLabel'), dnaNum=$('#dnaNum');
+const dnaLength=$('#dnaLength'), dnaBar=$('#dnaBar'), dnaControls=$('#dnaControls');
+if (dnaCells&&dnaLabel&&dnaNum&&dnaLength&&dnaBar&&dnaControls) {
+  const drawDna=()=>{
+    const cellsInTrillions=Number(dnaCells.value);
+    const lengthKm=cellsInTrillions*1e12*2/1000, roundTrips=lengthKm/(2*149597870.7);
+    const cellLabel=cellsInTrillions.toLocaleString('ja-JP',{maximumFractionDigits:1})+'兆個';
+    dnaLabel.textContent=cellLabel;
+    dnaCells.setAttribute('aria-valuetext',cellLabel);
+    dnaNum.textContent=roundTrips.toFixed(1);
+    dnaLength.textContent='つないだ長さ：約'+(lengthKm/1e8).toLocaleString('ja-JP')+'億 km';
+    dnaBar.setAttribute('width',String(roundTrips*10));
+  };
+  drawDna();
+  dnaCells.addEventListener('input',drawDna);
+  dnaControls.hidden=false;
+}
 const speciesToggle=$('#speciesToggle'), speciesGrid=$('#speciesGrid'), speciesNum=$('#speciesNum'), speciesState=$('#speciesState');
 let showKnown=false;
 if (speciesToggle&&speciesGrid&&speciesNum&&speciesState) {
