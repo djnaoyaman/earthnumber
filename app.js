@@ -43,10 +43,12 @@ function updateDistance(){
   $('#distanceNum').textContent=result.distance;
   $('#lightTime').textContent=result.lightTime;
   $('#phaseLabel').textContent=result.phaseLabel;
+  $('#phase').setAttribute('aria-valuetext', result.phaseLabel);
   $('#orbit').innerHTML=orbitDistance.diagram(planetIndex,deg);
   $$('[data-planet]').forEach((b,i)=>{b.classList.toggle('active',i===planetIndex);b.setAttribute('aria-pressed',i===planetIndex)});
 }
 $$('[data-planet]').forEach(b=>b.onclick=()=>{planetIndex=+b.dataset.planet;updateDistance()});$('#phase').oninput=updateDistance;updateDistance();
+$$('#distance [data-orbit-control]').forEach(el => el.hidden = false);
 const earthSizeControl = $('#earthSize');
 function updateAtmosphereThickness(){
   const cm = earthSizeControl.valueAsNumber;

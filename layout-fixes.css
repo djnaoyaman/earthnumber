@@ -83,3 +83,10 @@
 #dna .dna-scale figcaption{font-size:.9rem;color:#52658F}
 #dna #dnaHelix{display:block;width:100%;height:50px;min-height:0;margin:12px 0 0}
 #dna .dna-ticks{display:flex;justify-content:space-between;color:#52658F;font-size:.79rem;font-variant-numeric:tabular-nums;margin-top:-5px}
+
+/* Exhibit 01: the static orbit and two examples remain without scripts. */
+#distance [data-orbit-control][hidden],#distance #orbitPlayback[hidden]{display:none!important}
+#distance .orbit-reference{margin:.9rem 0 1.3rem;line-height:1.75}
+#distance .orbit-reference span{display:inline-block;max-width:100%}
+#distance #orbitPlay:disabled{opacity:.68;cursor:default}
+#distance .science-detail p>a{text-decoration:underline;text-underline-offset:.2em}

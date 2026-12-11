@@ -21,6 +21,10 @@ function syncDefault(html) {
     set(/(<span id="phaseLabel">)[^<]*(<\/span>)/, result.phaseLabel);
     set(/(<input id="phase"[^>]*\bvalue=")[^"]*("[^>]*>)/, phase);
     set(/(<svg\b[^>]*\bid="orbit"[^>]*>)[\s\S]*?(<\/svg>)/, model.diagram(planet, phase));
+    const near = model.readout(planet, 0);
+    const far = model.readout(planet, 180);
+    set(/(<span id="marsNear">)[^<]*(<\/span>)/, `同じ方向は ${near.distance} 億 km（${near.lightTime}）`);
+    set(/(<span id="marsFar">)[^<]*(<\/span>)/, `太陽をはさんで反対は ${far.distance} 億 km（${far.lightTime}）`);
     return section;
   });
 }
