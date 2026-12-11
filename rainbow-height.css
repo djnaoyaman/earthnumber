@@ -1,0 +1,19 @@
+.rb136 .rd-hero{padding-bottom:clamp(1.2rem,4vw,2rem)}
+.rb-stage{display:grid;grid-template-columns:1fr;gap:1rem}
+.rb-figure{margin:0;overflow-wrap:anywhere}
+.rb-figure svg{width:100%;display:block;border-radius:1rem;background:#edf4fd}
+.rb-figure figcaption{margin-top:.6rem;color:#3f5175;font-size:.92rem;line-height:1.7}
+.rb-readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:.1rem 0 0}
+.rb-readings>div{display:flex;min-width:0;flex-direction:column;align-items:flex-start;justify-content:center;border:1px solid #c6d3ec;border-radius:.8rem;background:#f3f7ff;padding:.65rem clamp(.5rem,3vw,1rem)}
+.rb-readings span{color:#273d71;font-weight:650;font-size:.9rem}
+.rb-readings strong{color:#0033ad;font-size:clamp(1.8rem,8vw,3.5rem);font-variant-numeric:tabular-nums;line-height:1.15}
+.rb-readings small{color:#3f5175;font-size:.83rem}
+.rb-status{margin:.6rem 0 0;min-height:1.6em;font-weight:700;color:#0a1f5c}
+.rb136 table td,.rb136 table th{text-align:left;padding:.55rem .35rem}
+.rb-legend{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;font-size:.9rem;color:#273d71}
+.rb-legend i{display:inline-block;width:.7em;height:.7em;margin-right:.38em;border-radius:50%;background:#c43c45}
+.rb-legend .rb-shadow{background:#0033ad}
+.rb-controls{margin-top:1rem}
+.rb-controls[hidden]{display:none}
+.rb136 #rb-sun{accent-color:#0033ad;width:100%;margin:0}
+@media(min-width:760px){.rb-stage{grid-template-columns:minmax(0,3fr) minmax(13rem,1fr);align-items:center}.rb-readings{grid-template-columns:1fr}}
