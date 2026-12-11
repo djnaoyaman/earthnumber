@@ -1,0 +1,8 @@
+.p134 .p-half{margin:-.65rem 0 1.3rem;line-height:1.55;color:#0a1f5c}
+.p134 .f-readout strong{white-space:nowrap}
+.p134 .f-places button{font:inherit;font-weight:700;color:#0033ad;background:#f0f5fd;border:1px solid #a5bce7;border-radius:7px;min-height:44px;padding:.4rem .2rem;cursor:pointer}
+.p134 .f-places button[aria-pressed=true]{color:#fff;background:#0033ad;border-color:#0033ad}
+.p134 .f-places button:focus-visible{outline:3px solid #0033ad;outline-offset:2px}
+.p134 fieldset{min-inline-size:0}
+.p134 th,.p134 td{overflow-wrap:anywhere}
+.p134 .f-grid svg{width:min(100%,475px)}
