@@ -1,0 +1,25 @@
+.s139 .rd-hero h1{font-size:clamp(1.98rem,7.2vw,5.15rem);line-height:1.12}
+.s139 .rd-hero h1 span{display:inline-block}
+.s139 .s-figure{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1rem;align-items:center}
+.s139 .s-rows,.s139 .s-controls{background:#eef3ff;border:1px solid #c6d5ef;border-radius:14px;padding:clamp(.8rem,2.5vw,1.25rem);min-width:0}
+.s139 .s-plot-row+ .s-plot-row{margin-top:.75rem}
+.s139 .s-plot-label,.s139 .s-axis{display:flex;justify-content:space-between;gap:.45rem;align-items:baseline}
+.s139 .s-plot-label>strong{white-space:nowrap;color:#0033ad;font-size:clamp(.95rem,3vw,1.4rem);font-variant-numeric:tabular-nums}
+.s139 .s-plot-label span,.s139 .s-axis,.s139 .s-note{font-size:.86rem}
+.s139 .s-track{height:1.05rem;background:#dce6f8;border-radius:4px;margin-top:.25rem;overflow:hidden}
+.s139 .s-bar{width:var(--fraction);height:100%;background:#0033ad;border-radius:4px}
+.s139 .s-red{background:#af422c}
+.s139 .s-axis{margin-top:.35rem;text-align:center;color:#334b7d}
+.s139 .s-note{color:#334b7d;line-height:1.6}
+.s139 .s-controls .f-time{margin:0 0 .25rem}
+.s139 .s-buttons{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.s139 .s-buttons button{border:1px solid #91a8d8;border-radius:7px;padding:.42rem .65rem;background:#fff;color:#0a1f5c;min-height:38px;cursor:pointer;font:inherit}
+.s139 .s-buttons button[aria-pressed=true]{background:#0033ad;color:white;border-color:#0033ad}
+.s139 .s-buttons button:focus-visible{outline:3px solid #0033ad;outline-offset:3px}
+.s139 .s-path-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+.s139 .s-path-grid figure{margin:0;border:1px solid #c6d5ef;border-radius:12px;overflow:hidden}
+.s139 .s-path-grid svg{display:block;width:100%;height:auto}
+.s139 .s-path-grid figcaption{padding:.62rem .7rem;font-size:.91rem;line-height:1.5}
+.s139 .s-path-grid figcaption strong{display:block;color:#0a1f5c;margin-bottom:.24rem}
+.s139 [hidden]{display:none!important}
+@media(max-width:630px){.s139 .s-figure{grid-template-columns:1fr}.s139 .s-axis{font-size:.77rem}.s139 .s-path-grid figcaption{font-size:.8rem;padding:.5rem}.s139 .s-path-grid{gap:.5rem}}
