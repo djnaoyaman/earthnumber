@@ -119,7 +119,20 @@ const solarWatts=1361*Math.PI*(6371e3)**2;$('#solarMinutes').oninput=()=>{const 
   showQuake();
   $('#quakeControls').hidden = false;
 }
-$$('[data-mass]').forEach(b=>b.onclick=()=>{const kg=b.dataset.mass==='kg';$('#massPower').textContent=kg?'18':'15';$('#massUnit').textContent=kg?'kg（キログラム） ≈ 510京 kg':'t（トン） ≈ 5,100兆トン';$$('[data-mass]').forEach(x=>x.classList.toggle('active',x===b))});
+const massTabs=$('#massTabs'), massPower=$('#massPower'), massUnit=$('#massUnit');
+if (massTabs && massPower && massUnit) {
+  const buttons=[...massTabs.querySelectorAll('[data-mass]')];
+  for(const button of buttons) button.addEventListener('click',()=>{
+    const inKg=button.dataset.mass==='kg';
+    massPower.textContent=inKg?'18':'15';
+    massUnit.textContent=inKg?'kg（キログラム） ≈ 510京 kg':'t（トン） ≈ 5,100兆トン';
+    for(const option of buttons) {
+      option.classList.toggle('active',option===button);
+      option.setAttribute('aria-pressed',String(option===button));
+    }
+  });
+  massTabs.hidden=false;
+}
 $('#dnaCells').oninput=()=>{const n=+$('#dnaCells').value,km=n*1e12*2/1000;$('#dnaLabel').textContent=n+'兆個';$('#dnaNum').textContent=(km/(2*149597870.7)).toFixed(1);$('#dnaLength').textContent='総延長 約'+(km/1e8).toLocaleString('ja-JP')+'億 km'};$('#dnaCells').oninput();
 const speciesToggle=$('#speciesToggle'), speciesGrid=$('#speciesGrid'), speciesNum=$('#speciesNum'), speciesState=$('#speciesState');
 let showKnown=false;

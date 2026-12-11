@@ -71,3 +71,6 @@
 #quake .quake-comparison circle{fill:#0033AD}
 #quake .quake-comparison>div+div circle{fill:var(--orange)}
 #quake .quake-figure figcaption{margin:4px 0 0;color:#52658F;font-size:.875rem;line-height:1.65}
+
+/* 14: keep the unit switch out of the static fallback. */
+#massTabs[hidden]{display:none}
