@@ -1,0 +1,18 @@
+.earth-elements-figure{margin:1.75rem 0 2rem}
+.earth-elements-bar{display:flex;block-size:clamp(44px,8vw,100px);border-radius:.35rem;overflow:hidden;outline:1px solid currentColor}
+.earth-elements-bar span{flex:0 0 var(--share);background:var(--tone);box-shadow:inset -1px 0 0 #191c17}
+.earth-elements-bar span:last-child{box-shadow:none}
+.earth-elements-axis{display:flex;justify-content:space-between;align-items:center;margin-top:.5rem;font-variant-numeric:tabular-nums;font-size:.85rem}
+.earth-elements-legend{list-style:none;padding:0;margin:1.25rem 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem}
+.earth-elements-legend button{width:100%;min-height:48px;padding:.5rem;display:flex;align-items:center;gap:.3rem;text-align:left;border:1px solid #7a7e8a;border-radius:.35rem;background:#fff;color:#141b2d;font-size:.85rem;line-height:1.3}
+.earth-elements-legend button[aria-pressed=true]{border-color:#0033ad;box-shadow:inset 0 0 0 1px #0033ad}
+.earth-elements-legend button:focus-visible{outline:3px solid #0033ad;outline-offset:2px}
+.earth-elements-legend button:disabled{opacity:1;cursor:default}
+.earth-elements-legend .element-key{display:inline-grid;place-items:center;flex:0 0 1.7rem;height:1.7rem;border-radius:.2rem;border:1px solid #525967;background:var(--tone);color:#161820;font-size:.77rem;font-weight:600}
+.earth-elements-legend .element-name{min-width:0;overflow-wrap:anywhere}
+.earth-elements-legend .element-pct{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+.earth-elements-legend .element-pct small{font:inherit}
+.element-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:1040px){.earth-elements-legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#elements.dark .earth-elements-legend button:focus-visible{outline-color:#fff}
+@media(max-width:520px){.earth-elements-legend button{padding-inline:.35rem;gap:.25rem;font-size:.8rem}.earth-elements-legend .element-key{flex-basis:1.45rem;height:1.45rem}}

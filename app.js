@@ -60,7 +60,18 @@ earthSizeControl.addEventListener('input', updateAtmosphereThickness);
 earthSizeControl.disabled = false;
 const layers=[["地殻（外側の岩の層）","海の下は約5 km・陸の下は平均約30 km","場所で厚さが変わる岩の層。この図では厚さ35 kmの例を描いています。",25.62],["マントル","地殻の下から深さ約2,900 kmまで","ほとんどが固体の岩石。長い時間をかけて、ゆっくり流れるように変形します。",90],["外核（外側の核）","深さ約2,900〜5,150 km","主に鉄を含む液体の層。液体の動きが地球の磁場に関わります。",160],["内核（中心の核）","深さ約5,150 kmから中心まで","高い圧力のもとで固体になっている、主に鉄からなる層です。",225]];
 $('#layerButtons').innerHTML=layers.map((l,i)=>`<button type="button" data-layer="${i}" class="${i===0?'active':''}" aria-pressed="${i===0}">${l[0]}</button>`).join('');function setLayer(i){const l=layers[i];$('#layerInfo').innerHTML=`<b>${l[1]}</b>${l[2]}`;$('#layerMarker').setAttribute('cy',l[3]);$$('#layerButtons button[data-layer]').forEach((b,k)=>{b.classList.toggle('active',i===k);b.setAttribute('aria-pressed',String(i===k))})}$$('#layerButtons button[data-layer]').forEach(b=>b.onclick=()=>setLayer(+b.dataset.layer));setLayer(0);
-const elements=[['Fe','鉄',32,'#e6ecda'],['O','酸素',30,'#c5dd6d'],['Si','ケイ素',15,'#f8794e'],['Mg','マグネシウム',14,'#b3c4a2'],['＋','その他',9,'#818978']];$('#elementBlocks').innerHTML=elements.map((e,i)=>`<button data-element="${i}" style="flex:${e[2]};background:${e[3]};color:#191c17" aria-label="${e[1]} 約${e[2]}パーセント">${e[0]}<small>${e[2]}%</small><em>${e[1]}</em></button>`).join('');$$('[data-element]').forEach(b=>b.onclick=()=>{const e=elements[+b.dataset.element];$('#elementNum').textContent=e[2];$('#elementInfo').innerHTML=`${e[0]} — ${e[1]}<br>地球全体の質量に占める推定割合。`;$$('[data-element]').forEach(x=>x.classList.toggle('selected',x===b))});
+const elementOptions = [...document.querySelectorAll('#elementBlocks button[data-element]')];
+elementOptions.forEach(button => {
+  button.disabled = false;
+  button.addEventListener('click', () => {
+    elementOptions.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+    const name = button.dataset.elementName;
+    const percent = parseInt(button.querySelector('.element-pct').textContent, 10);
+    $('#elementNum').textContent = percent;
+    $('#elementInfo').textContent = name + '：地球を100 kgとすると、約' + percent + ' kg分。' + button.dataset.elementDetail;
+    $('#elementAnnounce').textContent = name + '、約' + percent + 'パーセント。';
+  });
+});
 const events=[['地球の誕生',4.54e9,'約45.4億年前'],['生命の証拠',3.5e9,'約35億年前'],['海の生き物が増えた時代',539e6,'約5億3,900万年前'],['鳥以外の恐竜が絶滅',66e6,'約6,600万年前'],['今の私たちと同じ種類の人',300000,'約30万年前'],['現在',0,'いま、この瞬間']];$('#timeButtons').innerHTML=events.map((e,i)=>`<button data-event="${i}" class="${i===4?'active':''}">${e[0]}</button>`).join('');function setTime(i){const e=events[i],s=(1-e[1]/4.54e9)*86400;let h=Math.floor(s/3600),m=Math.floor(s%3600/60),sec=(s%60).toFixed(1).padStart(4,'0');$('#clock').innerHTML=`${String(h).padStart(2,'0')}<span>:</span>${String(m).padStart(2,'0')}<span>:</span>${sec}`;$('#timeTitle').textContent=e[0];$('#timeAge').textContent=e[2];$('#timeProgress').style.width=(s/864)+'%';$('#timeDot').style.left=(s/864)+'%';$$('[data-event]').forEach((b,k)=>b.classList.toggle('active',k===i))}$$('[data-event]').forEach(b=>b.onclick=()=>setTime(+b.dataset.event));setTime(4);
 $('#forestGrid').innerHTML='<span></span>'.repeat(120);$('#forestSeconds').oninput=()=>{const s=+$('#forestSeconds').value,n=4.12e6*10000/(365.25*86400)*s/46755;$('#forestLabel').textContent=s+'秒';$('#forestDomes').textContent=n.toFixed(1);$$('#forestGrid span').forEach((x,i)=>x.classList.toggle('lost',i<Math.min(120,Math.ceil(n))))};$('#forestSeconds').oninput();
 function refreshSources(){const links=$$('.exhibit .source');$('#sourceList').innerHTML=links.map(a=>`<li><a href="${a.href}" target="_blank" rel="noopener">${a.textContent}</a></li>`).join('')+'<li>各模型の値は本文に示した式・前提に基づいて計算。惑星距離は余弦定理、水球は直径比、地球模型上の寸法は平均直径12,742 kmとの比。表示は四捨五入。</li>'}
