@@ -1,0 +1,17 @@
+/* Scoped to the ninth exhibition; preserve the site's existing blue-theme palette. */
+#light .light09-examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:1.5rem 0;padding:0}
+#light .light09-examples>div{min-width:0;border:1px solid currentColor;border-radius:.75rem;padding:.8rem}
+#light .light09-examples dt{font-size:.88rem}
+#light .light09-examples dd{margin:.3rem 0 0}
+#light .light09-examples dd b{display:block;font-size:clamp(1rem,2.6vw,1.4rem);line-height:1.25}
+#light .light09-examples dd span{display:block;margin-top:.3rem;font-size:.82rem;line-height:1.45}
+#light #lightControls[hidden]{display:none}
+#light #lightTabs{margin:.95rem 0 0;gap:.35rem;flex-wrap:wrap}
+#light #lightTabs button{width:auto;min-height:2.75rem;padding:.45rem .7rem}
+#light .light-lane{margin:1.5rem 0 1.1rem;font-size:.85rem}
+#light .light-lane i{transform:translateX(-50%)}
+#light .light-actions{flex-wrap:wrap;font-size:.9rem;justify-content:flex-start;gap:.6rem 1.2rem}
+#light #lightPlay{min-height:2.75rem}
+#light #lightElapsed{font-variant-numeric:tabular-nums}
+#light #lightState{min-height:1.5em;margin:.35rem 0 1rem}
+@media(max-width:630px){#light .light09-examples{grid-template-columns:1fr;gap:.4rem}#light .light09-examples>div{display:flex;align-items:baseline;justify-content:space-between;gap:.55rem}#light .light09-examples dd{margin:0;min-width:5.8em}#light .light-lane{font-size:.78rem;gap:.65rem}}

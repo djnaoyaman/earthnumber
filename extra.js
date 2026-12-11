@@ -1,11 +1,72 @@
 'use strict';
 chapters.push(['light','光の速さで旅する','COSMIC'],['stars','宇宙の星と砂粒','COSMIC'],['solar','太陽のエネルギー','COSMIC'],['lightning','世界の雷の数','GEOPHYSICS'],['quake','地震エネルギー','GEOPHYSICS'],['airmass','空気の総質量','GEOPHYSICS'],['dna','DNAをつなぐ距離','BIOLOGY'],['mammals','哺乳類のバイオマス','BIOLOGY'],['species','名前のない生物','BIOLOGY'],['humanmass','人工物と生命の重さ','HUMAN IMPACT'],['plastic','プラスチックの長さ','HUMAN IMPACT']);renderMenu();refreshSources();
-// Light travel — real elapsed time, explicitly started by the visitor.
-let lightKm=40075,lightDuration=lightKm/299792.458,lightStart=0,lightFrame=0;
-function setLightProgress(f){f=Math.max(0,Math.min(1,f));$('#lightSlider').value=f*1000;$('#photon').style.left=(f*100)+'%';$('#lightPercent').textContent=Math.round(f*100)+'%';$('#lightElapsed').textContent=`${(f*lightDuration).toFixed(3)} 秒 / ${lightDuration.toFixed(3)} 秒`}
-function stopLight(){cancelAnimationFrame(lightFrame);lightFrame=0;$('#lightPlay').textContent='光と同じ速さで再生 ▶'}
-$$('[data-light]').forEach(b=>b.onclick=()=>{stopLight();lightKm=+b.dataset.light;lightDuration=lightKm/299792.458;$('#lightNum').textContent=lightDuration.toFixed(3);$('#lightDestination').textContent=lightKm===40075?'地球':lightKm===384400?'月':'太陽';$('#lightExplain').textContent=lightKm===40075?'地球の赤道を1周する長さは約40,075 kmです。':lightKm===384400?'地球から月へ。平均距離での片道の時間。':`地球から太陽へ。約${Math.floor(lightDuration/60)}分${Math.round(lightDuration%60)}秒。`;$$('[data-light]').forEach(x=>x.classList.toggle('active',x===b));setLightProgress(0)});
-$('#lightSlider').oninput=()=>{stopLight();setLightProgress(+$('#lightSlider').value/1000)};$('#lightPlay').onclick=()=>{if(lightFrame){stopLight();return}let f=+$('#lightSlider').value/1000;if(f>=1)f=0;lightStart=performance.now()-f*lightDuration*1000;$('#lightPlay').textContent='一時停止 Ⅱ';function step(t){const f=(t-lightStart)/(lightDuration*1000);setLightProgress(f);if(f<1)lightFrame=requestAnimationFrame(step);else stopLight()}lightFrame=requestAnimationFrame(step)};
+// Light travel: data distances in km, time in seconds (vacuum-speed model).
+const stopLight = (() => {
+  const C = 299792.458;
+  const number = $('#lightNum'), explanation = $('#lightExplain');
+  const origin = $('#lightOrigin'), destination = $('#lightDestination');
+  const slider = $('#lightSlider'), elapsed = $('#lightElapsed'), percent = $('#lightPercent');
+  const photon = $('#photon'), play = $('#lightPlay'), state = $('#lightState');
+  const routes = [...$('#lightTabs').querySelectorAll('[data-light]')];
+  let duration = Number(routes[0].dataset.light) / C, progress = 0, frame = null, begin = 0;
+  function setProgress(f) {
+    progress = Math.max(0, Math.min(1, f));
+    slider.value = String(progress === 1 ? 1000 : Math.min(999, Math.floor(progress * 1000 + 1e-10)));
+    photon.style.left = (100 * progress) + '%';
+    const shown = progress === 1 ? 100 : Math.min(99, Math.floor(100 * progress + 1e-10));
+    percent.textContent = shown + '%';
+    slider.setAttribute('aria-valuetext', shown + '%');
+    elapsed.textContent = `${(duration * progress).toFixed(3)} 秒 / ${duration.toFixed(3)} 秒`;
+  }
+  function stop(message, label) {
+    if (frame !== null) cancelAnimationFrame(frame);
+    frame = null;
+    state.textContent = message;
+    play.textContent = label;
+  }
+  routes.forEach(button => button.addEventListener('click', () => {
+    stop('出発前', '実時間で再生');
+    duration = Number(button.dataset.light) / C;
+    origin.textContent = button.dataset.from;
+    destination.textContent = button.dataset.to;
+    explanation.textContent = button.dataset.explain;
+    number.textContent = duration.toFixed(3);
+    for (const route of routes) {
+      route.classList.toggle('active', route === button);
+      route.setAttribute('aria-pressed', String(route === button));
+    }
+    setProgress(0);
+  }));
+  slider.addEventListener('input', () => {
+    const f = Number(slider.value) / 1000;
+    stop(f === 1 ? '到着' : f === 0 ? '出発前' : '位置を選択中', f === 1 ? 'もう一度再生' : f > 0 ? 'ここから再生' : '実時間で再生');
+    setProgress(f);
+  });
+  function pause() {
+    if (frame === null) return;
+    setProgress((performance.now() - begin) / 1000 / duration);
+    stop(progress === 1 ? '到着' : '停止中', progress === 1 ? 'もう一度再生' : '再開');
+  }
+  play.addEventListener('click', () => {
+    if (frame !== null) {
+      pause();
+      return;
+    }
+    if (progress === 1) setProgress(0);
+    begin = performance.now() - progress * duration * 1000;
+    play.textContent = '一時停止';
+    state.textContent = '再生中';
+    const tick = now => {
+      setProgress((now - begin) / 1000 / duration);
+      if (progress === 1) stop('到着', 'もう一度再生');
+      else frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+  });
+  setProgress(0);
+  $('#lightControls').hidden = false;
+  return pause;
+})();
 // Deterministic star texture; no claim of individual star counts.
 $('#starField').innerHTML=Array.from({length:160},(_,i)=>`<i style="left:${(i*37.7)%100}%;top:${(i*23.3)%100}%;opacity:${.3+(i%7)/10};width:${i%5===0?3:1}px;height:${i%5===0?3:1}px"></i>`).join('');$('#starExponent').oninput=()=>{const n=+$('#starExponent').value;$('#starPower').textContent=n;$('#starLabel').textContent=`10${{'22':'²²','23':'²³','24':'²⁴'}[n]} 個`;$('#starField').style.opacity=.4+(n-22)*.3};
 const solarWatts=1361*Math.PI*(6371e3)**2;$('#solarMinutes').oninput=()=>{const m=+$('#solarMinutes').value,ratio=solarWatts*m*60/(Number($("#solar").dataset.supplyEj)*1e18);$('#solarLabel').textContent=m+'分';$('#solarFill').style.width=Math.min(100,ratio*50)+'%';$('#solarPercent').textContent=(ratio*100).toFixed(0)+'% / 世界の1年分'};$('#solarMinutes').oninput();
