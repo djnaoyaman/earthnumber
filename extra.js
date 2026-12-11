@@ -89,7 +89,36 @@ const solarWatts=1361*Math.PI*(6371e3)**2;$('#solarMinutes').oninput=()=>{const 
  document.addEventListener('visibilitychange',()=>{last=performance.now();});
  setInterval(tick,250);
 }
-$('#magnitude').oninput=()=>{const m=+$('#magnitude').value,ratio=10**(1.5*(m-6));$('#magLabel').textContent='M'+m.toFixed(1);$('#quakeNum').textContent=ratio.toLocaleString('en-US',{maximumFractionDigits:1});$('#quakeCircle').style.width=(Math.sqrt(ratio)*2)+'px';$('#quakeCircle').style.height=(Math.sqrt(ratio)*2)+'px';$('#quakeCircle span').textContent='M'+m.toFixed(1)};$('#magnitude').oninput();
+{
+  const magnitude = $('#magnitude');
+  const energyText = $('#quakeNum');
+  const amplitudeText = $('#quakeAmplitude');
+  const magLabel = $('#magLabel');
+  const chartLabel = $('#quakeCompareLabel');
+  const a = $('#quakeReference');
+  const b = $('#quakeCompared');
+  const format = new Intl.NumberFormat('ja-JP', {maximumFractionDigits: 1});
+  const roundRatio = new Intl.NumberFormat('ja-JP', {maximumSignificantDigits: 3});
+  function showQuake() {
+    const val = Number(magnitude.value);
+    const difference = val - 6;
+    const energyRatio = 10 ** (1.5 * difference);
+    const amplitudeRatio = 10 ** difference;
+    const sizeRatio = Math.sqrt(energyRatio);
+    const r = Math.min(2, 110 / sizeRatio);
+    const label = 'M' + val.toFixed(1);
+    magLabel.textContent = label;
+    chartLabel.textContent = label + ' · 比較';
+    magnitude.setAttribute('aria-valuetext', 'マグニチュード' + val.toFixed(1));
+    energyText.textContent = roundRatio.format(energyRatio);
+    amplitudeText.textContent = format.format(amplitudeRatio);
+    a.setAttribute('r', r);
+    b.setAttribute('r', r * sizeRatio);
+  }
+  magnitude.addEventListener('input', showQuake);
+  showQuake();
+  $('#quakeControls').hidden = false;
+}
 $$('[data-mass]').forEach(b=>b.onclick=()=>{const kg=b.dataset.mass==='kg';$('#massPower').textContent=kg?'18':'15';$('#massUnit').textContent=kg?'kg（キログラム） ≈ 510京 kg':'t（トン） ≈ 5,100兆トン';$$('[data-mass]').forEach(x=>x.classList.toggle('active',x===b))});
 $('#dnaCells').oninput=()=>{const n=+$('#dnaCells').value,km=n*1e12*2/1000;$('#dnaLabel').textContent=n+'兆個';$('#dnaNum').textContent=(km/(2*149597870.7)).toFixed(1);$('#dnaLength').textContent='総延長 約'+(km/1e8).toLocaleString('ja-JP')+'億 km'};$('#dnaCells').oninput();
 const speciesToggle=$('#speciesToggle'), speciesGrid=$('#speciesGrid'), speciesNum=$('#speciesNum'), speciesState=$('#speciesState');
