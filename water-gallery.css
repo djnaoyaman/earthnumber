@@ -20,6 +20,7 @@
 #water .water-gallery-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(3px,.8vw,12px)}
 #water .water-card{display:grid;justify-items:start;align-content:start;gap:3px;min-width:0;text-align:left;color:var(--water-ink);background:white;border:1px solid var(--water-rule);border-top:3px solid var(--water-rule);padding:clamp(4px,1.1vw,14px);font:inherit;line-height:1.2;cursor:pointer;border-radius:0}
 #water .water-card[aria-pressed=true]{border-top-color:var(--water-blue);background:var(--water-paper)}
+#water .water-card:disabled{cursor:default;opacity:1}
 #water .water-card:focus-visible{outline:2px solid var(--water-blue);outline-offset:2px}
 #water .water-card-label{font-size:clamp(10px,1.55vw,20px);font-weight:600;overflow-wrap:anywhere}
 #water .water-card-label b{color:var(--water-blue);font-family:"Barlow Condensed",sans-serif;font-size:1.08em;margin-right:.18em}
