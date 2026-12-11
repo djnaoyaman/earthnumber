@@ -1,0 +1,9 @@
+.h133 .h-ruler{margin:1.1rem auto 0;max-width:420px;text-align:left}
+.h-ruler p{margin:0 0 .5rem;font-size:.9rem;font-weight:700;color:#0a1f5c}
+.h-track{border:1px solid #b7c9ed;border-radius:6px;background:#eef4fd;overflow:hidden;height:1.4rem}
+#h-bar{width:5.4648%;height:100%;background:#0033ad}
+.h133 fieldset{min-inline-size:0}
+.h133 .f-places button{font:inherit;font-weight:700;color:#0033ad;background:#f0f5fd;border:1px solid #a5bce7;border-radius:7px;min-height:44px;padding:.4rem .2rem;cursor:pointer}
+.h133 .f-places button[aria-pressed=true]{color:white;background:#0033ad;border-color:#0033ad}
+.h133 .f-places button:focus-visible{outline:3px solid #0033ad;outline-offset:2px}
+.h133 .f-readout strong{white-space:nowrap}
