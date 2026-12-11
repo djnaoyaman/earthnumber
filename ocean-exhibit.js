@@ -46,4 +46,6 @@
   }
   window.earthOcean = Object.freeze({render});
   render();
+  depth.disabled = false;
+  root.querySelectorAll('[data-player="ocean"] button').forEach(button => { button.disabled = false; });
 })();
