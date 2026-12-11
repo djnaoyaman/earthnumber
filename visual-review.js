@@ -27,7 +27,6 @@ const mineralSelect=selectMineral;selectMineral=function(i){mineralSelect(i);con
 // Show fractions of a Tokyo-Dome plot, rather than rounding every loss up to one whole plot.
 const forestHandler=$('#forestSeconds').oninput;$('#forestSeconds').oninput=()=>{forestHandler();const n=4.12e6*10000/(365.25*86400)*(+$('#forestSeconds').value)/46755;$$('#forestGrid span').forEach((e,i)=>{const f=Math.max(0,Math.min(1,n-i))*100;e.style.background=`linear-gradient(90deg,#BFC8E0 ${f}%,#547E77 ${f}%)`})};$('#forestSeconds').oninput();
 // Clear Japanese labels for values changed by interaction.
-const plainLayer=[['地殻（外側の岩の層）','厚さは約5〜70 km','海の底では薄く、大陸では厚くなります。図では厚さ35 kmとして描いています。'],['マントル','深さ約2,900 kmまで','ほとんどは固い岩です。とても長い時間では、ゆっくり形を変えて流れます。'],['外核（外側の核）','深さ約2,900〜5,150 km','鉄などを多くふくむ、液体の部分です。中の流れは、地球の磁石のようなはたらきに関係します。'],['内核（中心の核）','深さ約5,150 kmから中心まで','鉄などを多くふくむ、固い部分です。熱くても、とても強い圧力で押されています。']];const reviewedSetLayer=setLayer;setLayer=function(i){reviewedSetLayer(i);$('#layerInfo').innerHTML='<b>'+plainLayer[i][1]+'</b>'+plainLayer[i][2]};$$('[data-layer]').forEach((b,i)=>{b.textContent=plainLayer[i][0];b.onclick=()=>setLayer(i)});setLayer(0);
 const mammalLegend = document.querySelectorAll('#mammals .mammal-legend [data-mammal]');
 mammalLegend.forEach(button => {
   const name = button.querySelector('.mammal-name').textContent;
