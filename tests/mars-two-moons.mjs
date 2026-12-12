@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {periods,model} from '../mars-two-moons.mjs';
+const start=model(0);
+assert.equal(periods.phobos.toFixed(2),'7.65');
+assert.equal(periods.deimos.toFixed(2),'30.30');
+assert.equal(model(periods.phobos).deimos.turns.toFixed(2),'0.25');
+assert.equal(model(periods.deimos).phobos.turns.toFixed(2),'3.96');
+assert.equal(model(periods.phobos).phobos.y,start.phobos.y);
+assert(model(.25).phobos.x<300 && model(.25).deimos.x<300);
+const ground=model(.25,true);
+assert(ground.phobos.x<300 && ground.deimos.x>300);
+assert.equal(ground.mars.x,300);
+assert.equal(ground.mars.y,219);
+console.log('9 orbit, frame and period assertions passed');
