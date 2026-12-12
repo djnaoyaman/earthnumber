@@ -1,0 +1,19 @@
+.e150 [hidden]{display:none!important}
+.e150-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,18px);margin:0}
+.e150-figure{margin:1em 0;padding:clamp(7px,2.3vw,22px);border:1px solid #bdcde6;border-radius:16px;background:#f4f8ff}
+.e150-scene{display:grid;justify-items:center;align-content:start;min-width:0;border:1px solid #cad9ed;border-radius:12px;padding:.7em .38em .85em;background:#fff;text-align:center;gap:.25em;color:#14376b}
+.e150-scene h3{margin:0;font-size:clamp(.86rem,2.8vw,1.14rem)}
+.e150-scene small{font-size:clamp(.76rem,2.5vw,.93rem);line-height:1.45}
+.e150-scene svg{display:block;width:min(100%,285px);height:auto;overflow:hidden}
+.e150-scene svg text{font-family:inherit;fill:#314f78;font-size:11px}
+.e150-scene strong{color:#0033ad;font-size:clamp(1.08rem,4.6vw,2.3rem);line-height:1.17;font-variant-numeric:tabular-nums}
+.e150-ranges label{display:block;color:#0a1f5c;font-weight:750}
+.e150-ranges input{max-width:38rem;display:block}
+.e150-ranges .f-scale{max-width:38rem}
+.e150-key{font-size:clamp(.75rem,2.6vw,.94rem);color:#364e70;text-align:left;margin:.65em 0 0}
+.e150-key span{display:inline-block}
+.e150-param{stroke:#0033ad;stroke-width:2.5;fill:none}
+.e150-axis{stroke:#a2520d;stroke-width:1.7;stroke-dasharray:5 3}
+#p-pole[data-below=true]{opacity:.56}
+.e150 table th,.e150 table td{overflow-wrap:anywhere}
+@media(max-width:405px){.e150 .e148-controls{gap:.38em}.e150 .e148-controls button{padding:.36em .55em;font-size:.86rem}.e150-scene svg text{font-size:13px}}
