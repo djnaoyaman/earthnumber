@@ -1,0 +1,12 @@
+.e145 .e145-controls:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin:1rem 0}
+.e145 .e145-controls button{font:inherit;font-weight:700;min-height:44px;padding:.35em .78em;border:1px solid #5672a4;border-radius:9px;background:#fff;color:#0033ad}
+.e145 .e145-controls button[aria-pressed=true]{background:#0033ad;color:#fff}
+.e145 .e145-controls button:focus-visible{outline:3px solid #0033ad;outline-offset:3px}
+.e145 figure{margin:1rem 0;padding:clamp(8px,3vw,20px);border-radius:14px;border:1px solid #b7c8e1;background:#f4f8ff;text-align:center}
+.e145 figure svg{display:block;width:min(100%,560px);height:auto;margin:auto}
+.e145 svg text{fill:#0a1f5c;font-size:16px;font-weight:700}
+.e145 svg .e145-earth{fill:#fff}
+.e145 figcaption{display:grid;gap:.3em;color:#0a1f5c}
+.e145 figcaption strong{font-size:clamp(1.35rem,4vw,2.65rem);line-height:1.2;color:#0033ad}
+.e145-note{font-size:.9rem;color:#30466a}
+@media(max-width:480px){.e145 th,.e145 td{padding:.45em .28em;font-size:.85rem}}
