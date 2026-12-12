@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {routes} from '../great-circle-route.mjs';
+const read = fs.readFileSync;
+const R = 6371;
+const deg = Math.PI / 180;
+for (const [p, expected] of [[0,[11342,11342,0]],[35,[8793,9291,498]],[55,[5887,6505,618]]]) {
+  const m = routes(p);
+  const latitude = p * deg;
+  const a = [Math.cos(latitude),0,Math.sin(latitude)];
+  const b = [Math.cos(latitude)*Math.cos(102*deg),Math.cos(latitude)*Math.sin(102*deg),Math.sin(latitude)];
+  const dot = a.reduce((sum,x,i) => sum+x*b[i],0);
+  assert.ok(Math.abs(Math.acos(dot)*R - m.shortest)<1e-7);
+  assert.deepEqual([m.shortest,m.parallel,m.saved].map(Math.round),expected);
+  assert.equal(m.line.replace(/[^ML]/g,'').length,61);
+  assert.ok(m.line.startsWith('M72.00 '+m.endpoint.toFixed(2)));
+  assert.ok(m.line.endsWith('L438.00 '+m.endpoint.toFixed(2)));
+  assert.ok(p ? m.north>p : m.north===0);
+}
+assert.throws(()=>routes(90),RangeError);
+const catalog = JSON.parse(read('catalog-data.js','utf8').match(/\{.*\}/s)[0]);
+assert.equal(catalog.exhibits.length,146);
+assert.equal(new Set(catalog.exhibits.map(x=>x.href)).size,146);
+assert.equal(catalog.exhibits.filter(x=>x.level==='basic').length,54);
+assert.equal(catalog.exhibits.filter(x=>x.level==='advanced').length,92);
+const page=read('great-circle-route.html','utf8');
+assert.equal((page.match(/<tr>/g)||[]).length,4);
+assert.equal((read('exhibits.html','utf8').match(/class="catalog-row"/g)||[]).length,146);
+assert.ok(read('lunar-eclipse-orbit.html','utf8').includes('great-circle-route.html'));
+assert.ok(read('sitemap.xml','utf8').includes('great-circle-route.html'));
+assert.ok(page.includes('lunar-eclipse-orbit.html') && page.includes('great-circle-route-146-share.png'));
+console.log('PASS three model states, independent dot-product check, path endpoints, no-JS table, catalogue and previous exhibit');
