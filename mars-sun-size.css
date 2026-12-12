@@ -1,0 +1,19 @@
+.mss-controls{display:flex;flex-wrap:wrap;gap:8px;margin:1rem 0;padding:0;border:0;color:#0a1f5c}
+.mss-controls[hidden]{display:none}
+.mss-controls legend{font-weight:750;margin-bottom:8px}
+.mss-controls label{display:flex;align-items:center;gap:6px;padding:5px 10px;min-height:44px;border:1px solid #a6b7d9;border-radius:8px;font-weight:720;cursor:pointer}
+.mss-controls label:has(:checked){border-color:#0033ad;background:#e7efff}
+.mss-controls label:has(:focus-visible){outline:3px solid #0033ad;outline-offset:2px}
+.mss-readouts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:center;margin:1.1rem auto .4rem;width:min(100%,730px);font-variant-numeric:tabular-nums;color:#0a1f5c}
+.mss-readouts div{border-top:1px solid #c2d1e8;padding-top:8px}
+.mss-readouts dt,.mss-readouts dd{margin:0}
+.mss-readouts dt{font-weight:750}
+.mss-readouts dd:not(.mss-sub){font-size:clamp(1.7rem,5.4vw,3.5rem);font-weight:800;color:#0033ad;line-height:1.25}
+.mss-readouts dd>span:last-child{font-size:.66em;vertical-align:top}.mss-readouts dd>.mss-angle{font-size:inherit}
+.mss-sub{font-size:.83rem;line-height:1.5;color:#33466a}
+.mss-figure{margin:.85rem 0 0;text-align:center}
+.mss-figure svg{display:block;width:min(100%,730px);height:auto;margin:0 auto;background:#f4f7fd;border:1px solid #d5e1f4;border-radius:12px}
+.mss-figure figcaption,.mss-foot{font-size:.85rem;color:#33466a;margin-top:.55rem}
+.mss-result{color:#0a1f5c;font-weight:760;font-size:clamp(1rem,2.2vw,1.35rem);margin-top:1.2rem}
+.e156 table{font-variant-numeric:tabular-nums}
+.e156 table th,.e156 table td{padding:8px clamp(4px,1.5vw,12px)}
