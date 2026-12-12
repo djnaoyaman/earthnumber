@@ -1,0 +1,10 @@
+.e152 [hidden]{display:none!important}
+.e152-figure{margin:1em 0;padding:clamp(10px,2.6vw,24px);border:1px solid #bfd2e9;border-radius:18px;background:radial-gradient(ellipse at 50% 55%,#e1ecfc,#f7faff 73%);min-width:0}
+.e152-readout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;border-bottom:1px solid #ccd8eb;padding-bottom:.75rem}
+.e152-readout p{margin:0;color:#31486b;font-size:.89rem}.e152-readout strong{display:block;color:#0033ad;line-height:1.1;font-size:clamp(1.7rem,5.5vw,2.65rem);font-variant-numeric:tabular-nums}
+.e152-chart{width:min(100%,520px);height:auto;display:block;margin:.5rem auto}
+.e152-figure figcaption{color:#31486b;font-size:.9rem}
+.e152 .e148-controls{margin-top:.85em}.e152 .e148-controls button{min-height:44px}
+.e152-range label{display:block;margin-top:.8em;font-weight:750;color:#0a1f5c}.e152-range input,.e152-range .f-scale{max-width:36rem}
+.e152 .f-card th,.e152 .f-card td,.e152 .f-card li{overflow-wrap:anywhere}
+@media(max-width:405px){.e152 .e148-controls{gap:.35em}.e152 .e148-controls button{padding:.35em .65em;font-size:.86rem}}
