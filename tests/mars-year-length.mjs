@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {days,solHours,percent} from '../mars-year-length.mjs';
+assert.equal((days.mars/days.earth).toFixed(2),'1.88');assert.equal((days.mars*24/solHours).toFixed(1),'668.6');assert.equal((days.mars-days.earth).toFixed(0),'322');assert.equal(percent(days.earth,days.mars).toFixed(1),'53.2');assert.equal(percent(0,days.earth),0);assert.equal(percent(days.mars,days.earth),100);console.log('six year-length assertions passed');
