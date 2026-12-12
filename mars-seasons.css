@@ -1,0 +1,26 @@
+.e158 [hidden]{display:none!important}
+.e158 .season-controls{display:flex;flex-wrap:wrap;gap:.8rem 1.3rem;margin:.65rem 0 1.25rem}
+.e158 .season-controls:not(:has(fieldset:not([hidden]))){display:none}
+.e158 fieldset{display:flex;flex-wrap:wrap;gap:.4rem;min-inline-size:0;border:0;margin:0;padding:0}
+.e158 legend{margin-bottom:.35rem;color:#0a1f5c;font-weight:750}
+.e158 label{display:flex;align-items:center;gap:.35rem;min-height:44px;padding:.25rem .7rem;border:1px solid #bfc8e0;border-radius:.6rem;font-weight:700;cursor:pointer}
+.e158 label:has(:checked){background:#e7efff;border-color:#0033ad}
+.e158 label:has(:focus-visible){outline:3px solid #0033ad;outline-offset:2px}
+.e158 input[type=radio]{accent-color:#0033ad}
+.season-visual{max-width:49rem;margin-inline:auto}
+.season-visual h3{font-size:clamp(1rem,2.2vw,1.35rem);margin:.95rem 0 .4rem;color:#0a1f5c}
+.season-angles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:0;padding:0;list-style:none;border-radius:.5rem;overflow:hidden}
+.season-angles li{margin:0;background:#e9effa;padding:.45rem .1rem;text-align:center;color:#0a1f5c;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:clamp(.7rem,2.5vw,1rem)}
+.season-angles strong,.season-angles span{display:block}
+.season-angles li:nth-child(3){background:#f7eae3;color:#763219}
+.season-rows{margin:0;padding:0;list-style:none}
+.season-row{display:grid;grid-template-columns:1.3em minmax(0,1fr) 6.6em;align-items:center;gap:clamp(.25rem,2vw,.8rem);padding:.29rem 0;min-width:0;color:#0a1f5c}
+.season-track{height:clamp(.66rem,2vw,1rem);background:#e4ebf8;border-radius:999px;overflow:hidden}
+.season-track i{display:block;height:100%;width:var(--w);background:#0033ad;border-radius:inherit}
+.season-row:nth-child(3) i{background:#a64223}
+.season-value{text-align:right;white-space:nowrap;font-size:clamp(.7rem,2.6vw,1.025rem);font-variant-numeric:tabular-nums}
+.season-value strong{font-size:clamp(1.25rem,3.6vw,1.9rem);font-weight:800}
+.e158 .season-scale{margin:.3rem 0 0;font-size:.83rem;color:#33466a}
+.e158 .season-result{font-weight:770;color:#0033ad;margin:.95rem 0 0}
+.e158 table th,.e158 table td{padding:8px clamp(3px,1.2vw,12px);overflow-wrap:anywhere}
+@media(max-width:430px){.season-row{grid-template-columns:1.1em minmax(0,1fr) 5.4em}}

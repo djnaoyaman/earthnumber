@@ -1,0 +1,18 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {seasonalRows,solHours} from '../mars-seasons.mjs';
+const n=seasonalRows(),s=seasonalRows('south');
+assert.deepEqual(n.map(v=>v.name),['春','夏','秋','冬']);
+assert.deepEqual(s.map(v=>v.name),['秋','冬','春','夏']);
+assert.deepEqual(n.map(v=>v.sols),[194,178,142,154]);
+assert.deepEqual(n.map(v=>v.days),[199,183,146,158]);
+assert.deepEqual(n.map(v=>v.start),[0,90,180,270]);
+assert.deepEqual(n.map(v=>v.end),[90,180,270,360]);
+assert.deepEqual(n.map(v=>v.sols),s.map(v=>v.sols));
+assert.equal(Math.round((n[0].sols-n[2].sols)*solHours/24),53);
+const html=readFileSync(new URL('../mars-seasons.html',import.meta.url),'utf8');
+assert.deepEqual([...html.matchAll(/data-duration>(\d+)/g)].map(m=>Number(m[1])),n.map(v=>v.sols));
+assert.deepEqual([...html.matchAll(/--w:(\d+)%/g)].map(m=>Number(m[1])),n.map(v=>v.sols/2));
+assert.match(html,/南半球.*秋/);
+assert.match(html,/北半球では、春が秋より約52ソル長い。/);
+console.log('PASS Mars seasons: four boundaries, both hemispheres, units, static values and bar widths.');
