@@ -1,0 +1,14 @@
+.m144 .m144-controls:not([hidden]){display:flex;flex-wrap:wrap;gap:7px;margin:1rem 0}
+.m144 .m144-controls button{font:inherit;font-weight:720;padding:6px 13px;min-height:44px;border:1px solid #5672a4;border-radius:8px;color:#0033ad;background:white}
+.m144 .m144-controls button[aria-pressed=true]{background:#0033ad;color:#fff}
+.m144 .m144-controls button:focus-visible{outline:3px solid #0033ad;outline-offset:3px}
+.m144 .m144-now{margin:.6em 0}
+.m144 .m144-models{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,2.8vw,22px)}
+.m144 .m144-models figure{margin:0;min-width:0;padding:clamp(6px,2vw,20px);border:1px solid #cbd9ee;border-radius:12px;background:#f4f8ff}
+.m144 .m144-models svg{display:block;width:min(100%,320px);height:auto;margin:auto}
+.m144 .m144-models svg text{font-size:12px;fill:#1d355e}
+.m144 .m144-models svg .m144-earth{fill:white}
+.m144 .m144-models h3{margin:.25em 0;text-align:center;font-size:clamp(.94rem,2.4vw,1.35rem);line-height:1.35}
+.m144 .m144-models figcaption,.m144 .m144-note{font-size:.9rem;line-height:1.6}
+.m144 .m144-note{color:#30466a}
+@media(max-width:520px){.m144 .m144-models svg text{font-size:14px}.m144 th,.m144 td{padding:.36em;font-size:.875rem}}
