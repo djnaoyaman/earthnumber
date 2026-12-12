@@ -1,0 +1,22 @@
+.e154 fieldset{margin:1.15rem 0;padding:0;border:0;min-inline-size:0}
+.e154 fieldset[hidden]{display:none}
+.e154 legend{font-weight:750;margin-bottom:.5rem}
+.jf-picks{display:flex;flex-wrap:wrap;gap:.45rem}
+.e154 .jf-picks button{font:inherit;font-weight:720;border:1px solid #8297bf;border-radius:8px;min-height:44px;background:#fff;color:#0a1f5c;padding:.5em .8em;cursor:pointer}
+.e154 .jf-picks button[aria-pressed="true"]{background:#0033ad;color:#fff;border-color:#0033ad}
+.e154 .jf-picks button:focus-visible{outline:3px solid #0033ad;outline-offset:2px}
+.jf-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.35rem,2vw,1.3rem);text-align:center}
+.jf-pair figure{min-width:0;margin:0;padding:.7rem .35rem;border-radius:12px;background:#f2f6fc;border:1px solid #d7e2f1}
+.jf-pair .jf-name{font-weight:760;display:block;line-height:1.4}
+.jf-pair strong{font-weight:800;color:#0033ad;font-size:clamp(1.32rem,5.2vw,3.15rem);line-height:1.3;font-variant-numeric:tabular-nums}
+.jf-pair svg{display:block;width:min(100%,312px);margin:0 auto;height:auto}
+.jf-pair p{font-size:clamp(.75rem,2.8vw,.9rem);margin:0 auto;line-height:1.45}
+.jf-mark{margin:.85rem 0 .2rem;padding:.7rem .85rem;background:#eaf2ff;border-left:3px solid #0033ad;font-size:clamp(.95rem,3.7vw,1.25rem);font-weight:700}
+.jf-note{margin:.4rem 0;font-size:.92rem;line-height:1.6}
+.e154 .jf-data th,.e154 .jf-data td{padding:.45rem .32rem;font-size:clamp(.79rem,3.4vw,.95rem);overflow-wrap:anywhere}
+.e154 .jf-data td{font-variant-numeric:tabular-nums}
+.e154 [data-jupiter-shape] svg [hidden]{display:none}
+.jf-pole-art,.e154 [data-view="pole"] .jf-side-art{display:none}
+.e154 [data-view="pole"] .jf-pole-art{display:block}
+
+.jf-pair .jf-name{min-height:2.2rem}
