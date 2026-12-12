@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {venusState,phasePath,connectVenus} from '../venus-phases.mjs';
+const [a,b,c]=[10,44,135].map(venusState);
+assert.deepEqual([a.percent,b.percent,c.percent],['8.3','50.3','94.8']);
+assert.equal(a.d.toFixed(3),'0.314');assert.equal(c.d.toFixed(3),'1.595');
+assert.equal((a.radius/c.radius).toFixed(2),'5.08');
+assert.equal(venusState(0).lit,0);assert.equal(phasePath(venusState(0)),'');
+assert.equal(venusState(180).lit,1);assert.ok(phasePath(venusState(180)).startsWith('M0 '));
+assert.ok(a.lit<c.lit&&a.radius>c.radius);assert.equal(venusState(-5).angle,0);assert.equal(venusState(188).angle,180);
+for(let i=0;i<180;i++){
+ let low=venusState(i),high=venusState(i+1);assert.ok(high.d>low.d&&high.lit>low.lit&&high.radius<low.radius);
+}
+const fake=p=>({attrs:{},events:{},setAttribute(k,v){this.attrs[k]=v},addEventListener(k,f){this.events[k]=f},...p});
+const els=Object.fromEntries('controls angle percent ratio distance disk light point line announce alignment'.split(' ').map(k=>['#vp-'+k,fake()]));
+els['#vp-angle'].value='10';els['#vp-controls'].hidden=true;
+const btn=[10,44,135].map(n=>fake({dataset:{vpAngle:String(n)}}));
+connectVenus({querySelector:s=>els[s],querySelectorAll:()=>btn});
+assert.equal(els['#vp-controls'].hidden,false);assert.equal(els['#vp-ratio'].textContent,'5.08倍');
+btn[2].events.click();assert.equal(els['#vp-ratio'].textContent,'1.00倍');assert.equal(els['#vp-percent'].textContent,'94.8%');
+assert.equal(btn[2].attrs['aria-pressed'],'true');assert.match(els['#vp-announce'].textContent,/94\.8.*1\.00/);
+els['#vp-angle'].value='0';els['#vp-angle'].events.input();els['#vp-angle'].events.change();
+assert.equal(els['#vp-alignment'].hidden,false);assert.equal(els['#vp-light'].attrs.d,'');
+const f=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const html=f('venus-phases.html');
+assert.match(html,/id="vp-controls" hidden/);assert.match(html,/id="vp-percent">8\.3%/);assert.match(html,/id="vp-ratio">5\.08倍/);assert.match(html,/<caption>円軌道の模型/);
+const rows=JSON.parse(f('catalog-data.js').split('=',2)[1].replace(/;\s*$/,'')).exhibits;
+assert.equal(new Set(rows.map(x=>x.id)).size,rows.length);assert.equal(rows[152].href,'venus-phases.html');
+const l=f('exhibits.html');
+assert.equal((l.match(/class="catalog-row"/g)||[]).length,rows.length);
+assert.equal(JSON.parse(l.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1]).mainEntity.numberOfItems,rows.length);
+assert.match(l,new RegExp('data-level="all" type="button">すべて <span>'+rows.length));
+assert.match(l,new RegExp('data-level="basic" type="button">基本的知識 <span>'+rows.filter(x=>x.level==='basic').length));
+for(const m of l.matchAll(/<section class="catalog-genre"><h3>[^<]+<span>(\d+)展示<\/span><\/h3><ul>(.*?)<\/ul><\/section>/gs))assert.equal(Number(m[1]),(m[2].match(/class="catalog-row"/g)||[]).length);
+assert.match(l,/data-genre="space" data-level="basic" data-search="金星/);assert.match(f('index.html'),new RegExp('全'+rows.length+'展示'));
+assert.match(f('saturn-ring-plane.html'),/href="venus-phases.html">153/);assert.match(f('sitemap.xml'),/venus-phases.html<\/loc>/);
+console.log('PASS phase fractions, fixed scale, endpoint alerts, preset/slider event, static table and catalog');
