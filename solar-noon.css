@@ -1,0 +1,11 @@
+.e151 [hidden]{display:none!important}
+.e151-figure{margin:1.05em 0;padding:clamp(10px,2.5vw,24px);border:1px solid #bfd2e9;border-radius:16px;background:#f2f7ff;color:#263e63;min-width:0}
+.e151-readout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:12px;border-bottom:1px solid #c8d9ef;padding-bottom:.75em}
+.e151-readout p{margin:0;font-size:.88rem}.e151-readout strong,.e151-readout time{display:block;line-height:1.2;color:#0033ad}
+.e151-readout strong{font-size:clamp(1.05rem,4vw,1.55rem)}.e151-readout time{font-size:clamp(1.65rem,6vw,2.6rem);font-weight:850;font-variant-numeric:tabular-nums}
+.e151-chart{display:block;width:min(100%,520px);height:auto;margin:.65em auto .25em}
+.e151-chart text{fill:#284568;font-size:18px;font-family:inherit}.e151-chart .axis-note{font-size:16px;fill:#364d70}
+.e151-ranges label{display:block;margin-top:.8em;font-weight:750;color:#0a1f5c}.e151-ranges input,.e151-ranges .f-scale{display:block;max-width:36rem}.e151-ranges .f-scale{display:flex}
+.e151 .e148-controls{margin-top:.85em}.e151-figure figcaption{color:#31486b;font-size:.9rem}.e151 table th,.e151 table td{overflow-wrap:anywhere}
+.e151 .e151-source li{overflow-wrap:anywhere}
+@media(max-width:405px){.e151 .e148-controls{gap:.35em}.e151 .e148-controls button{min-height:44px;padding:.35em .65em;font-size:.86rem}.e151-readout{gap:7px}}

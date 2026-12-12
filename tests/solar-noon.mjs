@@ -1,0 +1,36 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {solarNoon,wireSolarNoon} from '../solar-noon.mjs';
+for(const [degree,goal,shift,x] of [[128,'12:28',28,42],[130,'12:20',20,90],[135,'12:00',0,210],[137,'11:52',-8,258],[140,'11:40',-20,330],[142,'11:32',-28,378]]){
+ const n=solarNoon(degree);
+ assert.deepEqual([n.time,n.shift,n.x],[goal,shift,x]);
+}
+assert.equal(solarNoon(162).degree,142);assert.equal(solarNoon(111).degree,128);assert.equal(solarNoon(NaN).degree,135);
+for(let d=128;d<=141;d++)assert.equal(solarNoon(d+1).minutes,solarNoon(d).minutes-4);
+const fake=(props={})=>({attr:{},events:{},setAttribute(k,v){this.attr[k]=v},addEventListener(k,v){this.events[k]=v},...props});
+const els=Object.fromEntries('controls east degree time difference marker announce'.split(' ').map(k=>['#sn-'+k,fake()]));
+els['#sn-east'].value='135';els['#sn-controls'].hidden=true;
+const btns=[130,135,137,140].map(east=>fake({dataset:{east:String(east)}}));
+wireSolarNoon({querySelector:x=>els[x],querySelectorAll:()=>btns});
+assert.equal(els['#sn-controls'].hidden,false);
+btns[3].events.click();assert.match(els['#sn-announce'].textContent,/11:40.*20分早い/);
+assert.equal(btns[3].attr['aria-pressed'],'true');assert.equal(els['#sn-time'].attr.datetime,'11:40');
+els['#sn-east'].value='139';els['#sn-east'].events.input();els['#sn-east'].events.change();
+assert.match(els['#sn-announce'].textContent,/11:44.*16分早い/);
+assert.equal(els['#sn-east'].attr['aria-valuetext'],'東経139度');
+const file=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const h=file('solar-noon.html');
+assert.match(h,/id="sn-controls" hidden/);assert.match(h,/id="sn-time" datetime="12:00">12:00/);
+for(const tok of ['11:35','12:23','12:02','11:53','11:52','12:20','11:40','page2.html','s1312.html','s4812.html','s2912.html','solar-noon-151-share.png'])assert.ok(h.includes(tok),tok);
+const j=JSON.parse(file('catalog-data.js').split('=',2)[1].replace(/;\s*$/,'')).exhibits;
+assert.equal(j.length,151);assert.equal(j.filter(x=>x.level==='basic').length,59);
+assert.equal(new Set(j.map(e=>e.id)).size,151);assert.equal(j[150].href,'solar-noon.html');
+const l=file('exhibits.html');
+assert.equal((l.match(/class="catalog-row"/g)||[]).length,151);
+assert.equal(JSON.parse(l.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1]).mainEntity.numberOfItems,151);
+assert.match(l,/catalog-total">151<span>EXHIBITS<br\/>基本59 ／ 発展92/);
+assert.match(l,/heading-basic">基本的知識<\/h2><\/div><b data-level-count="">59展示/);
+for(const m of l.matchAll(/<section class="catalog-genre"><h3>[^<]+<span>(\d+)展示<\/span><\/h3><ul>(.*?)<\/ul><\/section>/gs))assert.equal(Number(m[1]),(m[2].match(/class="catalog-row"/g)||[]).length);
+assert.match(file('index.html'),/全151展示/);assert.match(file('index.html'),/catalog-data\.js\?v=151-solar-noon/);
+assert.match(file('polaris-latitude.html'),/href="solar-noon.html">151/);assert.match(file('sitemap.xml'),/solar-noon.html<\/loc>/);
+console.log('PASS time and markers, east/west signs, native input events, Tokyo/Naha and Kobe source dates, no-JS table and 151 site entries');
