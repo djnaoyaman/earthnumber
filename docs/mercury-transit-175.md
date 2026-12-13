@@ -1,0 +1,5 @@
+# 175 | 水星の太陽面通過
+- [NASA SVS #4763](https://svs.gsfc.nasa.gov/4763/): SDO/HMI 2019-11-11 12:35:22–18:08:55 UTC. Source HMI_1024p30.mp4 sampled at 2, 7, 11 s, which are playback offsets not UT labels; no spatial crop or recoloring. Coordinates verified in all 3 frames. Website adds blue indicator and credits NASA's Scientific Visualization Studio. Educational use, not endorsement.
+- [NASA](https://eclipse.gsfc.nasa.gov/transit/transit.html): inclination about 7°; inferior conjunction must occur near a node. Illustration not to scale, no claim it needs perfect alignment with solar center.
+- [NASA catalog](https://eclipse.gsfc.nasa.gov/transit/catalog/MercuryCatalog.html): 2019 Nov 11 12:35–18:04 UT, greatest 15:20; 2032 Nov 13 06:41–11:07 UT. Ground visibility differs.
+- [NAOJ](https://www.nao.ac.jp/astro/basic/transit.html): 2019 has no Japan visibility, and date is Nov 12 in JST at closest approach; Nov 13 in 2032 is visible in part of the course. Use official regional visibility details, not a nationwide exact range.
