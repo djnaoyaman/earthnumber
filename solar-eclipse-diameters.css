@@ -1,0 +1,9 @@
+.e176 .ec-switch{border:0;min-width:0;padding:0;margin:1rem 0}.e176 .ec-switch legend{font-weight:700;margin-bottom:.5rem}
+.e176 .ec-switch input{position:absolute;clip-path:inset(50%);height:1px;width:1px}
+.e176 .ec-switch label{display:inline-block;margin:0 .3rem .5rem 0;padding:.42rem .65rem;border:1px solid #45638b;border-radius:7px;color:#142849;font-weight:700;cursor:pointer}
+.e176 .ec-switch input:checked+label{background:#0033ad;border-color:#0033ad;color:white}
+.e176 .ec-switch input:focus-visible+label{outline:3px solid #0033ad;outline-offset:2px}
+.e176 .ec-panels figure{display:none;margin:0 auto;max-width:640px}
+.e176 #ec-ring:checked~.ec-panels .ec-ring,.e176 #ec-total:checked~.ec-panels .ec-total{display:block}
+.e176 .ec-panels svg{display:block;width:100%;height:auto}
+.e176 .ec-panels figcaption{margin:.7rem 0 0}.e176 .ec-note{font-size:.92em;color:#304b70}
