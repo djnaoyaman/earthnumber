@@ -1,0 +1,19 @@
+.e181 .eu-section{padding:clamp(1rem,3.6vw,2.2rem)}
+.e181 .eu-section h2{font-size:clamp(1.38rem,4.3vw,2.16rem);line-height:1.35;color:#0a1f5c;margin:.25rem 0 .8rem}
+.eu-field{border:0;margin:0;padding:0;min-inline-size:0}
+.eu-sr,.eu-field>input{position:absolute;inline-size:1px;block-size:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.eu-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;margin:.64rem 0 .95rem}
+.eu-options label{display:grid;place-items:center;min-height:2.85rem;padding:.35rem .2rem;text-align:center;border:1px solid #8fa9da;border-radius:10px;color:#0033ad;background:#fff;font-weight:750;cursor:pointer;font-size:clamp(.84rem,3.8vw,1rem)}
+#eu-60:checked~.eu-options label[for="eu-60"],#eu-100:checked~.eu-options label[for="eu-100"],#eu-150:checked~.eu-options label[for="eu-150"]{background:#0033ad;color:white;border-color:#0033ad}
+#eu-60:focus-visible~.eu-options label[for="eu-60"],#eu-100:focus-visible~.eu-options label[for="eu-100"],#eu-150:focus-visible~.eu-options label[for="eu-150"]{outline:3px solid #007486;outline-offset:3px}
+.eu-field figure{display:none;margin:0;border-radius:14px;background:linear-gradient(143deg,#fff,#eaf1fe);border:1px solid #c3d0ea;overflow:hidden;grid-template-columns:minmax(0,1fr) minmax(10.5rem,.54fr);align-items:center}
+#eu-60:checked~#eu-panel-60,#eu-100:checked~#eu-panel-100,#eu-150:checked~#eu-panel-150{display:grid}
+.eu-field svg{display:block;inline-size:100%;max-block-size:340px}
+.eu-readout{padding:1rem;display:grid;gap:.14rem;color:#0a1f5c}
+.eu-readout span{font-weight:780;color:#304e76}
+.eu-readout strong{color:#0033ad;font-size:clamp(2.8rem,8vw,4.4rem);line-height:1.03;letter-spacing:-.04em}
+.eu-readout strong small{font-size:.33em;letter-spacing:0;margin-left:.18rem}
+.eu-readout p{margin:.35rem 0 0;font-size:.92rem}
+.eu-field figcaption{grid-column:1/-1;padding:.58rem .9rem;border-top:1px solid #c3d0ea;color:#344c78;background:#f8faff;font-size:.86rem;line-height:1.55}
+.eu-section li+li{margin-top:.32rem}.eu-section a{overflow-wrap:anywhere}
+@media(max-width:650px){.eu-field figure{grid-template-columns:1fr}.eu-readout{padding:.28rem .88rem .8rem}.eu-readout strong{font-size:2.96rem}.eu-field svg{max-block-size:270px}}
