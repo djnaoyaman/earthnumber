@@ -1,0 +1,13 @@
+.jz-picks{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.3rem 0}
+.jz-picks[hidden],.jz-stage[hidden]{display:none}
+.jz-picks button{font:inherit;font-weight:730;line-height:1.2;min-height:44px;margin:0;padding:.65rem .9rem;border:1px solid #a4b6d4;background:#fff;color:#133469;border-radius:8px;cursor:pointer}
+.jz-picks button[aria-pressed="true"]{background:#0033ad;color:#fff;border-color:#0033ad}
+.jz-picks button:focus-visible{outline:3px solid #0033ad;outline-offset:3px}
+.jz-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);align-items:center;gap:clamp(13px,3vw,32px);margin:1rem 0;padding:clamp(.9rem,3vw,1.6rem);border:1px solid #d9e3f4;border-radius:.65rem;background:#f5f8fe}
+.jz-stage h3{margin:.3rem 0 .6rem;line-height:1.45}
+.jz-stage p{margin:0}
+.jz-stage figure{margin:0;min-width:0}
+.jz-stage svg{display:block;width:100%;height:auto;max-height:310px}
+.jz-stage figcaption{font-size:.88rem;line-height:1.55;color:#354561;margin-top:.55rem}
+.jz-tag{color:#0033ad;font-size:.87rem;font-weight:800;letter-spacing:.04em}
+@media(max-width:680px){.jz-stage{grid-template-columns:minmax(0,1fr)}}
