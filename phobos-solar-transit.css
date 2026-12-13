@@ -1,0 +1,15 @@
+.ph-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:center;gap:clamp(14px,4vw,38px);margin:1.2rem 0;padding:clamp(.8rem,3vw,1.7rem);border-radius:.65rem;border:1px solid #dae4f5;background:#f3f6fc}
+.ph-stage figure{margin:0;min-width:0}
+.ph-stage svg{display:block;width:100%;height:auto;max-height:330px}
+.ph-stage figcaption{font-size:.88rem;line-height:1.55;color:#354561;margin-top:.55rem}
+.ph-kicker{font-size:.93rem;font-weight:800;color:#0033ad}
+.ph-big{margin:.1em 0 .4em;color:#0033ad;font-size:1.35rem;line-height:1.05;font-weight:750}
+.ph-big strong{font-size:clamp(4.2rem,12vw,7rem);font-variant-numeric:tabular-nums;letter-spacing:-.06em}
+.ph-controls[hidden]{display:none}
+.ph-controls label,.ph-scale{display:flex;justify-content:space-between;gap:8px;color:#103471}
+.ph-controls label{font-weight:800}
+.ph-controls output{font-variant-numeric:tabular-nums}
+.ph-controls input{display:block;width:100%;box-sizing:border-box;min-height:44px;accent-color:#0033ad;margin:0}
+.ph-controls input:focus-visible{outline:3px solid #0033ad;outline-offset:3px}
+.ph-scale{font-size:.85rem}
+@media(max-width:640px){.ph-stage{grid-template-columns:minmax(0,1fr)}.ph-stage svg{max-height:250px}}
