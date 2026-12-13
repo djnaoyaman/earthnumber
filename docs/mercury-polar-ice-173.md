@@ -1,0 +1,5 @@
+# 173 | 水星の極の氷
+- Mercury 0.034° and Earth 23.44° axial obliquity measured from orbital normal: [NASA NSSDC](https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html); [Margot et al. 2012](https://doi.org/10.1029/2012JE004161) Mercury 2.04 ± 0.08 arcmin, 2.04/60=0.034°.
+- Diagrams are original qualitative cross sections, not real solar inclinations, shadow map or a thermal/visibility model. High-angle mode contrasts the same imagined topography.
+- NASA [radar / MESSENGER shadow](https://svs.gsfc.nasa.gov/30341/); [neutron count, hydrogen](https://pubmed.ncbi.nlm.nih.gov/23196909/); [APL evidence/convergence](https://www.jhuapl.edu/news/news-releases/121129-messenger-finds-new-evidence-water-ice-mercurys-poles); [2014 optical with weak indirect light](https://www.jhuapl.edu/news/news-releases/141015-messenger-provides-first-optical-images-ice-near-mercurys-north-pole).
+- No claim that every dark crater contains ice. Shade can receive weak indirect light. Previous #172 176-day solar day is a separate phenomenon; #162 Mars has seasonal frost and annual cycles.
