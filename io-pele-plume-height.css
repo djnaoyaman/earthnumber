@@ -1,0 +1,19 @@
+.e180 .ip-experiment,.e180 .ip-notes{padding:clamp(1rem,3.6vw,2.2rem)}
+.e180 .ip-experiment h2,.e180 .ip-notes h2{font-size:clamp(1.38rem,4.3vw,2.16rem);line-height:1.35;color:#0a1f5c;margin:.25rem 0 .8rem}
+.ip-field{border:0;margin:0;padding:0;min-inline-size:0}
+.ip-sr,.ip-field>input{position:absolute;inline-size:1px;block-size:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.ip-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:.64rem 0 .95rem}
+.ip-tabs label{display:grid;place-items:center;min-height:2.85rem;padding:.35rem .2rem;text-align:center;border:1px solid #8fa9da;border-radius:10px;color:#0033ad;background:#fff;font-weight:750;cursor:pointer;font-size:clamp(.84rem,3.8vw,1rem)}
+#ip-all:checked~.ip-tabs label[for="ip-all"],#ip-near:checked~.ip-tabs label[for="ip-near"]{background:#0033ad;color:white;border-color:#0033ad}
+#ip-all:focus-visible~.ip-tabs label[for="ip-all"],#ip-near:focus-visible~.ip-tabs label[for="ip-near"]{outline:3px solid #7d4f1d;outline-offset:3px}
+.ip-field figure{display:none;margin:0;border-radius:14px;background:linear-gradient(143deg,#fff,#eaf1fe);border:1px solid #c3d0ea;overflow:hidden;grid-template-columns:minmax(0,1fr) minmax(10.5rem,.54fr);align-items:center}
+#ip-all:checked~.ip-full,#ip-near:checked~.ip-zoom{display:grid}
+.ip-field svg{display:block;inline-size:100%;max-block-size:340px}
+.ip-readout{padding:1rem;display:grid;gap:.14rem;color:#0a1f5c}
+.ip-readout span{font-weight:780;color:#6b3d1b}
+.ip-readout strong{color:#0033ad;font-size:clamp(2.8rem,8vw,4.4rem);line-height:1.03;letter-spacing:-.04em}
+.ip-readout strong small{font-size:.33em;letter-spacing:0;margin-left:.18rem}
+.ip-readout p{margin:.35rem 0 0;font-size:.92rem}
+.ip-field figcaption{grid-column:1/-1;padding:.58rem .9rem;border-top:1px solid #c3d0ea;color:#344c78;background:#f8faff;font-size:.86rem;line-height:1.55}
+.ip-notes li+li{margin-top:.32rem}.ip-notes a{overflow-wrap:anywhere}
+@media(max-width:650px){.ip-field figure{grid-template-columns:1fr}.ip-readout{padding:.28rem .88rem .8rem}.ip-readout strong{font-size:2.96rem}.ip-field svg{max-block-size:290px}}
