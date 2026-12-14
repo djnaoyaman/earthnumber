@@ -1,0 +1,15 @@
+.e200-view{margin:1.3rem 0 0;padding:1rem;min-inline-size:0;border:1px solid #b7c6e4;border-radius:1rem;background:#f6f8fd}
+.e200-view legend{padding:0 .5rem;font-weight:750;color:#183773}.e200-radio{position:absolute;opacity:0;width:1px;height:1px}
+.e200-tabs{display:flex;gap:.65rem;margin:0 auto 1rem;max-width:36rem}.e200-tabs label{flex:1;text-align:center;background:#fff;border:1px solid #9cb2da;border-radius:.6rem;padding:.62rem .35rem;font-weight:750;color:#123473;cursor:pointer}
+#e200-image:checked~.e200-tabs label[for=e200-image],#e200-scale:checked~.e200-tabs label[for=e200-scale]{background:#0033ad;color:#fff;border-color:#0033ad}
+#e200-image:focus-visible~.e200-tabs label[for=e200-image],#e200-scale:focus-visible~.e200-tabs label[for=e200-scale]{outline:.18rem solid #405dd1;outline-offset:.2rem}
+.e200-plate{display:none;margin:0 auto;max-width:35rem}.e200-plate img{display:block;width:100%;height:auto;border-radius:.8rem;background:#080d16}
+#e200-image:checked~.e200-panels .e200-image,#e200-scale:checked~.e200-panels .e200-scale{display:block}
+.e200-plate figcaption{min-height:3em;padding:.7rem .1rem;line-height:1.65;color:#183773}.e200-plate figcaption b{margin-right:.55rem}
+.e200-plate img{max-width:100%;height:auto;max-height:38rem;object-fit:contain}.e200-note{color:#3e527a;font-size:.93rem;line-height:1.75}
+.e200-ruler{border-radius:1rem;padding:clamp(.8rem,3vw,1.5rem);margin:1rem 0 1.3rem;background:#091b45;color:#fff;display:grid;gap:1rem}
+.e200-ruler>div{display:grid;grid-template-columns:1fr auto;gap:.45rem .6rem;align-items:baseline}.e200-ruler span{color:#d5e4ff;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.e200-ruler i{height:.72rem;grid-column:1/-1;border-radius:1rem;background:#79aaff}.e200-ruler>div+div i{width:7.67%;background:#67d4ff}.e200-sources{overflow-wrap:anywhere}.e200 .f-next{flex-wrap:wrap}
+@media(max-width:410px){.e200-view{padding:.7rem}.e200-plate figcaption{font-size:.88rem}.e200-ruler{font-size:.88rem}}
+.e200-view .e200-diagram{display:block;width:100%;height:auto;border-radius:.8rem;background:#0a1940}
+.e200-view .e200-plate img{max-height:none}.e200-ruler>div+div i{min-width:1px}
