@@ -1,0 +1,25 @@
+ .e191 h1{font-size:clamp(1.75rem,5.6vw,4rem)}.e191-title-piece{display:inline-block;white-space:nowrap}.e191-field{min-width:0;border:0;padding:0;margin:1rem 0}.e191-field legend{font-weight:700}.e191-field input{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.e191-controls{display:flex;flex-wrap:wrap;gap:.45rem;margin:.65rem 0}.e191-controls label{display:grid;place-items:center;min-height:44px;border:1px solid #899cc1;border-radius:5px;padding:.38rem .68rem;font-size:.91rem;font-weight:700;color:#0033ad;background:#fff;cursor:pointer}
+.e191 .rd-hero h1{white-space:normal}
+#e191-m0:checked~.e191-controls label[for=e191-m0],#e191-m1:checked~.e191-controls label[for=e191-m1]{background:#0033ad;color:white;border-color:#0033ad}
+#e191-m0:focus-visible~.e191-controls label[for=e191-m0],#e191-m1:focus-visible~.e191-controls label[for=e191-m1]{outline:3px solid #0033ad;outline-offset:3px}
+.e191-timing{margin:1rem 0 0;padding:clamp(.85rem,4vw,1.65rem);background:#f4f7ff;border:1px solid #c6d6ee;border-radius:12px}
+.e191-timing svg{display:block;width:min(100%,660px);height:auto;margin:auto}
+.e191-timing svg text{font-family:inherit;font-size:20px;font-weight:700;fill:#344d73}
+.e191-timing svg text.e191-major{font-size:25px;fill:#0033ad}
+.e191-timing p.e191-readout{display:none;align-items:baseline;gap:.25rem 1rem;flex-wrap:wrap;margin:0;color:#263f68}
+.e191-readout strong{line-height:1.1;font-size:clamp(2.4rem,7vw,4rem);color:#0033ad;letter-spacing:-.055em;}
+.e191-readout small{font-size:.5em;letter-spacing:normal;margin-left:.08em}
+.e191-readout span{max-width:100%}
+#e191-m0:checked~.e191-timing .e191-start,#e191-m1:checked~.e191-timing .e191-end{display:flex}
+#e191-m0:checked~.e191-timing .e191-loss{opacity:.42}
+#e191-m1:checked~.e191-timing .e191-loss{fill:#386ac8}
+.e191-note{font-size:.88rem;color:#425c7b}
+.e191-original{margin:1.2rem 0}
+.e191-original a{overflow-wrap:anywhere}
+.e191-original img{width:100%;height:auto;display:block;border:1px solid #c6d6ee;border-radius:8px;box-sizing:border-box}
+.e191-original figcaption{font-size:.88rem;color:#425c7b;line-height:1.6;margin:.6rem 0}
+@media(max-width:540px){
+  .e191-timing svg text{font-size:32px}
+  .e191-timing svg text.e191-major{font-size:34px}
+  .e191-timing .tick-10,.e191-timing .tick-30,.e191-timing .tick-50{display:none}
+}
