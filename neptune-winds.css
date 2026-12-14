@@ -1,0 +1,19 @@
+ .e189 h1{font-size:clamp(1.75rem,5.6vw,4rem)}.e189-title-piece{display:inline-block;white-space:nowrap}.e189-field{min-width:0;border:0;padding:0;margin:1rem 0}.e189-field legend{font-weight:700}.e189-field input{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.e189-controls{display:flex;flex-wrap:wrap;gap:.45rem;margin:.65rem 0}.e189-controls label{display:grid;place-items:center;min-height:44px;border:1px solid #899cc1;border-radius:5px;padding:.38rem .68rem;font-size:.91rem;font-weight:700;color:#0033ad;background:#fff;cursor:pointer}
+.e189 .rd-hero h1{white-space:normal}
+.e189 .e189-panel{display:none}
+#e189-m0:checked~.e189-panels #p189-0,#e189-m1:checked~.e189-panels #p189-1,#e189-m2:checked~.e189-panels #p189-2{display:block}
+#e189-m0:checked~.e189-controls label[for=e189-m0],#e189-m1:checked~.e189-controls label[for=e189-m1],#e189-m2:checked~.e189-controls label[for=e189-m2]{background:#0033ad;color:white;border-color:#0033ad}
+#e189-m0:focus-visible~.e189-controls label[for=e189-m0],#e189-m1:focus-visible~.e189-controls label[for=e189-m1],#e189-m2:focus-visible~.e189-controls label[for=e189-m2]{outline:3px solid #0033ad;outline-offset:3px}
+.e189 .e189-panel{background:#f4f7ff;border:1px solid #cfdbef;border-radius:12px;padding:clamp(12px,4vw,25px);margin-top:.85rem}
+.e189 .e189-period{font-size:1rem;color:#153056;font-weight:700;margin:0 0 1rem}
+.e189 .e189-period span{font-size:.76rem;font-weight:400;margin-inline-start:.8em;display:inline-block;color:#435d82}
+.e189 .e189-value{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.15rem .7rem}
+.e189 .e189-value p{font-size:.93rem;line-height:1.45;margin:0;color:#254063}
+.e189 .e189-value strong{font-size:clamp(1.1rem,4vw,1.42rem);color:#0033ad;white-space:nowrap}
+.e189 .e189-track{height:9px;border-radius:3px;background:#dbe5f3;margin:.25rem 0 1.05rem}
+.e189 .e189-track span{width:var(--w);display:block;height:100%;border-radius:3px;background:#0033ad}
+.e189 .e189-tracked span{background:#526e96}
+.e189 .e189-ticks{display:flex;list-style:none;justify-content:space-between;padding:0;border-top:1px solid #a5b9d7;margin:.3rem 0 0;font-variant-numeric:tabular-nums;color:#34506f;font-size:.82rem}
+.e189 .e189-ticks li{margin:0}
+.e189 .e189-scale-note{font-size:.8rem;color:#435d82}
+.e189 .e189-observation{display:block;max-width:min(100%,585px);height:auto;border-radius:8px;margin-inline:auto}
