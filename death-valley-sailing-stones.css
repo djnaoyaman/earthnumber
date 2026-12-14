@@ -1,0 +1,15 @@
+.e193 h1{font-size:clamp(1.9rem,5.5vw,4rem)}.e193-field{padding:0;margin:1rem 0;min-width:0;border:0}.e193-field legend{font-weight:700}
+.e193-field input{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.e193-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;margin:.7rem 0}
+.e193-controls label{display:grid;place-items:center;min-height:44px;border:1px solid #899cc1;border-radius:5px;padding:.32rem;font-size:.91rem;font-weight:700;color:#0033ad;background:#fff;cursor:pointer;text-align:center;font-variant-numeric:tabular-nums}
+#e193-m0:checked~.e193-controls [for=e193-m0],#e193-m1:checked~.e193-controls [for=e193-m1],#e193-m2:checked~.e193-controls [for=e193-m2],#e193-m3:checked~.e193-controls [for=e193-m3]{background:#0033ad;color:#fff}
+#e193-m0:focus-visible~.e193-controls [for=e193-m0],#e193-m1:focus-visible~.e193-controls [for=e193-m1],#e193-m2:focus-visible~.e193-controls [for=e193-m2],#e193-m3:focus-visible~.e193-controls [for=e193-m3]{outline:3px solid #0033ad;outline-offset:3px}
+.e193-shot{display:none;margin:1rem auto;max-width:580px}
+#e193-m0:checked~.e193-shot[data-frame="0"],#e193-m1:checked~.e193-shot[data-frame="1"],#e193-m2:checked~.e193-shot[data-frame="2"],#e193-m3:checked~.e193-shot[data-frame="3"]{display:block}
+.e193-shot img,.e193-trails img{display:block;width:100%;height:auto;border-radius:7px}.e193-trails{margin:1rem auto;max-width:615px}
+.e193 figcaption,.e193-credit{font-size:.88rem;color:#425c7b;line-height:1.65;margin:.65rem 0}
+.e193-seq,.e193-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr));gap:12px;margin:1.2rem 0}
+.e193-seq{list-style:none;padding:0}.e193-seq li,.e193-metrics div{background:#f4f7ff;border:1px solid #c6d6ee;border-radius:8px;padding:.8rem 1rem;min-width:0}
+.e193-seq strong,.e193-seq span{display:block}.e193-seq strong,.e193-metrics dt{font-weight:700;color:#243954}.e193-metrics dd{margin:.25rem 0;line-height:1.4}
+.e193-metrics strong{font-size:clamp(1.4rem,4.5vw,3rem);color:#0033ad;letter-spacing:-.04em}
+@media(max-width:450px){.e193-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
