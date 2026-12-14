@@ -1,0 +1,13 @@
+.e198-view{margin:1.3rem 0 0;padding:1rem;min-inline-size:0;border:1px solid #b7c6e4;border-radius:1rem;background:#f6f8fd}
+.e198-view legend{padding:0 .5rem;font-weight:750;color:#183773}.e198-radio{position:absolute;opacity:0;width:1px;height:1px}
+.e198-tabs{display:flex;gap:.65rem;margin:0 auto 1rem;max-width:36rem}.e198-tabs label{flex:1;text-align:center;background:#fff;border:1px solid #9cb2da;border-radius:.6rem;padding:.62rem .35rem;font-weight:750;color:#123473;cursor:pointer}
+#e198-may:checked~.e198-tabs label[for=e198-may],#e198-oct:checked~.e198-tabs label[for=e198-oct]{background:#0033ad;color:#fff;border-color:#0033ad}
+#e198-may:focus-visible~.e198-tabs label[for=e198-may],#e198-oct:focus-visible~.e198-tabs label[for=e198-oct]{outline:.18rem solid #405dd1;outline-offset:.2rem}
+.e198-plate{display:none;margin:0 auto;max-width:35rem}.e198-plate img{display:block;width:100%;height:auto;border-radius:.8rem;background:#080d16}
+#e198-may:checked~.e198-panels .e198-may,#e198-oct:checked~.e198-panels .e198-oct{display:block}
+.e198-plate figcaption{min-height:3em;padding:.7rem .1rem;line-height:1.65;color:#183773}.e198-plate figcaption b{margin-right:.55rem}
+.e198-note{color:#3e527a;font-size:.93rem;line-height:1.75}.e198-strip{display:grid;grid-template-columns:50fr 9fr 41fr;min-height:2.6rem;border:1px solid #7c96c8;border-radius:.45rem;overflow:hidden;margin:1.2rem 0 .75rem}
+.e198-strip i:nth-child(1),.e198-key li:nth-child(1) span{background:#0033ad}.e198-strip i:nth-child(2),.e198-key li:nth-child(2) span{background:repeating-linear-gradient(135deg,#6f9fff 0 6px,#c8daff 6px 12px)}.e198-strip i:nth-child(3),.e198-key li:nth-child(3) span{background:#eef2f6}
+.e198-key{display:flex;flex-wrap:wrap;gap:.45rem 1.15rem;color:#203458;list-style:none;padding:0!important}.e198-key span{display:inline-block;width:.85rem;height:.85rem;margin-right:.4rem;border:1px solid #708bb4;border-radius:.14rem}
+.e198-sources{overflow-wrap:anywhere}.e198 .f-next{flex-wrap:wrap}
+@media(max-width:410px){.e198-view{padding:.7rem}.e198-key{display:grid}.e198-plate figcaption{font-size:.88rem}}
