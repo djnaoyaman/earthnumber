@@ -15,7 +15,15 @@ const [earth, ...spheres] = circles;
 assert.deepEqual(earth, [12742,153]);
 assert.deepEqual(spheres.map(([km])=>km),[1385,272.8,56.2]);
 for (const [km,r] of spheres) assert.ok(Math.abs(r/earth[1]-km/earth[0]) < 1e-10);
-const cards = [...section.matchAll(/<button[^>]*data-water="(\d)" data-caption="([^"]+)" aria-pressed="([^"]+)"[\s\S]*?data-diameter>([\d,.]+) <small>km<\/small>[\s\S]*?data-volume>([\d,]+) <small>km<sup>3<\/sup><\/small>/g)];
+const cards = [...section.matchAll(/<button\b([^>]*)>([\s\S]*?)<\/button>/g)]
+ .filter(([,attrs])=>/\bdata-water="\d"/.test(attrs))
+ .map(([markup,attrs,body])=>{
+  const attribute=name=>{const match=attrs.match(new RegExp('\\b'+name+'="([^"]*)"'));assert.ok(match,'water card '+name);return match[1];};
+  const diameter=body.match(/\bdata-diameter\b[^>]*>([\d,.]+)\s*<small>km<\/small>/);
+  const volume=body.match(/\bdata-volume\b[^>]*>([\d,]+)\s*<small>km<sup>3<\/sup><\/small>/);
+  assert.ok(diameter&&volume,'water card diameter and volume');
+  return [markup,attribute('data-water'),attribute('data-caption'),attribute('aria-pressed'),diameter[1],volume[1]];
+ });
 assert.deepEqual(cards.map(([, , , ,d,v])=>[+d.replaceAll(',',''),+v.replaceAll(',','')]), [[1385,1386000000],[272.8,10633450],[56.2,93113]]);
 assert.deepEqual(cards.map(card => card[3]), ['true','false','false']);
 assert.match(cards[1][2], /氷河や氷床はふくみません/);

@@ -1,11 +1,16 @@
 {
-  "release": "2026-10-24-child-reading-review",
-  "exhibits": 52,
-  "basic": 34,
-  "advanced": 18,
+  "release": "2026-12-15-search-and-sharing",
+  "exhibits": 208,
+  "basic": 132,
+  "advanced": 76,
   "genres": 8,
   "reviewed": 34,
   "furigana": true,
   "brand": "2026-10-31-en08-l03-c",
-  "brandUpdated": "2026-10-31"
+  "brandUpdated": "2026-10-31",
+  "seo": {
+    "pages": 223,
+    "exhibitPages": 208,
+    "shareCards": 220
+  }
 }

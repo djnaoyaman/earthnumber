@@ -6,6 +6,7 @@
   const items=EARTH_CATALOG.exhibits;
   const single=ids.length===1;
   const number=n=>String(n).padStart(3,'0');
+  const pageOf=item=>item.page||item.href.split('#')[0];
   const style=window.ENArt.style+`
     :host{display:block;background:#fff;color:#0033ad;text-align:left;max-width:none}
     article{width:min(90%,1280px);margin:auto;min-height:clamp(540px,calc(100svh - 90px),1020px);display:grid;grid-template-rows:auto 1fr auto}
@@ -19,6 +20,8 @@
     .number{font:600 19px "Instrument Sans",Helvetica,Arial,sans-serif;letter-spacing:.04em;font-variant-numeric:tabular-nums}
     ruby{font-weight:600}rt{font-size:.55em}
     .label{display:inline-flex;align-items:center;gap:12px}
+    .send{min-width:4em}
+    .share-feedback{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
     .show svg{width:19px;height:19px;margin-right:9px}
     nav{border-top:1px solid var(--rule);padding:10px 0}
     .details{font-weight:600;font-size:15px}
@@ -48,6 +51,7 @@
       .act{padding:11px 18px;min-width:175px;font-size:16px}
     }
     @media(max-width:399px){nav,.details{font-size:12px}.line{font-size:12px}.label,.links{gap:6px}.number{font-size:14px}}
+    @media(max-width:560px){nav.has-experiment{justify-content:center}nav.has-experiment .links{width:100%;justify-content:space-between;gap:6px}}
     @media print{button,.show,nav{display:none}article{min-height:0}.picture{max-width:600px}}
   `;
   const roots=[];
@@ -60,14 +64,16 @@
     const level=item.level==='basic'?'<ruby>基本的知識<rt>きほんてきちしき</rt></ruby>':'<ruby>発展的知識<rt>はってんてきちしき</rt></ruby>';
     const path='exhibits.html?level='+item.level+'&amp;genre='+item.genre;
     const next=items[n];
+    const address=pageOf(item);
     const host=document.createElement('en-plate');
     const root=host.attachShadow({mode:'open'});
     host.dataset.number=n;
     root.innerHTML=`<style>${style}</style>
      <article aria-labelledby="q">
        <div class="line">
-         <div class="links"><span class="number">${number(n)}</span><a class="label" href="${path}">${level} <span>${EARTH_CATALOG.genres[item.genre]}</span></a></div>
-         <a class="show" href="exhibits.html?show=${n}" aria-label="展示${number(n)}を教室で映す"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 8V3H8M12 3H18V8M2 12V17H8M12 17H18V12" stroke="currentColor" fill="none" stroke-width="1.6"/></svg><span class="wide">教室で</span>映す</a>
+         <div class="links"><a class="number" href="${address}" aria-label="展示${number(n)}の専用ページ">${number(n)}</a><a class="label" href="${path}">${level} <span>${EARTH_CATALOG.genres[item.genre]}</span></a></div>
+         <div class="links"><button type="button" class="send" aria-label="展示${number(n)}のURLをコピー">共有</button><a class="show" href="exhibits.html?show=${n}" aria-label="展示${number(n)}を教室で映す"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 8V3H8M12 3H18V8M2 12V17H8M12 17H18V12" stroke="currentColor" fill="none" stroke-width="1.6"/></svg><span class="wide">教室で</span>映す</a></div>
+         <span class="share-feedback" role="status" aria-live="polite"></span>
        </div>
        <div class="main"><${tag} id="q"></${tag}><div class="picture"></div>
          <p role="status" aria-live="polite" class="note"></p>
@@ -76,11 +82,36 @@
        <nav aria-label="展示${number(n)}の移動">
          <button type="button" class="details" aria-expanded="false">もっと詳しく・出典 ↓</button>
          <div class="links"><a href="exhibits.html?page=${Math.ceil(n/12)}#results">展示一覧</a>
-         ${next?'<a class="forward" href="'+next.href+'">次の展示 '+number(n+1)+' →</a>':'<a href="index.html">地球の数字へ ↗</a>'}</div>
+         ${next?'<a class="forward" href="'+pageOf(next)+'">次の展示 '+number(n+1)+' →</a>':'<a href="index.html">地球の数字へ ↗</a>'}</div>
        </nav>
      </article>`;
     const find=q=>root.querySelector(q);
     find('#q').textContent=item.question;
+    const send=find('.send'),feedback=find('.share-feedback');
+    let shareReset;
+    send.onclick=async()=>{
+      const url=new URL(address,document.querySelector('link[rel="canonical"]')?.href||location.href).href;
+      try{
+        await navigator.clipboard.writeText(url);
+        send.textContent='コピー済';
+        feedback.textContent='展示'+number(n)+'のURLをコピーしました。';
+        clearTimeout(shareReset);
+        shareReset=setTimeout(()=>{send.textContent='共有';feedback.textContent='';},2300);
+      }catch{
+        window.prompt('この展示のURLをコピー',url);
+      }
+    };
+    // Dedicated entry pages keep the complete experiment at its established URL.
+    if(single && item.page && location.pathname===new URL(item.page,location.href).pathname){
+      const experiment=document.createElement('a');
+      const source=new URL(item.href,location.href);
+      source.searchParams.set('detail',String(n));
+      experiment.href=source.href;
+      experiment.className='experiment';
+      experiment.textContent='本編を動かす ↗';
+      find('nav .links').prepend(experiment);
+      find('nav').classList.add('has-experiment');
+    }
     const button=find('.act'),disclose=find('.details');
     let on=false;
     function paint(){

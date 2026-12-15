@@ -2,7 +2,7 @@
 
 Interactive Japanese science atlas. Buildless static HTML/CSS/JavaScript in the repository root.
 
-- 208 exhibits in 176 documents. The home page contains 31, `discoveries.html` contains three, and 174 standalone pages contain one each.
+- 208 exhibits, each with its own searchable and shareable HTML page. There are 223 indexable pages, including eight subject guides. The original 31 home-page experiments and three experiments in `discoveries.html` retain their fragment addresses.
 - Author page: `author.html`. Profile/portfolio text adapted from the existing gooooooooood expression author page source available in the workspace.
 - Brand assets: supplied MINERALion JPEG and THEMAROX PDF; whitespace cropped, artwork and aspect ratio preserved. Footer links to official sites.
 - First view and projection use #0033AD on white, #E9F2FF, #DCE0E0 and black. Detailed experiments retain material and phenomenon colors.
@@ -32,6 +32,33 @@ Published with GitHub Pages from `main` / repository root. Every push to `main` 
 ## Exhibit catalog
 
 The [index](https://djnaoyaman.github.io/earthnumber/exhibits.html) lists 208 questions in eight fields. The two reading levels (132 basic, 76 advanced) are editorial recommendations. Keep established numbers and URLs stable. `catalog-data.js` feeds the menu, question screens, and generated static listing. Run `node scripts/build-exhibits.cjs` after catalog edits, followed by `node scripts/build-exhibits.cjs --check`.
+
+## Search and sharing
+
+Every exhibition has a dedicated canonical URL, static descriptive metadata,
+an individual 1200×630 sharing image, and a breadcrumb leading to its subject
+guide. `catalog-data.js` retains the original experiment in `href`; `page`, when
+present, is its dedicated reading page. Existing fragments continue to work.
+
+After editing an exhibition or its search copy, regenerate and check in order:
+
+```sh
+node scripts/build-discovery.cjs
+node scripts/build-exhibits.cjs
+node scripts/build-seo.cjs
+node scripts/build-discovery.cjs --check
+node scripts/build-exhibits.cjs --check
+node scripts/build-seo.cjs --check
+node tests/seo.cjs
+```
+
+The build and checker use only Node.js built-ins. Rendering new sharing images
+also requires Playwright, Chromium, Japanese fonts, and sharp. The repository
+contains the ready-to-publish images; no production build is required. Dates in
+`data/seo-state.json` change only when the corresponding page's generated
+content or primary image changes. See [search and sharing maintenance](docs/seo.md).
+The `Search and sharing review` workflow checks these contracts on pushes to
+`main` and pull requests; GitHub Pages still publishes from the repository root.
 
 ## Classroom view
 

@@ -1,0 +1,23 @@
+name: Search and sharing review
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check generated pages and catalog
+        run: |
+          node scripts/build-discovery.cjs --check
+          node scripts/build-exhibits.cjs --check
+          node scripts/build-seo.cjs --check
+      - name: Check every canonical, card, breadcrumb and local target
+        run: node tests/seo.cjs

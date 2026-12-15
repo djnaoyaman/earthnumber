@@ -9,6 +9,7 @@ const htmlFile = path.join(root,'exhibits.html');
 const total = exhibits.length;
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const pad = n => String(n).padStart(3,'0');
+const pageOf = x => x.page || x.href.split('#')[0];
 const seen = new Set();
 for (const [i,x] of exhibits.entries()) {
   if(!levels[x.level] || !genres[x.genre] || i+1!==x.number || seen.has(x.id) || seen.has(x.href) || !x.question) throw Error('Invalid exhibit '+x.number);
@@ -17,26 +18,33 @@ for (const [i,x] of exhibits.entries()) {
   const [file,hash] = x.href.split('#');
   const target=read(file);
   if (hash && !target.includes('id="'+hash+'"') && !target.includes("id='"+hash+"'")) throw Error('Missing '+x.href);
+  if (!fs.existsSync(path.join(root,pageOf(x)))) throw Error('Missing exhibit page '+pageOf(x));
 }
 const rows = exhibits.map(x => {
   const keywords = [x.title,x.description,x.concepts,x.keywords,genres[x.genre],x.id].filter(Boolean).join(' ');
-  return `<li class="catalog-row" data-no="${x.number}" data-genre="${x.genre}" data-level="${x.level}" data-search="${esc(keywords)}"><a href="${esc(x.href)}"><span class="serial">${pad(x.number)}</span><span class="q">${esc(x.question)}</span><span class="kind">${levels[x.level].name.slice(0,2)}</span><span class="go" aria-hidden="true">↗</span></a><button type="button" class="present" aria-label="展示${pad(x.number)}の問いを映す" title="問いを映す" hidden><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V3H8M12 3H18V8M2 12V17H8M12 17H18V12" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button></li>`;
+  return `<li class="catalog-row" data-no="${x.number}" data-experiment="${esc(x.href)}" data-genre="${x.genre}" data-level="${x.level}" data-search="${esc(keywords)}"><a href="${esc(pageOf(x))}"><span class="serial">${pad(x.number)}</span><span class="q">${esc(x.question)}</span><span class="kind">${levels[x.level].name.slice(0,2)}</span><span class="go" aria-hidden="true">↗</span></a><button type="button" class="present" aria-label="展示${pad(x.number)}の問いを映す" title="問いを映す" hidden><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V3H8M12 3H18V8M2 12V17H8M12 17H18V12" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button></li>`;
 }).join('\n');
 const fields = Object.entries(genres).map(([g,name]) =>
   `<button data-genre="${g}" type="button" aria-pressed="false"><b>${name}</b><span>${exhibits.filter(x=>x.genre===g).length}</span></button>`).join('\n');
 const base='https://djnaoyaman.github.io/earthnumber/';
 const old = read('exhibits.html');
-const schema = JSON.parse(old.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
-const prev=new Map(schema.mainEntity.itemListElement.map(({item,...entry})=>[(item||entry).url,item||entry]));
-schema.mainEntity.numberOfItems=total;
-schema.mainEntity.itemListElement=exhibits.map(x=>{
-  const url=base+x.href;
-  const data=prev.get(url)||{};
-  const {position,...meta}=data;
-  return {'@type':'ListItem',position:x.number,item:{...meta,'@type':'LearningResource',name:x.question,url,educationalLevel:levels[x.level].range,about:genres[x.genre],description:meta.description||x.description}};
-});
+// SEO-marked heads belong to build-seo.cjs; this generator owns the visible index.
+const seoManaged=old.includes('<!-- SEO:START -->');
+let schema;
+if(!seoManaged){
+  schema=JSON.parse(old.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const collection=schema['@graph']?.find(node=>node['@type']==='CollectionPage')||schema;
+  const prev=new Map(collection.mainEntity.itemListElement.map(({item,...entry})=>[(item||entry).url,item||entry]));
+  collection.mainEntity.numberOfItems=total;
+  collection.mainEntity.itemListElement=exhibits.map(x=>{
+    const url=base+pageOf(x);
+    const data=prev.get(url)||prev.get(base+x.href)||{};
+    const {position,...meta}=data;
+    return {'@type':'ListItem',position:x.number,item:{...meta,'@type':'LearningResource',name:x.question,url,educationalLevel:levels[x.level].range,about:genres[x.genre],description:meta.description||x.description}};
+  });
+}
 const count=level=>exhibits.filter(x=>x.level===level).length;
-const next=old.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/,()=>'<script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>')
+const next=old.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/,match=>seoManaged?match:'<script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>')
   .replace(/<!-- rows -->[\s\S]*?<!-- end rows -->/,()=>'<!-- rows -->\n'+rows+'\n<!-- end rows -->')
   .replace(/<!-- fields -->[\s\S]*?<!-- end fields -->/,()=>'<!-- fields -->\n'+fields+'\n<!-- end fields -->')
   .replace(/(data-total>)\d+/g,(_,p)=>p+total)
@@ -45,11 +53,12 @@ const next=old.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/
 if ((next.match(/class="catalog-row"/g)||[]).length!==total) throw Error('Incomplete index');
 const home=read('index.html');
 const updated=home.replace(/\d+の展示一覧　基本的知識 \d+ ／ 発展的知識 \d+/,total+'の展示一覧　基本的知識 '+count('basic')+' ／ 発展的知識 '+count('advanced'))
-  .replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/,(_,raw)=>{
+  .replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/,(match,raw)=>{
+    if(home.includes('<!-- SEO:START -->'))return match;
     const data=JSON.parse(raw);
     const page=data['@graph'].find(node=>node['@type']==='CollectionPage');
-    const list=schema.mainEntity.itemListElement.map(({position,item})=>({
-      '@type':'ListItem',position,item:{'@type':'LearningResource',url:item.url,name:item.name,educationalLevel:item.educationalLevel}
+    const list=exhibits.map(x=>({
+      '@type':'ListItem',position:x.number,item:{'@type':'LearningResource',url:base+pageOf(x),name:x.question,educationalLevel:levels[x.level].range}
     }));
     page.mainEntity={'@type':'ItemList',numberOfItems:total,itemListElement:list};
     return '<script type="application/ld+json">'+JSON.stringify(data).replaceAll('<','\\u003c')+'</script>';

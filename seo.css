@@ -1,0 +1,23 @@
+/* Plain, crawlable navigation shared by every exhibit. */
+.seo-breadcrumb{width:min(90%,1280px);margin:0 auto;padding:13px 0;color:#0033ad;font:500 12px/1.7 Helvetica,Arial,"Yu Gothic","Noto Sans CJK JP",sans-serif;box-sizing:border-box}
+.seo-breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:3px 9px;padding:0;margin:0}
+.seo-breadcrumb li{display:inline;overflow-wrap:anywhere}
+.seo-breadcrumb li+li::before{content:"›";display:inline-block;margin-right:9px;color:#647695}
+.seo-breadcrumb a{color:inherit;text-decoration:none;padding:5px 0}
+.seo-breadcrumb a:hover{text-decoration:underline;text-underline-offset:4px}
+.seo-breadcrumb [aria-current]{color:#42516b}
+.seo-breadcrumb a:focus-visible,.seo-related a:focus-visible,.seo-fields a:focus-visible{outline:3px solid #0033ad;outline-offset:4px}
+.seo-related,.seo-fields{background:#fff;color:#0033ad;border-top:1px solid #dce0e0;margin:0;padding:clamp(26px,4vw,56px) 5%;font-family:Helvetica,Arial,"Yu Gothic","Noto Sans CJK JP",sans-serif}
+.seo-related>*,.seo-fields>*{max-width:1280px;margin-inline:auto}
+.seo-related h2,.seo-fields h2{font-size:clamp(20px,2.4vw,30px);font-weight:600;letter-spacing:0;line-height:1.6;margin-top:0;margin-bottom:20px;color:#0033ad}
+.seo-related ul,.seo-fields ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.seo-related li,.seo-fields li{padding:0;margin:0;min-width:0}
+.seo-related a,.seo-fields a{display:flex;flex-direction:column;gap:8px;align-items:flex-start;padding:18px 0;border-top:1px solid #dce0e0;color:#0033ad;text-decoration:none;line-height:1.7;min-height:44px;box-sizing:border-box}
+.seo-related a:hover strong,.seo-fields a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.seo-related span,.seo-fields span{font-size:12px;letter-spacing:.04em}
+.seo-related strong,.seo-fields strong{font-size:16px;font-weight:600;overflow-wrap:anywhere}
+.seo-related p{font-size:13px;line-height:1.8;color:#43536a}
+.seo-related p a{display:inline;padding:0;border:0}
+.seo-fields ul{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:740px){.seo-breadcrumb{width:92%;font-size:11px;padding:9px 0}.seo-related ul{grid-template-columns:1fr}.seo-fields ul{grid-template-columns:repeat(2,minmax(0,1fr))}.seo-related,.seo-fields{padding-inline:4%}}
+@media print{.seo-related,.seo-fields{display:none}.seo-breadcrumb{font-size:10px}}

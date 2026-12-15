@@ -1,143 +1,248 @@
 # Earth Number
 
-> 数字から、地球を感じる。自然科学の31テーマを可視化した日本語のインタラクティブ・アトラス。
+> 数字から、地球を感じる。208の展示を動かして比べる日本語の科学図鑑。
 
-## Primary pages
+## 主要なページ
 
-- [ホーム](https://djnaoyaman.github.io/earthnumber/): 31展示と出典・推定条件
-- [この図鑑について](https://djnaoyaman.github.io/earthnumber/author.html): 制作意図・編集方針と作者へのリンク
-- [全文テキスト](https://djnaoyaman.github.io/earthnumber/llms-full.txt): 展示内容と出典を読むためのテキスト
+- [展示一覧](https://djnaoyaman.github.io/earthnumber/exhibits.html) — 基本的知識132件・発展的知識76件。分類は編集上の学習目安。
+- [作者と作品](https://djnaoyaman.github.io/earthnumber/author.html)
+- [展示本文のテキスト](https://djnaoyaman.github.io/earthnumber/llms-full.txt)
 
-## Reading guidance
+## 数字を引用するときに
 
-- Counter values are estimated from elapsed time, not live observations.
-- Retain the source year, scope, units and uncertainty when citing numbers.
-- Distinguish bulk Earth from crust, elements from minerals, and total mass from recoverable reserves.
-- Numeric claims must be read together with their stated assumptions.
-- Educational comparisons are not health or supplement efficacy claims.
+- 対象年、単位、計算条件、推定幅を本文の出典と一緒に確認してください。
+- 動く値は表示された条件による計算であり、実況やライブ観測ではありません。
+- 地球全体と地殻、元素と鉱物、総質量と回収可能な資源量は区別します。
+- 同じサイトの案内を機械でも読めるようにした索引です。
 
-## Exhibits
+## [宇宙・天体](https://djnaoyaman.github.io/earthnumber/genre-space.html)
 
-- [地球と惑星の距離](https://djnaoyaman.github.io/earthnumber/#distance)
-- [静止していても、旅の途中。](https://djnaoyaman.github.io/earthnumber/#motion)
-- [薄い、薄い、生命の居場所。](https://djnaoyaman.github.io/earthnumber/#atmosphere)
-- [足元から、中心へ。](https://djnaoyaman.github.io/earthnumber/#inside)
-- [地球は、何でできている？](https://djnaoyaman.github.io/earthnumber/#elements)
-- [45.4億年を、たった1日に。](https://djnaoyaman.github.io/earthnumber/#time)
-- [青い星の、水の量。](https://djnaoyaman.github.io/earthnumber/#water)
-- [地球の呼吸を、数字で。](https://djnaoyaman.github.io/earthnumber/#cycles)
-- [光で旅すると。](https://djnaoyaman.github.io/earthnumber/#light)
-- [砂粒と、星の数。](https://djnaoyaman.github.io/earthnumber/#stars)
-- [太陽の1時間。人類の1年。](https://djnaoyaman.github.io/earthnumber/#solar)
-- [地球は、絶えず光っている。](https://djnaoyaman.github.io/earthnumber/#lightning)
-- [マグニチュードの、一段。](https://djnaoyaman.github.io/earthnumber/#quake)
-- [見えない空気の重さ。](https://djnaoyaman.github.io/earthnumber/#airmass)
-- [細胞の中にある、長い旅。](https://djnaoyaman.github.io/earthnumber/#dna)
-- [哺乳類の重さを、100に分ける。](https://djnaoyaman.github.io/earthnumber/#mammals)
-- [まだ、名前のない生命。](https://djnaoyaman.github.io/earthnumber/#species)
-- [人工物と、生きものの重さ。](https://djnaoyaman.github.io/earthnumber/#humanmass)
-- [プラスチックを、一本の紐に。](https://djnaoyaman.github.io/earthnumber/#plastic)
-- [空に浮かぶ、500トン。](https://djnaoyaman.github.io/earthnumber/#cloud)
-- [毎日、宇宙が少し届く。](https://djnaoyaman.github.io/earthnumber/#dust)
-- [長くなる、一日。](https://djnaoyaman.github.io/earthnumber/#rotation)
-- [まだ測りきれていない、海底。](https://djnaoyaman.github.io/earthnumber/#seafloor)
-- [海には金がある。ほんの、わずか。](https://djnaoyaman.github.io/earthnumber/#gold)
-- [地球を縫う、海底の山脈。](https://djnaoyaman.github.io/earthnumber/#ridge)
-- [爪のように伸びる、大陸の距離。](https://djnaoyaman.github.io/earthnumber/#plates)
-- [足元にある、もうひとつの熱。](https://djnaoyaman.github.io/earthnumber/#coreheat)
-- [森の地下で、つながる一個体。](https://djnaoyaman.github.io/earthnumber/#fungus)
-- [小さな足が、2京匹。](https://djnaoyaman.github.io/earthnumber/#ants)
-- [ひとりの体に、兆の隣人。](https://djnaoyaman.github.io/earthnumber/#bacteria)
-- [鉄を中心に、地球の材料を。](https://djnaoyaman.github.io/earthnumber/#minerals)
+- [001 地球から火星までの距離はなぜ変わる？公転と光の時間](https://djnaoyaman.github.io/earthnumber/earth-mars-distance.html) — 円軌道の模型で火星を太陽の反対側へ動かすと、地球との距離は約0.78億kmから約3.78億kmに。光が届くまでの時間も比べられます。
+- [002 地球の自転と公転の速さは？同じ4秒で進む距離](https://djnaoyaman.github.io/earthnumber/earth-motion-speed.html) — 座っている間にも地球は動いています。地軸、太陽、銀河の中心と、速さを測る基準を変えて、4秒間の移動距離を同じ目盛りで比べます。
+- [010 宇宙の星は何個ある？銀河の数から見積もる方法](https://djnaoyaman.github.io/earthnumber/observable-stars.html) — 銀河の数に、銀河一つあたりの星の数を掛けるとどうなるでしょう。観測できる宇宙の星の推定数を、点一つを星10²¹個分として図で見ていきます。
+- [021 宇宙のちりは1日にどれだけ地球の大気に入る？](https://djnaoyaman.github.io/earthnumber/cosmic-dust.html) — 宇宙から大気に入るちりを1日約100トンとして、時間とともに増える量を追います。地面に積もる量との違いにも注目してください。
+- [022 地球の自転は遅くなる？日食の記録と1日の長さ](https://djnaoyaman.github.io/earthnumber/day-length.html) — 紀元前720年から2015年までの長期傾向では、1日は100年あたり約1.8ミリ秒ずつ長くなりました。昔の日食などの記録から自転の変化をたどります。
+- [032 月は100年で地球からどれくらい遠ざかる？](https://djnaoyaman.github.io/earthnumber/lunar-recession.html) — 月に光を送り、往復にかかる時間を測ると地球からの距離が分かります。年平均約3.8cmのペースが続くと仮定し、100年分の変化を目盛りで追います。
+- [038 太陽の大きさは地球の何倍？直径と体積で比較](https://djnaoyaman.github.io/earthnumber/sun-earth-scale.html) — 太陽の直径は地球の約109.2倍、体積は約130万倍。二つの天体を同じ縮尺で描くと、太陽の横に置いた地球はどれくらい小さく見えるでしょう。
+- [039 月の大きさと重さは地球の何％？直径と質量の違い](https://djnaoyaman.github.io/earthnumber/moon-earth-scale.html) — 地球を100とすると、月の直径は約27.27、質量は約1.23。月と地球を並べ、比べるものを直径から質量に変えると割合がどう違うかを見ます。
+- [040 地球から月までの距離は？地球の直径で測ってみよう](https://djnaoyaman.github.io/earthnumber/moon-earth-distance.html) — 地球の中心から月の中心まで約384,400km。二つの天体とその間隔を同じ縮尺で描き、地球の直径が何個分入るかを円の目盛りで数えます。
+- [041 月の公転周期は何日？遠くの星を目印にした月の一周](https://djnaoyaman.github.io/earthnumber/moon-orbit-day.html) — 遠くの星を基準に、月が地球を一周する時間は平均約27日と7時間43分。24時間の時計を動かしながら、軌道上に1日ごとの月の位置を記します。
+- [042 月の公転と満ち欠けの周期はなぜずれる？恒星月と朔望月](https://djnaoyaman.github.io/earthnumber/moon-two-months.html) — 月が地球を一周しても、次の新月まではあと約2日5時間。遠くの星と太陽をそれぞれ目印にして、地球も公転することで生じる周期の差を図で追います。
+- [043 太陽と月がほぼ同じ大きさに見えるのはなぜ？](https://djnaoyaman.github.io/earthnumber/sun-moon-apparent-size.html) — 太陽の直径は月の約400倍、地球からの距離は約390倍です。地球との距離を変えて、見かけの大きさを表す二つの円がぴったり重なる条件を探します。
+- [044 夏と冬で昼の長さは何時間違う？東京の6月と12月](https://djnaoyaman.github.io/earthnumber/daylight.html) — 東京付近の昼の長さは6月に約14時間35分、12月に約9時間44分。24時間を一周とする円に昼の時間を描き、緯度や季節による違いを比べます。
+- [045 冬の日差しが弱いのはなぜ？太陽の高さと光の広がり](https://djnaoyaman.github.io/earthnumber/irradiance.html) — 正面から受けると1m²の光の束が、東京付近の正午には6月で約1.02m²、12月で約1.95m²に広がります。地面に光が当たる角度が手がかりです。
+- [046 地軸の向きは何年で一周する？地球の歳差運動](https://djnaoyaman.github.io/earthnumber/precession.html) — こまの首振りのように、地軸の向きが約26,000年で一周する歳差運動。地軸の先が描く輪を半周すると、もとの軸との角度は何度になるでしょう。
+- [051 地球の重力を振り切る脱出速度は？地表と高度700km](https://djnaoyaman.github.io/earthnumber/earth-escape.html) — 地球の重力だけを考えたとき、脱出速度は地表で秒速約11.2km、高度700kmで秒速約10.62km。速さや進む向きを変えて軌道の違いを見ます。
+- [055 地球と月の共通重心はどこ？質量と距離で動く点](https://djnaoyaman.github.io/earthnumber/earth-moon-barycenter.html) — 地球と月の中心が384,400km離れているとき、共通重心は地球の中心から月側へ約4,671km。月の質量や距離を変え、重心が地表を越える条件を探します。
+- [134 年周視差とは？ 半年間の星のずれから距離を測る仕組み](https://djnaoyaman.github.io/earthnumber/stellar-parallax.html) — 地球が太陽の反対側へ回ると、近い星は遠い星を背景に少しずれて見えます。星までの距離を変え、半年で生じる位置の差を拡大して比べます。
+- [140 月の満ち欠けの仕組みは？ 新月から満月までの見え方](https://djnaoyaman.github.io/earthnumber/moon-phases.html) — 月食のときを除けば、太陽に照らされるのは月全体のほぼ半分。月を動かし、新月、上弦、満月で、地球から見える明るい部分がどう変わるかを追います。
+- [142 流れ星の速さは秒速何キロ？ 3つの流星群を比較](https://djnaoyaman.github.io/earthnumber/meteor-shower-speed.html) — しし座流星群の粒は地球に対して秒速約71 kmで、ふたご座流星群の約2倍。NASAの資料をもとに、1秒、半秒、4分の1秒で進む距離を比べます。
+- [143 火星の気圧は地球の何％？ 季節による違いも見る](https://djnaoyaman.github.io/earthnumber/mars-surface-pressure.html) — 火星の平均半径にあたる高さでの気圧の代表値は6.36 hPa。地球の標準海面気圧の約0.63％です。円の面積で比べてから、火星の季節差を拡大します。
+- [144 月は自転しているのに、なぜ地球に同じ面を向ける？](https://djnaoyaman.github.io/earthnumber/moon-synchronous-rotation.html) — 月は約27.3日で地球を1周し、自分も1回転します。自転しないと仮定した月と並べて半周させ、月面の三角印がどちらを向くか追ってみましょう。
+- [145 なぜ満月のたびに月食が起きない？ 月の軌道と地球の影](https://djnaoyaman.github.io/earthnumber/lunar-eclipse-orbit.html) — 月の軌道の傾きは約5.1°。太陽と反対側に来た三つの満月を横から見ると、地球の影の中を通るときと、その上下を通り過ぎるときがあります。
+- [150 北極星の高さから今いる場所の緯度がわかるのはなぜ？](https://djnaoyaman.github.io/earthnumber/polaris-latitude.html) — 北緯35°で天の北極は地平線から35°。そのすぐ近くにある北極星が緯度の目印になる仕組みを、地球上の観察地点を動かして確かめます。
+- [151 太陽の南中時刻はなぜ正午とずれる？ 経度と影の長さ](https://djnaoyaman.github.io/earthnumber/solar-noon.html) — 季節によるずれを省いた模型では、東に経度が1°変わると南中が4分早まります。影が最も短くなる時刻を比べ、東京と那覇の実例を見ます。
+- [152 土星の輪が見えなくなるのはなぜ？ 真横から見た形](https://djnaoyaman.github.io/earthnumber/saturn-ring-plane.html) — 厚みのない円で土星の輪を表すと、30°から見た縦幅は横幅の半分。見る角度を少しずつ変え、輪が一本の線に重なるまでを追います。
+- [153 金星の満ち欠けで、近いほど大きく細く見えるのはなぜ？](https://djnaoyaman.github.io/earthnumber/venus-phases.html) — 大きな三日月のような近い金星と、小さくて丸い遠くの金星。円軌道の模型で金星を動かし、見かけの直径と明るく見える部分の割合を比べます。
+- [154 木星は地球よりどれだけ平たい？ 扁平率と赤道の直径](https://djnaoyaman.github.io/earthnumber/jupiter-flattening.html) — 木星の上下のつぶれ具合を表す扁平率は地球の約19倍。同じ縮尺で見たあと、二つの惑星の横幅をそろえ、真横や北極の上から見た形を比べます。
+- [155 火星の夕焼けはなぜ青い？ 地球と火星の夕空を比較](https://djnaoyaman.github.io/earthnumber/mars-sunset.html) — 火星のちりは青い光を前方に強く散らします。探査車キュリオシティが夕日を撮影した例をもとに、太陽のすぐそばと離れた空の色を見比べます。
+- [156 火星から見た太陽の大きさは、地球からの何％？](https://djnaoyaman.github.io/earthnumber/mars-sun-size.html) — 基準の距離で比べると、火星から見た太陽の直径は地球から見たときの約66％。火星が太陽に最も近いときと遠いときに切り替え、空での大きさを比べます。
+- [157 火星の1年は地球の何日分？ 公転周期を比べる](https://djnaoyaman.github.io/earthnumber/mars-year-length.html) — 火星が太陽を1周するのにかかる時間は地球の約687日分。地球と火星が同時に出発したら、地球が1周した日に火星はどこまで進んでいるでしょう。
+- [158 火星の四季は同じ長さ？ 春と秋の日数を比べる](https://djnaoyaman.github.io/earthnumber/mars-seasons.html) — 火星の北半球では春は約194ソル、秋は約142ソル。火星の1日を表すソルと地球の日数を切り替えて、北半球と南半球の季節の長さを比べます。
+- [159 火星の衛星フォボスとダイモス、公転周期はどれくらい違う？](https://djnaoyaman.github.io/earthnumber/mars-two-moons.html) — 火星を1周するのに、フォボスは約7時間39分、ダイモスは約30時間18分。二つの月を同時に動かし、遠くの星を基準にした動きと火星の地表からの見え方を比べます。
+- [162 火星の極冠は何でできている？ 水の氷とドライアイス](https://djnaoyaman.github.io/earthnumber/mars-polar-ice.html) — 夏の北極では水の氷が見え、同じ日に冬を迎えた南極では二酸化炭素が凍ってその上を覆います。火星の両極で季節とともに移り変わる氷の層を観察します。
+- [163 重力が小さい火星でジャンプすると、地球の何倍の高さに？](https://djnaoyaman.github.io/earthnumber/mars-jump.html) — 火星の重力は地球の約38％。同じ速さで真上に跳び出す模型では、体の重心が上がる高さは地球の約2.6倍です。空中にいる時間も比べられます。
+- [164 火星の音速は音の高さで変わる？ 高音と低音の到着時間](https://djnaoyaman.github.io/earthnumber/mars-sound-speed.html) — 火星で観測された音速を使って計算すると、60 m先では高い音が10ミリ秒早く届きます。音を出す場所からの距離を変え、到着時間の差を確かめます。
+- [165 火星の砂嵐はどこまで広がった？ 2018年の観測記録](https://djnaoyaman.github.io/earthnumber/mars-dust-storm.html) — 発見から13日後の2018年6月12日までに、砂嵐は火星の表面の約4分の1に広がりました。三つの観測日を切り替え、星を一周することと全面を覆うことの違いを見ます。
+- [166 火星の日食はどれほど短い？ 太陽を横切る衛星フォボス](https://djnaoyaman.github.io/earthnumber/phobos-solar-transit.html) — 2024年9月30日に火星で撮影した等速映像は32秒。つまみを動かしてジャガイモのような形の影を追い、太陽の光が残る理由を探ります。
+- [167 火星に湖があったとどうわかる？ ジェゼロ・クレーターの地層](https://djnaoyaman.github.io/earthnumber/jezero-ancient-lake.html) — 直径約45 kmのジェゼロ・クレーターに残る扇形の地形、傾いた地層、大きな礫。川が運んだ土砂がつくる三角州を手がかりに、古い湖の姿を読み解きます。
+- [168 火星ヘリ「インジェニュイティ」の初飛行は何秒？](https://djnaoyaman.github.io/earthnumber/ingenuity-first-flight.html) — 2021年4月19日、火星で小さなヘリが約3 mまで上昇し、離陸から39.1秒後に着地しました。探査車が撮った実写と三つの場面で初飛行をたどります。
+- [169 火星のつむじ風は高さ何キロ？ 映像と影から読み解く](https://djnaoyaman.github.io/earthnumber/mars-dust-devil.html) — 火星探査車の映像に写ったのは渦の下部約118 m。影を手がかりに推定した全高は約2 kmです。カメラに収まった部分と推定した全体を同じ目盛りに並べます。
+- [170 火星から地球と月はどう見える？ キュリオシティの夕空写真](https://djnaoyaman.github.io/earthnumber/earth-moon-from-mars.html) — 撮影時の火星から地球までの距離は約1億6,000万 km。2014年1月31日に火星の地表で撮った広角と望遠の写真を切り替え、夕空に浮かぶ二つの光を探します。
+- [171 火星から地球が消えた？ 衛星フォボスによる地球の掩蔽](https://djnaoyaman.github.io/earthnumber/earth-behind-phobos.html) — 2026年7月2日、火星の夕空で地球がフォボスの後ろに隠れました。最初と最後の撮影時刻の差は40秒。探査車がとらえた5コマで白い点を追います。
+- [172 水星の1日はなぜ1年より長い？ 自転・公転と太陽日の違い](https://djnaoyaman.github.io/earthnumber/mercury-solar-day.html) — 水星は地球の約88日で太陽を1周しますが、正午から次の正午までは約176日。5コマの図で、水星の同じ場所がいつ太陽のほうを向くかを追います。
+- [173 太陽に近い水星の極に、なぜ水の氷が残る？](https://djnaoyaman.github.io/earthnumber/mercury-polar-ice.html) — 水星の自転軸の傾きは約0.034°。極のクレーターの底には一年中日光が直接届かない場所があります。光の通り道と、探査機が氷を見分けた手がかりを見ます。
+- [174 水星に届く太陽光の強さは、近日点と遠日点で何倍違う？](https://djnaoyaman.github.io/earthnumber/mercury-sunlight.html) — 水星と太陽の距離は、最も近いとき約4,600万 km、遠いとき約6,982万 km。太陽に向けた同じ面積の板が受ける光は、近いときに約2.30倍になります。
+- [175 水星の太陽面通過はなぜ毎回起こらない？ 軌道の傾きと観測](https://djnaoyaman.github.io/earthnumber/mercury-transit.html) — 水星の軌道面は地球の軌道面に対して約7°傾いています。2019年の観測映像から3コマを比べ、水星が太陽の前を横切って見える条件を考えます。
+- [176 金環日食と皆既日食の違いは？ 太陽と月の見かけの直径](https://djnaoyaman.github.io/earthnumber/solar-eclipse-diameters.html) — 太陽の見かけの直径を100とすると、月は2023年の金環日食で95.20、2024年の皆既日食で105.66。太陽に月を重ね、光の輪が残る条件を探ります。
+- [177 昇ったばかりの月は本当に大きい？ 月の錯視を写真で検証](https://djnaoyaman.github.io/earthnumber/moon-illusion.html) — 地平線近くの月と空高く昇った月。NASAが公開した同じ晩、同じズームの写真で、月の横幅を比べます。月の錯視と大気の屈折の違いにも注目します。
+- [178 木星の衛星の軌道共鳴とは？ イオ・エウロパ・ガニメデの公転](https://djnaoyaman.github.io/earthnumber/jupiter-moon-resonance.html) — ガニメデが木星を1周する間に、エウロパは2周、イオは4周。円軌道の模型で時間を進め、三つの衛星がそろって同じ側に集まらない様子を観察します。
+- [179 木星の大赤斑の大きさは地球何個分？ 観測年ごとの変化](https://djnaoyaman.github.io/earthnumber/jupiter-great-red-spot.html) — 1979年に観測された巨大な渦の幅は約23,300 kmで、地球の直径の約1.83倍。1995年、2009年、2014年の観測値に切り替えて幅の変化を見ます。
+- [180 木星の衛星イオ、ペレ火山の噴煙は富士山の何倍の高さ？](https://djnaoyaman.github.io/earthnumber/io-pele-plume-height.html) — イオの地表から約300 kmまで上がった噴煙と、標高3,776 mの富士山。縦の縮尺をそろえると、噴煙は富士山の標高の約80倍。足元を拡大して山の姿も確かめます。
+- [181 木星の衛星エウロパ、氷の下の海は地球の海の何倍？](https://djnaoyaman.github.io/earthnumber/europa-ocean-volume.html) — エウロパをぐるりと囲む海の深さを100 kmと仮定すると、体積は地球の海の約2.09倍。深さを60 kmや150 kmに変え、水の量を球で比べます。
+- [182 エウロパの氷に走る筋の正体は？ 探査機ガリレオの写真](https://djnaoyaman.github.io/earthnumber/europa-ridged-plains.html) — 木星の衛星エウロパを写した横幅約285 kmと約20 kmの写真を見比べます。広い帯と細い筋をたどると、1本の幅が約1 kmの尾根が2本並ぶ場所があります。
+- [183 エウロパの氷から生まれる酸素の量をどう推定する？](https://djnaoyaman.github.io/earthnumber/europa-oxygen-production.html) — 木星探査機ジュノーが観測した水素イオンを手がかりに、衛星エウロパの表面で生まれる酸素の量を毎秒12±6 kgと見積もるまでの過程をたどります。
+- [184 土星の衛星タイタンのメタンの湖、深さをどう測る？](https://djnaoyaman.github.io/earthnumber/titan-methane-lakes.html) — タイタンにはメタンを主成分とする深さ100 mを超える湖があります。探査機カッシーニが受け取る液面と湖底からの電波の時間差を、断面図で比べます。
+- [185 土星の衛星エンケラドスの水蒸気はどこまで届く？](https://djnaoyaman.github.io/earthnumber/enceladus-water-plume.html) — 直径約504 kmのエンケラドス。ウェッブ宇宙望遠鏡は南極付近から噴き出す水蒸気を約1万 km先まで捉えました。衛星の直径と同じ縮尺で比べます。
+- [186 金星のスーパーローテーションとは？ 雲と地面の回転を比較](https://djnaoyaman.github.io/earthnumber/venus-cloud-superrotation.html) — 金星の雲の上端に近い大気が約4地球日で1周する間に、地面は約5.9°しか回りません。北側から見た模型で日数を変え、二つの目印を追います。
+- [187 土星の北極を囲む六角形のジェット気流は地球何個分？](https://djnaoyaman.github.io/earthnumber/saturn-polar-hexagon.html) — 土星の北極を巡る風の帯が描く六角形は、左右の角を結ぶと幅約3万 km。探査機カッシーニの画像で形をたどり、地球の赤道直径と同じ縮尺で比べます。
+- [188 天王星の極ではなぜ昼も夜も約42年ずつ続く？](https://djnaoyaman.github.io/earthnumber/uranus-seasons.html) — 自転軸の傾きは約98°、公転周期は地球の約84年。天王星が太陽を1周する間に極が光を浴びる時期を、軌道上の四つの位置とボイジャー2号の写真で見ます。
+- [189 海王星の風速は時速約2,000 km、1分で何キロ進む？](https://djnaoyaman.github.io/earthnumber/neptune-winds.html) — 海王星の速い風が時速2,000 kmのまま吹くと、雲は1分で約33 km先へ。探査機ボイジャー2号が雲を追って求めた速さと、同じ時間で進む距離を比べます。
+- [190 彗星の尾はどちらを向く？ イオンの尾とちりの尾の違い](https://djnaoyaman.github.io/earthnumber/comet-tail-direction.html) — 太陽に近づくときと遠ざかるとき、彗星の進行方向に対して二つの尾はどちらを向くでしょう。軌道上の動きを示す図とネオワイズ彗星の写真を見比べます。
+- [191 月面に着陸船の一部が衝突、アポロ12号が記録した揺れは何分？](https://djnaoyaman.github.io/earthnumber/lunar-impact-seismogram.html) — アポロ12号のミッション報告では、信号が現れてから揺れが最大になるまで約7分、背景の揺れにまぎれるまで約50分。地震計の観測図で二つの時間を比べます。
+- [192 土星の衛星イアペトゥス、赤道に沿う山脈はどこまで続く？](https://djnaoyaman.github.io/earthnumber/iapetus-equatorial-ridge.html) — 探査機カッシーニの写真で、クレーターの間を約1,300 kmにわたって走る山並みをたどります。接近写真に切り替えると、成り立ちが今も謎の山々が見えてきます。
+- [196 太陽のスペクトルに暗線が見えるのはなぜ？ ナトリウムの吸収線](https://djnaoyaman.github.io/earthnumber/sun-absorption-lines.html) — 太陽の光を波長順に並べた400〜700 nmの観測図から、約0.6 nm離れた2本の暗線を探します。ナトリウムが光を出す波長と吸収する波長を比べます。
+- [197 木星の衛星イオの食が遅れて見える理由と光の速さ](https://djnaoyaman.github.io/earthnumber/io-eclipse-light-delay.html) — イオが木星の影から出る光景は、地球が遠いほど遅れて届きます。光の道のりが地球の軌道の直径ぶん伸びると、約16分38秒余分にかかることを模型で確かめます。
+- [198 月の秤動とは？ 地球から月面の約59％が見える仕組み](https://djnaoyaman.github.io/earthnumber/moon-libration.html) — 一度に見える月面は約半分でも、日を変えて見える範囲を合わせると約59％。月の「危難の海」とふちの間隔を目印に、見る角度の小さな変化を追います。
+- [199 冥王星の青いもやはどこまで高い？ 探査機が写した大気の層](https://djnaoyaman.github.io/earthnumber/pluto-blue-haze.html) — 冥王星の地表から200 kmを超える高さまで見えた青いもや。探査機ニュー・ホライズンズの2枚の写真で、冥王星を縁取る光の輪と細かな層を見比べます。
+- [200 満月の約13分の1の幅に銀河はいくつ？ ハッブルの深宇宙画像](https://djnaoyaman.github.io/earthnumber/hubble-extreme-deep-field.html) — ハッブル宇宙望遠鏡の深宇宙画像XDFには約5,500個の銀河が写っています。見かけの横幅を満月と比べ、狭い空の一角に集まる銀河の数を図で捉えます。
+- [201 太陽系外惑星を探すトランジット法とは？ 星の明るさの変化](https://djnaoyaman.github.io/earthnumber/exoplanet-transit-depth.html) — 一様に光る恒星の前を直径がその8分の1の惑星が通ると、明るさは約1.56％減ります。大きさの違う二つの惑星で、隠れる面積と光の減り方を比べます。
+- [202 星が消えた数秒から小惑星の形を探るには？ 恒星の掩蔽観測](https://djnaoyaman.github.io/earthnumber/asteroid-occultation-chords.html) — 小惑星の影が毎秒20 kmで動き、星が3.2秒隠れたら、その地点で測れた幅は64 km。観測場所を変え、星が消えた地点と見え続けた地点から輪郭を探ります。
+- [203 太陽の自転周期は赤道と極でどう違う？ 差動回転を図解](https://djnaoyaman.github.io/earthnumber/sun-differential-rotation.html) — 太陽が1周するのに、赤道付近は約25日、極に近いところは約36日かかります。二つの目印を置いて、10日後と25日後に向きがどれだけずれるか比べます。
+- [204 太陽のふちはなぜ暗い？ 周辺減光と光球の温度](https://djnaoyaman.github.io/earthnumber/solar-limb-darkening.html) — NASAの太陽観測衛星SDOの写真で、太陽の中心からふちまで明るさを追います。見る角度を変え、光球のどの深さから光が届くのかを断面図で確かめます。
+- [205 皆既月食の月はなぜ赤い？ 地球の大気を通る光の道のり](https://djnaoyaman.github.io/earthnumber/red-moon-lunar-eclipse.html) — 月が地球の影にすっぽり入っても、赤銅色に見えることがあります。地球に大気がある場合とない場合を切り替え、赤みの強い光が曲がって月に届く様子を追います。
+- [206 地球照とは？ 三日月の暗い部分までうっすら見える理由](https://djnaoyaman.github.io/earthnumber/earthshine-crescent-moon.html) — 地球から見える月の円盤の10％が明るいとき、月から見る地球は約90％が明るく見えます。太陽の光が地球で反射し、月の夜を照らす道のりを図でたどります。
+- [207 夜明け前の三角の光は何？ 黄道光と対日照の違い](https://djnaoyaman.github.io/earthnumber/zodiacal-light.html) — 夜明け前の地平線から斜めに伸びる黄道光と、太陽の反対側の空に淡く浮かぶ対日照。太陽を取り巻くちりが散らす光を、見る方向を変えて比べます。
+- [208 太陽面通過で見える水星の大きさは？ 黒い点を20倍に拡大](https://djnaoyaman.github.io/earthnumber/mercury-solar-transit.html) — 見かけの直径を太陽は約1,900秒角、水星は約10秒角とした例では、水星の幅は太陽の約190分の1。太陽全体の図で黒い点を探し、周りを拡大して見ます。
 
+## [大気・気象](https://djnaoyaman.github.io/earthnumber/genre-air.html)
 
-## 新しい3展示
+- [003 地球の大気はどれほど薄い？直径1mの模型で見る高度50km](https://djnaoyaman.github.io/earthnumber/atmosphere-scale.html) — 直径12,742kmの地球を1mに縮めると、高度50kmは地表から約3.92mm。さらに上まで続く大気のうち、地表から50kmまでを青いふちで表します。
+- [012 世界で雷は1秒に何回光る？雲の中の雷と落雷](https://djnaoyaman.github.io/earthnumber/lightning-flashes.html) — 地面に落ちる雷と雲の中で光る雷を合わせて、世界で毎秒約44回。1995〜2000年の衛星観測から推定した平均回数を点で表します。
+- [014 地球の大気の重さは？空気をすべて集めると何トン？](https://djnaoyaman.github.io/earthnumber/atmospheric-mass.html) — 地球を包む空気を丸ごとはかりに載せたら、約5,100兆トン。水蒸気の量などによっても変わる大気全体の質量を、地球の模型で考えます。
+- [020 雲の重さは何トン？水滴の量と雲の大きさの関係](https://djnaoyaman.github.io/earthnumber/cloud-weight.html) — 雲1m³に水滴が0.5gあると仮定し、雲を立方体にして水滴の重さを計算します。一辺を2倍にすると、水滴の量は何倍になるでしょう。
+- [035 標高と気圧の関係は？山を登ると気圧が下がる理由](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html) — 海面の気圧を100％とすると、高度5kmでは約53％。標準大気の模型で、海面から高度10kmまで、頭上に残る空気と気圧の変化をたどります。
+- [057 空気中の窒素と酸素は何％？水蒸気で変わる体積の割合](https://djnaoyaman.github.io/earthnumber/air-composition.html) — 乾いた空気の体積を100マスで表すと、窒素は約78マス、酸素は約21マス。水蒸気を加えると、ほかの気体が占めるマスの数はどう変わるでしょう。
+- [058 空気1立方メートルの重さは？気温と気圧で変わる密度](https://djnaoyaman.github.io/earthnumber/air-density.html) — 気圧101.325kPaで乾いた空気を1m³ずつ比べると、−10℃の空気は20℃より約137g重くなります。点の数で空気の密度の違いが分かります。
+- [059 高度が上がると空気の密度はどう変わる？気温一定の模型](https://djnaoyaman.github.io/earthnumber/air-scale-height.html) — 気温を15℃に固定した模型では、約8.4km上がるたびに空気の密度は一段下の約37％に。同じ体積に入る空気の質量を、点の数で比べます。
+- [060 窓ガラスは何度で曇る？露点と結露の仕組み](https://djnaoyaman.github.io/earthnumber/dew-point.html) — 室温20℃、湿度60％なら露点は約12℃。室内の空気と窓ガラスの温度を別々に変え、水蒸気が冷やされて水滴に変わり始める境目を探します。
+- [061 可降水量とは？頭上の水蒸気をすべて水にしたときの深さ](https://djnaoyaman.github.io/earthnumber/precipitable-water.html) — 頭上の空気に含まれる水蒸気をすべて水にすると、可降水量25mmなら1m²あたり25L。実際に降る雨の予報とはどう違うのかを図で確かめます。
+- [062 同じ気温でも風が吹くと寒いのはなぜ？風速と体感温度](https://djnaoyaman.github.io/earthnumber/wind-chill.html) — 気温−5℃で時速30kmの風が吹くと、肌から逃げる熱は風がほぼない−13℃のときに相当します。温度計の値は変えず、風の強さだけを変えて比べます。
+- [063 雨粒は1秒に何メートル落ちる？粒の直径と終端速度](https://djnaoyaman.github.io/earthnumber/raindrop-speed.html) — 風のない空気中で速さが一定になると、直径1mmの雨粒は1秒で4.03m、4mmの雨粒は8.83m落ちます。大きさの違う4粒を同時に落として比べます。
+- [064 音速と気温の関係は？音が1km先に届くまでの時間](https://djnaoyaman.github.io/earthnumber/sound-speed.html) — 風のない乾いた空気中で、音が1km進む時間は0℃なら約3.02秒、20℃なら約2.91秒。同時に出た音がどこで差をつけるか、図で追えます。
+- [066 緯度と季節で日射量はどう変わる？北緯35度と南緯35度](https://djnaoyaman.github.io/earthnumber/solar-day.html) — 北半球の夏至のころ、北緯35度と南緯35度で日差しの強さはどう違うでしょう。大気の上端に届く1日分の太陽光を曲線の下の面積で表します。
+- [067 地球のエネルギー収支とは？太陽光と赤外線の行き先](https://djnaoyaman.github.io/earthnumber/radiation-budget.html) — 地球に入る太陽光を100とすると、反射で29、赤外線で71が宇宙へ。NASAの説明用モデルをもとに、エネルギーの流れを矢印の太さで示します。
+- [068 温室効果で地表の温度はどう変わる？大気一層の模型](https://djnaoyaman.github.io/earthnumber/greenhouse-layer.html) — 宇宙に出ていく熱の量が同じでも、地表の温度は変わります。大気を一枚の層に置き換え、赤外線を吸収する割合と、熱がつり合うときの地表温度を比べます。
+- [069 大気中のCO₂濃度はどう変わった？南極の氷とハワイの観測](https://djnaoyaman.github.io/earthnumber/co2-history.html) — 南極の氷に残る約80万年分の二酸化炭素濃度と、ハワイのマウナロアで観測した1959〜2025年の年平均値を、同じ濃度の目盛りで見比べます。
+- [070 大気中の酸素は昔も21％だった？地質記録から見る変化](https://djnaoyaman.github.io/earthnumber/oxygen-history.html) — 現在の乾いた空気に含まれる酸素は約20.95％。地質の手がかりから復元した過去5億4100万年間の酸素の割合を、推定値の幅とともに見比べます。
+- [071 大気中のオゾンを集めると何ミリ？オゾン全量と厚さ](https://djnaoyaman.github.io/earthnumber/ozone-column.html) — 頭上に散らばるオゾンだけを取り出して、0℃・1気圧にそろえます。オゾン全量300DUが厚さ3mmに相当することを、拡大した目盛りで確かめます。
+- [072 メタンは大気中に何年残る？一酸化二窒素との比較](https://djnaoyaman.github.io/earthnumber/gas-pulse.html) — 大気に一度だけ加えた分を100粒で表すと、10年後に残るのはメタンが約43粒、一酸化二窒素が約91粒。放出からの年数を変えて比べます。
+- [073 世界平均気温の偏差とは？基準期間で変わるグラフ](https://djnaoyaman.github.io/earthnumber/temperature-baseline.html) — NASAの1880〜2025年の世界平均気温の記録で、基準とする30年間をずらします。同じ年の偏差と、前年からの気温差はそれぞれどうなるでしょう。
+- [074 地球温暖化で増えた熱はどこへ？海にたまるエネルギー](https://djnaoyaman.github.io/earthnumber/heat-storage.html) — 1971〜2018年に地球で増えたエネルギーの約91％が海へ。100粒の光を海や陸、大気、氷の融解に振り分け、海の深さ別の内訳も見ていきます。
+- [136 太陽の高度が上がるほど虹が低くなるのはなぜ？](https://djnaoyaman.github.io/earthnumber/rainbow-height.html) — 虹の外側の赤い帯は、自分の影が指す方向から約42°。太陽の高さを変えて、虹の輪の中心がどこに移り、水平線の上にどこまで見えるかを確かめます。
+- [137 稲妻から雷鳴まで9秒、音が進んだ距離は何キロ？](https://djnaoyaman.github.io/earthnumber/thunder-distance.html) — 気温20℃で風がないとき、音速を毎秒343 mとすると、9秒で進む道のりは約3.1 km。光と音が届く時間差を比べる模型です。安全の判断には使えません。
+- [139 空はなぜ青く、夕焼けは赤い？ 光の波長とレイリー散乱](https://djnaoyaman.github.io/earthnumber/sky-light-scattering.html) — 空気の分子による散乱の起こりやすさは、波長450 nmの青い光が650 nmの赤い光の約4.35倍。昼と夕方で光が大気を通る道のりを比べます。
+- [141 オーロラの高さは何キロ？ 上空の巻雲と比べよう](https://djnaoyaman.github.io/earthnumber/aurora-height.html) — 緑のオーロラが光るのは地上約100〜200 km。空高く浮かぶ温帯の巻雲を同じ目盛りに置き、地表に近い部分を拡大して高さの差を見ます。
+- [195 富山湾の蜃気楼はなぜ起こる？ 魚津から見える逆さの街](https://djnaoyaman.github.io/earthnumber/toyama-bay-mirage.html) — 魚津から約8.5 km先の黒部市生地の港。いつもの景色と屋根の上に逆さの街が現れた日を比べ、温度の違う空気の層で光が曲がる様子を図でたどります。
 
-- [月が遠ざかる距離](https://djnaoyaman.github.io/earthnumber/discoveries.html#moon-recession)
-- [雨1 mmの水量](https://djnaoyaman.github.io/earthnumber/discoveries.html#rain-volume)
-- [深さと水圧](https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure)
+## [海洋・水循環](https://djnaoyaman.github.io/earthnumber/genre-water.html)
 
+- [007 地球の水を一つの球にしたら？海水と淡水の量を比較](https://djnaoyaman.github.io/earthnumber/earth-water-spheres.html) — 海や氷を含むすべての水を集めると直径約1,385kmの球に。液体の淡水、湖と川の淡水も球にして、地球と同じ縮尺で並べます。
+- [023 海底地形はどこまで測れた？世界の海底地図と測量の範囲](https://djnaoyaman.github.io/earthnumber/seafloor-mapping.html) — 2026年4月版のGEBCOで、水深ごとの基準を満たす細かさで地図にできた海底は28.7％。その面積の割合を1,000マスの図で示します。
+- [033 降水量1mmとは？100m²の屋根に降る雨は何リットル？](https://djnaoyaman.github.io/earthnumber/rainfall-volume.html) — 降水量のmmは、降った雨がたまる深さです。1m²に1mmの雨が降れば水は1L。屋根を100マスに分け、雨をすべて集めたときの水量を確かめます。
+- [034 海の水圧は深さでどう変わる？水深100mでは何気圧？](https://djnaoyaman.github.io/earthnumber/ocean-depth-pressure.html) — 潜水艇が水深100mに達すると、水による圧力は約9.9気圧。海面の大気圧も含むと約10.9気圧です。水が押す向きにも注目してみましょう。
+- [036 海氷と陸氷がとけたら、海面の上がり方はどう違う？](https://djnaoyaman.github.io/earthnumber/sea-ice-land-ice.html) — 水に浮いた氷と陸に置いた氷を500gずつとかす実験です。真水を入れた二つの水槽で、もとの水面を示す点線と、とけたあとの高さを比べます。
+- [075 海水1リットルの重さは？塩分・水温・圧力と密度の関係](https://djnaoyaman.github.io/earthnumber/sea-water-density.html) — 同じ塩分と保存温度の海水を、圧力の違う場所で1Lずつ量るとどうなるでしょう。塩分や温度、海圧を切り替え、密度の違いをグラムで比べます。
+- [076 海の平均水深は何メートル？海底を平らにならす模型](https://djnaoyaman.github.io/earthnumber/ocean-average-depth.html) — 海水の体積を海面の広さで割ると、平均水深は約3,682m。水面の広さが等しい3本の水柱で、水の量を変えずに海底を平らにならしてみます。
+- [077 地球の海水はどれくらい？立方体に集めた海の体積](https://djnaoyaman.github.io/earthnumber/ocean-volume-cube.html) — 世界中の海水が入る立方体は、一辺が約1,100km。縦・横・高さをそれぞれ2倍にすると何個分の海が入るか、同じ縮尺の箱で比べます。
+- [078 津波の速さは水深でどう変わる？1分間に進む距離](https://djnaoyaman.github.io/earthnumber/tsunami-speed-depth.html) — 水深5,000m、100m、10mの三つの海で、津波が1分間に進む距離を同じ縮尺で比べます。水深が一定の模型で、実際の到達時刻の予報には使えません。
+- [079 波の周期が変わると、同じ高さでも運ぶエネルギーは違う？](https://djnaoyaman.github.io/earthnumber/wave-period-power.html) — 深い海で規則的に続く波を想定し、波の高さをそろえて周期を6秒から12秒に変えます。幅1mを毎秒通るエネルギーは何倍になるでしょう。
+- [080 満潮と干潮の差はなぜ変わる？東京の潮位と月の満ち欠け](https://djnaoyaman.github.io/earthnumber/tidal-range.html) — 東京の同じ港で、新月の日と上弦の日の潮位予測を比較。1日の最も高い満潮と最も低い干潮の差を、月と太陽の位置関係から考えます。
+- [081 深海の水は何年前に海面を離れた？海の循環と水の年齢](https://djnaoyaman.github.io/earthnumber/deep-ocean-age.html) — 北大西洋、南大洋、北太平洋の深い海の水が、海面近くを離れてからの平均年数を比べます。観測を取り入れた海洋モデルからの推定です。
+- [082 海水は何度で凍る？塩分で変わる水の凝固点](https://djnaoyaman.github.io/earthnumber/sea-water-freezing.html) — 海面と同じ圧力で、真水は約0℃、塩分35g/kgの海水は約−1.91℃で凍り始めます。塩分の異なる四つの水を一つの温度計で比べます。
+- [083 pHが1変わると水素イオンの活量は何倍になる？](https://djnaoyaman.github.io/earthnumber/ph-hydrogen-ion.html) — pH7の水素イオンの活量を青い点10個で表します。pHを6に下げると10倍、8に上げると10分の1になる活量の比を、二つの枠で見比べます。
+- [084 地下水は何年前の水？井戸の深さと水の移動時間](https://djnaoyaman.github.io/earthnumber/groundwater-age.html) — 米国ニュージャージー州の帯水層で、地下水面から3〜4mと24〜26mの深さの井戸を比較。水が地下を移動した時間と深さを別の目盛りで表します。
+- [085 アマゾン川の流量は？1秒で海に注ぐ水の量を4河川で比較](https://djnaoyaman.github.io/earthnumber/river-discharge.html) — アマゾン川の河口を通る水の量は、長期平均で毎秒約20万6千m³。ライン川の約84倍にあたる流量を、円の面積や共通の目盛りで比べます。
+- [086 地球の水循環とは？海と陸を1年間に行き来する水の量](https://djnaoyaman.github.io/earthnumber/annual-water-cycle.html) — 陸から海へ戻る水は年約45,900km³。およそ2000〜2010年の年平均の推計から、風が海から陸へ運ぶ水蒸気と雨や雪の流れをたどります。
+- [087 スペリオル湖とバイカル湖、広い湖ほど水も多い？](https://djnaoyaman.github.io/earthnumber/lake-size-and-volume.html) — 水面の広さはスペリオル湖が約2.6倍。平均の深さはスペリオル湖が147m、バイカル湖が740mです。面積を表す円を水の量に切り替えるとどうなるでしょう。
+- [088 南極の氷床の厚さは？東京スカイツリー何本分かを比較](https://djnaoyaman.github.io/earthnumber/antarctic-ice-thickness.html) — 南極の氷の厚さは棚氷を除くと平均2,148m、最も厚い地点では4,757m。東京スカイツリーを縦に積み重ね、同じ縮尺で比べます。
+- [089 グリーンランドの氷床が全部とけたら海面は何m上がる？](https://djnaoyaman.github.io/earthnumber/greenland-sea-level.html) — 氷床がすべて失われたと仮定した世界平均の海面上昇は約7.42m。1992〜2020年に実際の氷の減少が海面上昇に寄与した分と、目盛りを変えて比べます。
+- [090 雪が古くなると反射率はどう変わる？新雪と古い雪の違い](https://djnaoyaman.github.io/earthnumber/aging-snow-albedo.html) — 新雪が太陽光の90％、古い雪が50％を反射する場合、雪に入る光の量は何倍になるでしょう。同じ日差しを10本の線に分けて行き先を追います。
+- [091 氷の融解と水の蒸発、同じ熱量で何kg変化する？](https://djnaoyaman.github.io/earthnumber/water-phase-heat.html) — 0℃の氷と沸騰中の水に、それぞれ1,000kJの熱を加えます。とける氷は約2.99kg、水蒸気になる水は約0.44kg。変化した質量を面積で比べます。
+- [092 水の密度が最大になるのは何度？4℃から氷までの体積変化](https://djnaoyaman.github.io/earthnumber/water-temperature-density.html) — 同じ1kgの真水でも、体積が最も小さくなるのは約4℃です。0℃まで冷やす間のわずかな膨張と、氷になったときの体積の差を二つの目盛りで比べます。
+- [093 海嶺から離れるほど海底は古くなる？海洋底拡大のしくみ](https://djnaoyaman.github.io/earthnumber/ocean-floor-age.html) — 海嶺で生まれた岩が、左右へ一定の速さで動く模型です。片側に年2cmと年5cmで広がる二つの海底で、2,000万年前の岩の位置を探します。
+- [130 世界の取水量はどれくらい？ 農業・工業・生活用水の割合](https://djnaoyaman.github.io/earthnumber/world-freshwater-withdrawals.html) — 2022年に世界で川や地下から取り出した水は約4,000 km³。そのうち農業用は72％です。自然に補われる水の量と比べ、取水量の内訳を拡大して見ます。
 
-## 展示一覧と分類
+## [地形・地球内部](https://djnaoyaman.github.io/earthnumber/genre-geology.html)
 
-https://djnaoyaman.github.io/earthnumber/exhibits.html
+- [004 地球の内部はどうなっている？地殻から内核までの4層](https://djnaoyaman.github.io/earthnumber/earth-layers.html) — 地球の中心まで約6,371km。断面図を外側からたどり、地殻、マントル、外核、内核の厚さや、鉄を主成分とする二つの核の違いを見ていきます。
+- [006 地球の歴史45.4億年を1日に縮めると、ホモ・サピエンスの登場は何時？](https://djnaoyaman.github.io/earthnumber/earth-history-clock.html) — 地球の誕生を午前0時、現在を24時とする時計です。最後の10秒を拡大すると、約30万年前にホモ・サピエンスが現れた時刻が見えてきます。
+- [013 地震のマグニチュードが2違うと、エネルギーは何倍？](https://djnaoyaman.github.io/earthnumber/earthquake-energy.html) — M6.0の地震を小さな青い点で表すと、M8.0はどんな大きさになるでしょう。地震が放出するエネルギーの差を円の面積で比べます。
+- [025 中央海嶺の長さは？海底の山脈と赤道1周を比べる](https://djnaoyaman.github.io/earthnumber/mid-ocean-ridge.html) — 世界の海底に連なる中央海嶺の全長は約65,000km。海底の山脈を表す青い折れ線をまっすぐ伸ばし、赤道1周と同じ縮尺で比べます。
+- [026 地球のプレートは100年で何メートル動く？](https://djnaoyaman.github.io/earthnumber/tectonic-plate-speed.html) — 一方のプレートから見て、もう一方が毎年5cmずつずれると仮定します。100年分の動きを図で追うと、二つのプレートの位置関係はどう変わるでしょう。
+- [027 地球の内核と外核の境目は太陽の表面と同じくらい熱い？](https://djnaoyaman.github.io/earthnumber/core-temperature.html) — 地球の内核と外核の境目に近い圧力で、鉄が溶ける温度は約6,000±500℃との推定です。その推定幅と太陽の表面温度を同じ目盛りに重ねます。
+- [047 地球の表面積はどれくらい？日本と同じ縮尺で比較](https://djnaoyaman.github.io/earthnumber/surface-area.html) — 海と陸を合わせた地球の表面積は約5.10億km²。同じ広さの正方形に置き換え、日本の国土面積を表す小さな正方形と重ねて比べます。
+- [048 地球の表面で海と陸の割合は？100マスで見る面積比](https://djnaoyaman.github.io/earthnumber/land-ocean-area.html) — 地球の表面を同じ広さの100マスに分けると、海は約71マス、陸は約29マス。マスの並べ方を変えると、広さの差がよりはっきり見えてきます。
+- [049 地球はどれくらい丸い？赤道半径と極半径の差](https://djnaoyaman.github.io/earthnumber/earth-flattening.html) — 地球の中心から極までの距離は、赤道までより約21.4km短くなります。実際の比率で描いた地球の断面と、差だけを30倍に広げた図を見比べます。
+- [050 ジオイドとは？平均海面に近い面と基準楕円体の差](https://djnaoyaman.github.io/earthnumber/geoid-height.html) — 地球の形を表す基準楕円体に対して、ジオイドはどれだけ上下するでしょう。東京付近やインド洋の地点を含む3か所の高さの差をモデル値で比べます。
+- [052 赤道と北極で重さは変わる？緯度と重力の関係](https://djnaoyaman.github.io/earthnumber/normal-gravity.html) — 質量は同じ1kgでも、同じ高さなら北極のほうが赤道より約5.3g相当強く引かれます。緯度と高さを変え、重力の大きさを同じ目盛りで比べます。
+- [054 地球の平均密度は？1リットルあたりの重さを水や岩と比較](https://djnaoyaman.github.io/earthnumber/earth-density.html) — 1Lの水は約1.00kg、花こう岩の試料は約2.63kg。地球全体の平均密度なら約5.51kgです。地表からの深さを変えると密度はどうなるでしょう。
+- [065 雪と黒い道路は太陽光を何％反射する？アルベドの違い](https://djnaoyaman.github.io/earthnumber/surface-albedo.html) — 同じ量の太陽光が当たると、新雪は約80％、黒い舗装は約5％を反射します。海や森林も加えて、地表の違いでどれだけ光が戻るかを比べます。
+- [094 岩石の変化に何年かかる？溶岩・ざくろ石・谷の時間](https://djnaoyaman.github.io/earthnumber/rock-cycle-time.html) — キラウエアで溶岩が流れた約3か月と、アルプスでざくろ石が育った推定60万±40万年。谷が刻まれた時間も加え、一つの目盛りで見比べます。
+- [095 地層は100万年でどれだけ厚くなる？太平洋の堆積速度](https://djnaoyaman.github.io/earthnumber/sedimentation-thickness.html) — 太平洋の同じ掘削地点で、時代によって異なる堆積速度がそれぞれ100万年続いたと仮定します。約11mと約34mの厚さを同じ目盛りに並べます。
+- [096 地下100mで温度は何度上がる？地温勾配の地域差](https://djnaoyaman.github.io/earthnumber/geothermal-gradient.html) — チリの二つの坑井で観測した地温勾配を使い、25mから100mへ深さの差を広げます。同じ距離だけ深くなっても、温度の上昇幅には約3倍の差があります。
+- [097 地球内部から地表へ流れる熱はどれくらい？地殻熱流量](https://djnaoyaman.github.io/earthnumber/earth-heat-flow.html) — 地球内部から表面へ流れる熱は全体で推定47±2TW、地表1m²あたり平均約92mW。正方形の一辺を10倍に広げると、熱の流れは何倍になるでしょう。
+- [098 マントルを通って核まで何年かかる？深さと沈む速さ](https://djnaoyaman.github.io/earthnumber/mantle-travel-time.html) — 地表から核の境界まで約2,900kmをまっすぐ下ると仮定します。年1cm、2cm、4cmの速さで、同じ距離を進むのにかかる時間を比べます。
+- [099 地震波は地球の裏側まで届く？P波とS波の通り道](https://djnaoyaman.github.io/earthnumber/seismic-wave-paths.html) — 地球の中心から見て震央から40度、120度、150度の観測点を切り替え、地震波の経路と到着時間を比べます。液体の外核に達すると波はどうなるでしょう。
+- [100 マグニチュードが1上がると断層の破断長は何倍になる？](https://djnaoyaman.github.io/earthnumber/fault-rupture-scale.html) — モーメントマグニチュードが6から7になると、地表の破断長は観測に基づく回帰式の中心値で約4.9倍。断層の平均的なずれも比べられます。
+- [101 氷床が消えた後も地面は上がる？スウェーデンの地盤隆起](https://djnaoyaman.github.io/earthnumber/postglacial-uplift.html) — スウェーデンのウメオ付近で、現在のモデル値である年約10.3mmの隆起が続くと仮定。10年、50年、100年と時間を進め、もとの地面からの高さを比べます。
+- [102 山は千年でどれだけ削れる？川の砂から探る削剥速度](https://djnaoyaman.github.io/earthnumber/mountain-erosion-rates.html) — 川が運ぶ砂を手がかりに、二つの山地で千年間に削られた岩の量を推定。削れた岩を同じ面積に広げ直したときの厚さを、一つの目盛りで比べます。
+- [103 地球の中心から最も遠い山は？エベレストとチンボラソ](https://djnaoyaman.github.io/earthnumber/everest-chimborazo.html) — 海抜で比べるとエベレストが高く、地球の中心から測るとチンボラソが約2.11km遠くなります。測り始める場所を変え、順位が逆転する理由を探ります。
+- [104 地球の表面で最も広いのはどの高さ？海底から山頂までの分布](https://djnaoyaman.github.io/earthnumber/earth-elevation-histogram.html) — NOAAの地形データを高さ1km刻みに分けると、海面下4〜5kmの帯が地球表面の約22.7％を占めます。棒の高さで各範囲の面積を比べます。
+- [105 世界の標高分布を地図で見ると、1,000 m以上の陸はどこ？](https://djnaoyaman.github.io/earthnumber/land-elevation-area.html) — 標高1,000 m以上の陸は世界の陸地の約26.2％。標高を変えると、山脈や高原、南極の氷の表面まで、選んだ高さ以上の場所が青く残ります。
+- [106 水深200 mより浅い海はすべて大陸棚？](https://djnaoyaman.github.io/earthnumber/ocean-shelf-depth.html) — 海底の断面に、水深200 mの線と傾斜が急になる大陸棚の縁を重ねます。水深と地形、どちらで分けるかで海底の面積はどう変わるでしょう。
+- [107 日本の森林の土、深さ30 cmまでに炭素は何割？](https://djnaoyaman.github.io/earthnumber/soil-carbon-depth.html) — 日本の森林667調査区で、深さ1 mまでの土にある有機炭素のうち、上の30 cmに含まれる割合は平均約59％。土の断面と100個の点で見比べます。
+- [109 岩が土になる速さは、上を覆う土の厚さで変わる？](https://djnaoyaman.github.io/earthnumber/soil-formation-rate.html) — 土の厚さを0〜100 cmの間で動かすと、千年でどれだけの岩盤が土に変わるでしょう。北カリフォルニアの調査に基づく断面図で確かめます。
+- [146 大圏航路はなぜ近道？ 地図で曲がる太平洋の最短ルート](https://djnaoyaman.github.io/earthnumber/great-circle-route.html) — 北緯35°の2地点を結ぶ例では、同じ緯度に沿って進むより北へふくらむ道のほうが約498 km短くなります。地図と球面で二つの経路を比べます。
+- [147 メルカトル図法ではなぜ高緯度の地域が大きく見える？](https://djnaoyaman.github.io/earthnumber/map-equal-area.html) — 同じ面積の区画を赤道から北緯55°に移すと、メルカトル図法の地図上では面積が約3.05倍に。面積を保つ正積円筒図法と見比べます。
+- [148 日付変更線を東へ越えると、日付は進む？ 戻る？](https://djnaoyaman.github.io/earthnumber/international-date-line.html) — 同じ瞬間、どちらの時計も朝8時。日付変更線をはさんで、片方は火曜、もう片方は月曜です。東へ越えるときと西へ越えるときに暦がどう動くかを比べます。
+- [149 棒の影で地球一周の長さを測るには？ 角度と距離の関係](https://djnaoyaman.github.io/earthnumber/shadow-earth-circumference.html) — 南北に800 km離れた二つの町で、同じ1 mの棒に太陽の光が当たる角度の差が7.2°なら、地球一周は約4万 km。影から地球の大きさを見積もります。
+- [160 火星のオリンポス山の高さは何キロ？ 測り始める場所の違い](https://djnaoyaman.github.io/earthnumber/olympus-mons-height.html) — 火星の基準面からなら約21.3 km、周囲の平地から測った例では約26 km。山頂はそのままに、高さを測る起点を切り替えて地球の山と比べます。
+- [161 火星のマリネリス峡谷はグランドキャニオンの何倍？](https://djnaoyaman.github.io/earthnumber/mars-earth-canyons.html) — 火星の峡谷群の全長約3,870 kmと、地球の川に沿って測った約446 km。測り方の違いを押さえ、長さ、最大幅、深さを同じ目盛りで見比べます。
+- [193 砂漠の石がひとりでに動くのはなぜ？ デスバレーの薄氷](https://djnaoyaman.github.io/earthnumber/death-valley-sailing-stones.html) — 乾いた湖底に長い跡を残す石。冬の朝、浅くたまった水に張った厚さ数ミリの氷が、風や水の流れで石を押す様子を4枚の連続写真で追います。
+- [194 方位磁針の北と真北の違いは？ 磁気偏角と1 km先のずれ](https://djnaoyaman.github.io/earthnumber/true-north-magnetic-north.html) — 東京付近で磁北が真北より西に7°40′傾く例では、磁北へ1 km進むと真北の線から西へ約133 mずれます。場所や時期で変わる角度の差を距離に換算します。
 
-基本18展示・発展17展示。8ジャンル。編集上の学習目安であり、公式の教科書対応表ではありません。
-- 基本的知識 / 宇宙・天体 / 地球と惑星の距離 / https://djnaoyaman.github.io/earthnumber/index.html#distance
-- 発展的知識 / 宇宙・天体 / 宇宙を進む速さ / https://djnaoyaman.github.io/earthnumber/index.html#motion
-- 発展的知識 / 大気・気象 / 大気の薄さ / https://djnaoyaman.github.io/earthnumber/index.html#atmosphere
-- 発展的知識 / 地形・地球内部 / 地球の内側 / https://djnaoyaman.github.io/earthnumber/index.html#inside
-- 発展的知識 / 元素・物質 / 地球をつくる元素 / https://djnaoyaman.github.io/earthnumber/index.html#elements
-- 基本的知識 / 地形・地球内部 / 45.4億年の時計 / https://djnaoyaman.github.io/earthnumber/index.html#time
-- 基本的知識 / 海洋・水循環 / すべての水を一滴に / https://djnaoyaman.github.io/earthnumber/index.html#water
-- 発展的知識 / 環境・人間活動 / 森林と炭素の循環 / https://djnaoyaman.github.io/earthnumber/index.html#cycles
-- 基本的知識 / 物理・エネルギー / 光の速さで旅する / https://djnaoyaman.github.io/earthnumber/index.html#light
-- 発展的知識 / 宇宙・天体 / 宇宙の星と砂粒 / https://djnaoyaman.github.io/earthnumber/index.html#stars
-- 発展的知識 / 物理・エネルギー / 太陽のエネルギー / https://djnaoyaman.github.io/earthnumber/index.html#solar
-- 基本的知識 / 大気・気象 / 世界の雷の数 / https://djnaoyaman.github.io/earthnumber/index.html#lightning
-- 発展的知識 / 地形・地球内部 / 地震エネルギー / https://djnaoyaman.github.io/earthnumber/index.html#quake
-- 基本的知識 / 大気・気象 / 空気の総質量 / https://djnaoyaman.github.io/earthnumber/index.html#airmass
-- 発展的知識 / 生命・生態系 / DNAをつなぐ距離 / https://djnaoyaman.github.io/earthnumber/index.html#dna
-- 発展的知識 / 生命・生態系 / 哺乳類のバイオマス / https://djnaoyaman.github.io/earthnumber/index.html#mammals
-- 基本的知識 / 生命・生態系 / 名前のない生物 / https://djnaoyaman.github.io/earthnumber/index.html#species
-- 発展的知識 / 環境・人間活動 / 人工物と生命の重さ / https://djnaoyaman.github.io/earthnumber/index.html#humanmass
-- 基本的知識 / 環境・人間活動 / プラスチックの長さ / https://djnaoyaman.github.io/earthnumber/index.html#plastic
-- 基本的知識 / 大気・気象 / 雲の水滴の重さ / https://djnaoyaman.github.io/earthnumber/index.html#cloud
-- 基本的知識 / 宇宙・天体 / 宇宙からの塵 / https://djnaoyaman.github.io/earthnumber/index.html#dust
-- 発展的知識 / 宇宙・天体 / 一日の長さの変化 / https://djnaoyaman.github.io/earthnumber/index.html#rotation
-- 基本的知識 / 海洋・水循環 / 海底の未測量領域 / https://djnaoyaman.github.io/earthnumber/index.html#seafloor
-- 発展的知識 / 元素・物質 / 海水中の金 / https://djnaoyaman.github.io/earthnumber/index.html#gold
-- 基本的知識 / 地形・地球内部 / 海底の山脈 / https://djnaoyaman.github.io/earthnumber/index.html#ridge
-- 基本的知識 / 地形・地球内部 / プレートの動く速さ / https://djnaoyaman.github.io/earthnumber/index.html#plates
-- 発展的知識 / 地形・地球内部 / 地球内部の温度 / https://djnaoyaman.github.io/earthnumber/index.html#coreheat
-- 基本的知識 / 生命・生態系 / 巨大な菌類個体 / https://djnaoyaman.github.io/earthnumber/index.html#fungus
-- 基本的知識 / 生命・生態系 / 地球のアリの数 / https://djnaoyaman.github.io/earthnumber/index.html#ants
-- 発展的知識 / 生命・生態系 / 体内の細菌の数 / https://djnaoyaman.github.io/earthnumber/index.html#bacteria
-- 発展的知識 / 元素・物質 / 鉄と地球のミネラル / https://djnaoyaman.github.io/earthnumber/index.html#minerals
-- 発展的知識 / 宇宙・天体 / 月が遠ざかる距離 / https://djnaoyaman.github.io/earthnumber/discoveries.html#moon-recession
-- 基本的知識 / 海洋・水循環 / 雨1 mmの水量 / https://djnaoyaman.github.io/earthnumber/discoveries.html#rain-volume
-- 基本的知識 / 海洋・水循環 / 深さで変わる水圧 / https://djnaoyaman.github.io/earthnumber/discoveries.html#ocean-pressure
+## [元素・物質](https://djnaoyaman.github.io/earthnumber/genre-matter.html)
 
-## 読みやすさ
-全52展示を小学4年生を目安に編集。難しい言葉と単位のふりがな、動かし方、図の見方、見積もりの注意点を掲載。動く図は測定値そのものではなく、本文に示した条件で計算した模型です。
+- [005 地球をつくる元素で一番多いのは？鉄と酸素の割合](https://djnaoyaman.github.io/earthnumber/earth-composition.html) — 中心の核まで含めた地球の質量を100マスで表すと、鉄が約32マス、酸素が約30マス。地球全体の元素の割合を推定したモデルです。
+- [024 海水に金はどれだけ溶けている？1億トンからの換算](https://djnaoyaman.github.io/earthnumber/ocean-gold.html) — 大西洋の一部と北東太平洋で測った濃度から、海水1億トンに含まれる金を約1gと換算。小さな立方体にして、同じ縮尺の定規に並べます。
+- [031 地球の重さを100kgとすると鉄は何kg含まれる？](https://djnaoyaman.github.io/earthnumber/iron-in-earth.html) — 中心の核や岩の中にある鉄まで合わせると、地球100kgあたり約32.1kg。地球全体の組成モデルで、鉄やマグネシウムなどの割合を比べます。
+- [037 大陸の地殻と地球全体の元素組成は？鉄の割合を比較](https://djnaoyaman.github.io/earthnumber/crust-earth-elements.html) — 同じ100kgの中にある鉄は、大陸の地殻で約5.2kg、核まで含む地球全体で約32.0kg。酸素やケイ素、マグネシウムの量も比べられます。
+- [108 モース硬度の1段階は、どの鉱物でも同じ硬さの差？](https://djnaoyaman.github.io/earthnumber/mohs-hardness.html) — 蛍石と燐灰石をこすり、粉をぬぐうと、どちらに溝が残るでしょう。ひっかき傷で決まるモース硬度の順位を、押し込んで測った硬さと比べます。
+- [110 世界の鉱物は何種類？ 国際鉱物学連合の目録を比べる](https://djnaoyaman.github.io/earthnumber/mineral-species-count.html) — 国際鉱物学連合の目録に載る有効な鉱物は、2026年9月版で6,239種、11月版で6,252種。1粒を1種として並べた図で、二つの版の差を探します。
+- [111 岩石の年代を測る「時計」とは？ ウランとトリウムの半減期](https://djnaoyaman.github.io/earthnumber/radiometric-half-life.html) — ウラン238、ウラン235、トリウム232。最初の量をそれぞれ100％とし、経過時間を動かして、もとの原子が半分になるまでの時間を比べます。
 
+## [物理・エネルギー](https://djnaoyaman.github.io/earthnumber/genre-physics.html)
 
-- 展示35 [高さと気圧](https://djnaoyaman.github.io/earthnumber/altitude-pressure.html)：標準大気の海面と高度0〜10 kmの気圧を比較。
+- [009 光の速さは秒速何km？1秒で地球を何周できる？](https://djnaoyaman.github.io/earthnumber/speed-of-light-earth.html) — 真空中を光が1秒で進む距離は約30万km。赤道の長さを1周とする輪で距離を表し、月や太陽から光が届く時間も比べます。
+- [011 地球に届く太陽エネルギーは何分で世界の1年分？](https://djnaoyaman.github.io/earthnumber/solar-energy-hour.html) — 地球全体に降り注ぐ太陽光のエネルギーは、約57.7分で2025年の世界の年間エネルギー供給量に相当します。地球が光を受ける面積からの概算です。
+- [053 棚に荷物を上げると位置エネルギーは何ジュール増える？](https://djnaoyaman.github.io/earthnumber/potential-energy.html) — 1kgの容器を1m持ち上げる場合と、2kgの容器を0.5m持ち上げる場合。増える位置エネルギーがどちらも9.8Jになる理由を、棚の図で確かめます。
+- [056 地球の自転による遠心加速度は緯度でどう変わる？](https://djnaoyaman.github.io/earthnumber/rotation-centrifugal.html) — 赤道から極に向かうにつれ、自転軸までの距離は短くなります。自転軸から外向きの遠心加速度と、地面から真上を向く成分を二つの矢印で比べます。
+- [129 満月の夜と晴れた夏の昼、照度は何倍違う？](https://djnaoyaman.github.io/earthnumber/moonlight-daylight-street-lux.html) — 満月の夜、街灯のある自転車道、晴れた夏の昼。別々の場所で照度計を水平に置いた実測例では、昼の照度は月明かりの約37万倍です。
+- [132 フーコーの振り子で地球の自転がわかるのはなぜ？](https://djnaoyaman.github.io/earthnumber/foucault-pendulum.html) — 床から見た振り子の揺れの向きは、6時間でどれだけ変わるでしょう。理想化した模型で緯度と時間を動かし、北極、パリ、赤道での違いを見ます。
+- [133 水平線までの距離は何キロ？ 目の高さと地球の丸み](https://djnaoyaman.github.io/earthnumber/horizon-distance.html) — 海面から目の高さが1.5 mなら、水平線まで約4.4 km。光の屈折を省いた球形の地球で、見晴らしのよい場所に上がるとどこまで遠くが見えるか試します。
+- [135 ドップラー効果とは？ 列車の警笛が通過後に低く聞こえる理由](https://djnaoyaman.github.io/earthnumber/doppler-pitch.html) — 700 Hzの音を出し続ける音源を動かすと、前では音の波が詰まり、後ろでは広がります。速さを変えて、波の間隔と聞こえる音の高さを比べます。
+- [138 月面で羽とハンマーを落とすと？ アポロ15号の落下実験](https://djnaoyaman.github.io/earthnumber/lunar-feather-drop.html) — 軽い羽と重いハンマーを同じ高さから放したら、どちらが先に着くでしょう。空気抵抗を除いた模型で、地球と月での落下時間を比べます。
 
-- 展示36 [海氷と陸氷](https://djnaoyaman.github.io/earthnumber/sea-ice-land-ice.html)：水そうの同じ目盛りで、うく氷と陸の氷をとかす。
+## [生命・生態系](https://djnaoyaman.github.io/earthnumber/genre-life.html)
 
-- 展示37 [地殻と地球全体の元素](https://djnaoyaman.github.io/earthnumber/crust-earth-elements.html)：大陸の地殻と地球全体を同じ100 kg分で比べると、鉄は約5.2 kgと32.0 kg。酸素などの元素に切り替えられる。
+- [015 細胞のDNAをつなぐと地球と太陽の間を何往復できる？](https://djnaoyaman.github.io/earthnumber/dna-length.html) — 核に約2mのDNAが入った細胞が、仮に5兆個あるとします。一本につなぐと約100億kmになる長さを、地球と太陽の間の往復回数で表します。
+- [016 世界の哺乳類の重さは？人・家畜・野生の炭素量を比較](https://djnaoyaman.github.io/earthnumber/mammal-biomass.html) — 世界の哺乳類の体に含まれる炭素のうち、人と家畜が約95.8％。2018年の研究の推定値を使い、三つのグループの炭素の質量を面積で比べます。
+- [017 地球の生物は何割の種が記載済み？真核生物の推定種数](https://djnaoyaman.github.io/earthnumber/described-species.html) — 動物や植物などの真核生物は、どれだけの種が記録されていたのでしょう。2011年の研究による記載済みと未記載の割合を、葉100枚で表します。
+- [028 巨大なキノコの菌糸はどこまで広がる？オレゴンの森の例](https://djnaoyaman.github.io/earthnumber/largest-fungus.html) — 米国オレゴン州の森で、同じ菌の個体が約9.65km²の範囲で見つかりました。離れた場所に生えたキノコが地下の菌糸でつながる様子を図でたどります。
+- [029 地球にアリは何匹いる？世界の人口で割ると何匹ずつ？](https://djnaoyaman.github.io/earthnumber/ant-population.html) — 世界にいるアリは推定約2京匹。仮に80億人で分けると1人あたり約250万匹です。人数を変えながら、一人分がどう変わるか確かめられます。
+- [030 体内の細菌とヒトの細胞、どちらの数が多い？](https://djnaoyaman.github.io/earthnumber/human-cells-bacteria.html) — 体重70kgの成人男性を想定した研究で、細菌の数はヒトの細胞の約1.3倍と推定されました。個人差のある二つの数を、1点が1兆個の図で比べます。
+- [112 地球のバイオマスを炭素量で比べると、植物は動物の何倍？](https://djnaoyaman.github.io/earthnumber/global-biomass.html) — 地球上の植物に含まれる炭素は、動物の約225倍。2018年公表の推定値を同じ目盛りに並べ、小さな差は30倍の拡大図で見比べます。
+- [113 海水1 mLに微生物はどれくらいいる？ 水深別の細胞数](https://djnaoyaman.github.io/earthnumber/seawater-microbial-cells.html) — カリフォルニア沖の外洋で2017年3月に採った海水1 mLには、水深50 mで約47万細胞、4,000 mで約1万細胞。水深ごとの違いを点で表します。
+- [114 高い木ほど枝も広がる？ セコイアとホワイトオークの樹冠](https://djnaoyaman.github.io/earthnumber/tree-height-crown.html) — 高さ83.8 mのセコイアと約21 mのホワイトオーク。米国で実測した2本を同じ縮尺で並べ、枝先から枝先までの幅と木の高さを見比べます。
+- [115 陸と海、光合成でつくる有機物はどちらが多い？](https://djnaoyaman.github.io/earthnumber/land-ocean-primary-production.html) — 植物や植物プランクトンがつくる有機物の量を、1998年に公表された純一次生産量の推定値で比較。陸と海の総量はほぼ同じでも、1 m²あたりでは差が見えてきます。
+- [116 土壌と大気、地球の炭素はどちらに多く蓄えられている？](https://djnaoyaman.github.io/earthnumber/carbon-stores.html) — 地表から深さ1 mまでの土の有機炭素と、大気中の二酸化炭素に含まれる炭素。異なる年の推定値を同じ目盛りに置き、陸上の植物とも比べます。
+- [117 海の光合成で生まれる酸素、呼吸で使う分を引くと？](https://djnaoyaman.github.io/earthnumber/ocean-oxygen-balance.html) — ハワイ沖の観測点で、夏の海の表層に生まれる酸素の総量を100とすると、生き物の呼吸を引いた残りは22±8。図で酸素の出入りをたどります。
+- [118 微生物は地下何キロまで見つかった？ 陸と海底の調査](https://djnaoyaman.github.io/earthnumber/deep-life-below-surface.html) — 南アフリカの地表下2.825 kmで採った地下水と、下北半島沖や南海トラフの海底下の調査。掘った深さと生命の手がかりを見つけた深さを分けて示します。
+- [119 地球の地下生物圏はどれくらい広い？ 海水の体積と比較](https://djnaoyaman.github.io/earthnumber/deep-biosphere-size.html) — 生き物がすめる可能性のある、岩や堆積物を含む地下の体積は、2019年公表のモデルで世界の海水の約1.5〜1.7倍。同じ縮尺の球で比べます。
+- [120 507年生きた二枚貝と海草の群落、年齢はどう数える？](https://djnaoyaman.github.io/earthnumber/lifespan-and-generations.html) — 貝殻に残る成長線を数える方法と、アマモの複数の株が枝分かれする前までさかのぼる方法。生き物の寿命を比べるとき、何を一つと数えるかを考えます。
+- [121 食物連鎖でエネルギーはどれだけ小魚に届く？](https://djnaoyaman.github.io/earthnumber/food-web-energy-transfer.html) — 藻類から動物プランクトン、そして小魚へ。各段階で仮に10％ずつ渡ると、1,000 kJのうち小魚に届くのは10 kJ。矢印を動かして割合を変えてみましょう。
+- [122 哺乳類の体重が10倍になると、代謝は何倍？](https://djnaoyaman.github.io/earthnumber/mammal-metabolic-scaling.html) — 哺乳類817種のデータから求めた近似式では、体重が10倍の種の安静時の酸素消費量は約5.4倍。体重1 kgあたりに切り替えると、大小が逆転します。
+- [123 動物プランクトン100 gを乾かすと何グラム残る？](https://djnaoyaman.github.io/earthnumber/zooplankton-body-water.html) — クシクラゲ類やオキアミ類など6群を、乾かす前の重さが100 gになるようにそろえます。乾燥後に残る重さを青い円の面積で比べてみましょう。
+- [124 髪の毛1本の幅に赤血球は何個並ぶ？ スギ花粉とも比較](https://djnaoyaman.github.io/earthnumber/pollen-blood-hair-scale.html) — 髪の幅と赤血球の直径を別々の研究の平均値で比べると約7.9個分。髪と赤血球の間にスギ花粉を置き、横の縮尺をそろえた図を拡大して見ます。
+- [125 葉の気孔は1平方ミリにいくつ？ シロイヌナズナの観察](https://djnaoyaman.github.io/earthnumber/leaf-stomata.html) — シロイヌナズナの2系統で、葉の表と裏を合わせて調べた結果を比較。二酸化炭素や水蒸気が通る気孔の数と、一つひとつの孔の大きさに注目します。
+- [126 極限環境の生き物、見つかることと増えることの違いは？](https://djnaoyaman.github.io/earthnumber/life-temperature-pressure.html) — 深海で撮影された魚と、高温・高圧の実験で増えた古細菌。深さや温度の記録を手がかりに、生き物の発見、代謝、増殖をどう確かめたかを読み解きます。
+- [127 木の根は樹高と同じくらい深い？ 海岸林のクロマツを測る](https://djnaoyaman.github.io/earthnumber/tree-root-depth.html) — 愛知の海岸林で調べた2本のクロマツ。掘り出した根は、深いほうでも地表から1.26 mでした。地表をそろえ、地上と地中を同じ縮尺で比べます。
 
-- 展示38 [太陽は、地球のいくつ分？](https://djnaoyaman.github.io/earthnumber/sun-earth-scale.html)：太陽と地球を同じ縮尺で比べてみる。太陽の直径は地球の約109.2倍、体積は約130万倍です。
+## [環境・人間活動](https://djnaoyaman.github.io/earthnumber/genre-environment.html)
 
-- 展示39 [月は、地球の何％？](https://djnaoyaman.github.io/earthnumber/moon-earth-scale.html)：月と地球を比べる。地球を100とすると、月の直径は約27.27％、質量は約1.23％です。
-
-- 展示40 [月まで、地球を何個？](https://djnaoyaman.github.io/earthnumber/moon-earth-distance.html)：地球の中心から月の中心まで、約384,400 km。地球の直径をものさしにすると約30.17個分です。
-
-- 展示41 [月が一周する間、地球では何日？](https://djnaoyaman.github.io/earthnumber/moon-orbit-day.html)：月が遠くの星を基準に地球の周りを一周するまで、平均約27日と7時間43分。24時間時計を月の軌道と一緒に動かして比べる展示。
-
-- 展示42 [月の一周と満ち欠け、なぜ2日ずれる？](https://djnaoyaman.github.io/earthnumber/moon-two-months.html)：恒星月は平均27.32166日、朔望月は平均29.53059日。月・太陽・遠くの星の向きを同じ図で動かし、約2日と5時間の差を見つける。
-
-- 展示43 [どうして太陽と月は、ほぼ同じ大きさに見える？](https://djnaoyaman.github.io/earthnumber/sun-moon-apparent-size.html)：太陽の見かけの直径は約31.97分角、月は約31.08分角。地球からの距離を動かし、同じ縮尺の円が重なる条件を見つける。
-
-- 展示44 [同じ場所なのに、昼は何時間ちがう？](https://djnaoyaman.github.io/earthnumber/daylight.html)：東京付近では、6月の昼は約14時間35分、12月は約9時間44分。緯度と季節を変えて、一日の明るい時間を同じ物差しで比べる展示。 時刻は太陽を基準にした現地の時刻で、時計の時刻や予報ではない。
-
-- 展示45 [同じ光なのに、なぜ冬は弱い？](https://djnaoyaman.github.io/earthnumber/irradiance.html)：東京付近の正午。同じ太さの光は6月に約1.02 m²、12月に約1.95 m²へ広がる。地軸の傾きと地面に当たる光を比べる展示。 真上からの直射を100%とすると6月97.7%、12月51.3%。一日の合計や気温ではない。
-
-- 展示46 [地軸は、何年で同じ向きに戻る？](https://djnaoyaman.github.io/earthnumber/precession.html)：地軸の向きが約26,000年で一周する歳差運動。半周しても、はじめとの角度は約46.8°。輪と地軸を動かして、その違いを見比べます。 模型の周期は26,000年、傾きは23.4°。6,500年で1/4周、13,000年で半周。
-
-- 展示47 [地球の表面を、正方形にしたら？](https://djnaoyaman.github.io/earthnumber/surface-area.html)：地球の表面積は約5.10億 km²。同じ面積の正方形なら一辺約22,585 km。日本の面積を同じ縮尺の正方形にして見比べます。 日本は2024年10月1日時点で377,975.64 km²、地球表面の約0.0741%。
-
-- 展示48 [地球の表面、海は何マス？](https://djnaoyaman.github.io/earthnumber/land-ocean-area.html)：地球の表面を同じ広さの100マスにすると、約71マスが海。並べ方を変えて、海と残りの面積を見比べよう。
-
-- 展示49 [地球は、どれだけつぶれている？](https://djnaoyaman.github.io/earthnumber/earth-flattening.html)：赤道と極までの半径の差は約21.4 km。ハーフマラソンとほぼ同じ差を、実際の比と30倍の図で見比べます。
-
-- 展示50 [海の高さの基準は、どこでも同じ？](https://djnaoyaman.github.io/earthnumber/geoid-height.html)：東京付近では＋36.4 m、インド洋では−102.6 m。地球を表す楕円体と、平均海面に近い基準面の差を3地点で比べます。
-
-- 展示51 [地球を離れるには、どれくらいの速さ？](https://djnaoyaman.github.io/earthnumber/earth-escape.html)：地表で約11.2 km/s。地球だけの重力を考え、同じ場所で速さや向きを変えたときの軌道を比べます。
-
-- 展示52 [同じ1 kgでも、重さは変わる？](https://djnaoyaman.github.io/earthnumber/normal-gravity.html)：赤道と北極で、同じ1 kgを引く力は約5.3 g相当違います。緯度と高さを切り替えて比べます。
-
-- 展示57 [空気100マス、何でできている？](https://djnaoyaman.github.io/earthnumber/air-composition.html)：空気を100マスで表すと、乾いた空気のうち窒素は約78マス、酸素は約21マス。水蒸気を加えると、それぞれの割合と図が一緒に変わります。
-
-- 展示58 [空気１立方メートルの重さ](https://djnaoyaman.github.io/earthnumber/air-density.html)：同じ1 m³でも、乾いた空気の質量は温度と気圧で変わります。20 °Cでは約1.204 kg、−10 °Cでは約1.341 kg。二つの同じ大きさの空間と点の数で比べます。
+- [008 森林面積の減少と陸・海のCO₂吸収量はどう違う？](https://djnaoyaman.github.io/earthnumber/forest-carbon-budget.html) — 2015〜2025年の世界の森林面積の年平均純減と、2025年の陸と海の二酸化炭素の純吸収量の推計を、面積と重さに分けて読み解きます。
+- [018 人工物と生き物、どちらが重い？世界の乾燥質量を比較](https://djnaoyaman.github.io/earthnumber/human-made-mass.html) — 使われている建物や道路などの固体人工物と、生き物全体の重さが並んだのは2020年ごろとの推計です。水分を除いた質量を面積で比べます。
+- [019 世界で1年に使うプラスチックをひもにしたら地球何周？](https://djnaoyaman.github.io/earthnumber/plastic-use.html) — 2019年に世界で使った4.6億トンのプラスチックを、密度950kg/m³の丸いひもにすると仮定。直径を変えると、赤道を何周できるでしょう。
+- [128 世界人口約83億人が一か所に立つには、どれだけの面積が必要？](https://djnaoyaman.github.io/earthnumber/world-population-standing-area.html) — 2026年の世界推計人口に、1人ずつ50 cm四方を割り当てると、一辺約45.6 kmの正方形になります。1人分の広さを変えて、地図に重ねてみましょう。
+- [131 窒素固定は自然と人間の活動でどれくらい違う？](https://djnaoyaman.github.io/earthnumber/global-nitrogen-fixation.html) — 大気中の窒素が別の化合物に変わる量は、2010年ごろの世界の推計で自然の働きも人間の活動も年約2億トン。六つの内訳を見比べます。

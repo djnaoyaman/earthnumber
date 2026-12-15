@@ -150,7 +150,7 @@
     const item=sequence[index];
     $('lessonNo').textContent=String(item.no).padStart(3,'0')+'　'+labels.level[item.level]+' ／ '+labels.genre[item.genre];
     $('prompt').textContent=item.question;
-    const source=new URL(item.link.href);
+    const source=new URL(item.el.dataset.experiment||item.link.href,location.href);
     source.searchParams.set('detail',String(item.no));
     $('visit').href=source.href;
     $('copyQuestion').textContent='この問いを共有';
@@ -170,7 +170,8 @@
     if(sequence[index+step]){index+=step;slide();}
   }
   $('copyQuestion').onclick=async()=>{
-    const u=classification();u.search='';u.searchParams.set('show',String(sequence[index].no));
+    const u=new URL(sequence[index].link.getAttribute('href'),document.querySelector('link[rel="canonical"]')?.href||location.href);
+    u.search='';u.hash='';
     try {
       await navigator.clipboard.writeText(u.href);
       $('copyQuestion').textContent='コピーしました';
