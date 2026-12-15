@@ -64,11 +64,12 @@ function breadcrumbHTML(trail){return trail.length?'<nav class="seo-breadcrumb" 
 function fieldsHTML(){return '<section class="seo-fields" aria-labelledby="seo-fields-heading"><h2 id="seo-fields-heading">8つの分野から、地球をたどる。</h2><ul>'+Object.entries(catalog.genres).map(([g,n])=>`<li><a href="genre-${g}.html"><span>${catalog.exhibits.filter(x=>x.genre===g).length} 展示</span><strong>${esc(n)} ↗</strong></a></li>`).join('')+'</ul></section>';}
 function relatedHTML(m){
  const x=m.exhibit;
- if(!x||x.page)return''; // New standalone pages already contain curated related links.
+ if(!x||x.page||x.reading)return''; // New standalone pages already contain curated related links.
  const list=catalog.exhibits.filter(y=>y.genre===x.genre&&y.number!==x.number);
  const position=list.findIndex(y=>y.number>x.number);
  const from=position<0?Math.max(0,list.length-3):Math.min(position,Math.max(0,list.length-3));
- const related=list.slice(from,from+3);
+ const connections={37:[5,31,24],41:[42,144,198],42:[41,140,145],175:[208,43,176],208:[175,201,43],53:[52,56,138],110:[108,5,37],168:[143,164,165]};
+ const related=connections[x.number]?.map(n=>catalog.exhibits[n-1]) || list.slice(from,from+3);
  return '<aside class="seo-related" aria-labelledby="seo-related-heading"><h2 id="seo-related-heading">'+esc(catalog.genres[x.genre])+'を、もう少し。</h2><ul>'+related.map(y=>`<li><a href="${esc(pageOf(y))}"><span>展示 ${String(y.number).padStart(3,'0')}</span><strong>${esc(y.question)}</strong></a></li>`).join('')+`</ul><p><a href="genre-${x.genre}.html">この分野をすべて見る ↗</a>　制作 <a href="author.html">宮崎直哉</a> ／ Earth Number</p></aside>`;
 }
 function cleanHead(h){
@@ -93,10 +94,10 @@ for(const file of fs.readdirSync(root).filter(n=>n.endsWith('.html')).sort()){
  let html=stripBlock(stripBlock(original,'SEO:NAV'),'SEO:RELATED');
  html=html.replace(/<head\b([^>]*)>([\s\S]*?)<\/head>/i,(_,a,h)=>'<head'+a+'>'+cleanHead(h)+'</head>');
  // Refresh shared navigation code without touching the discovery-owned body.
- if(!m.exhibit?.page&&!m.genre)html=html.replace(/(<script\b[^>]*\bsrc=["'])(app|catalog|share|en-plate|catalog-data)\.js(?:\?[^"']*)?(["'])/gi,(_,a,name,z)=>a+name+'.js?v=seo-20261215'+z);
+ if(!m.exhibit?.page&&!m.exhibit?.reading&&!m.genre)html=html.replace(/(<script\b[^>]*\bsrc=["'])(app|catalog|share|en-plate|catalog-data)\.js(?:\?[^"']*)?(["'])/gi,(_,a,name,z)=>a+name+'.js?v='+(['index.html','exhibits.html'].includes(file)?'edition216':'seo-20261215')+z);
  // Preserve historical brand dates; visible catalog counts are current.
  html=html.replace(/全(?:31|34|35|43|52|\d+)展示を見る/g,'全'+total+'展示を見る');
- if(!m.exhibit?.page&&!m.genre){
+ if(!m.exhibit?.page&&!m.exhibit?.reading&&!m.genre){
   const nav=block('SEO:NAV',breadcrumbHTML(trail));
   if(/<main\b/i.test(html))html=html.replace(/<main\b/i,nav+'\n<main');
  }else{
@@ -118,7 +119,7 @@ for(const file of fs.readdirSync(root).filter(n=>n.endsWith('.html')).sort()){
   page.mainEntity={'@id':url+'#learning-resource'};
   const x=m.exhibit;
   const learning={'@type':'LearningResource','@id':url+'#learning-resource',url,name:x.question,description:m.description,inLanguage:'ja',image:{'@id':url+'#image'},author:{'@id':person},creator:{'@id':person},isPartOf:{'@id':website},mainEntityOfPage:{'@id':url+'#page'},learningResourceType:'インタラクティブな科学展示',educationalLevel:catalog.levels[x.level].name,about:{'@type':'Thing',name:catalog.genres[x.genre]},isAccessibleForFree:true,dateModified:lastmod};
-  const sources=[...html.matchAll(/<a\b[^>]*>/gi)].map(z=>attrs(z[0])).filter(a=>/^https:\/\//.test(a.href||'')&&!a.href.startsWith(base)&&(x.page||/source|reference|citation/.test(a.class||''))).map(a=>a.href);
+  const sources=[...html.matchAll(/<a\b[^>]*>/gi)].map(z=>attrs(z[0])).filter(a=>/^https:\/\//.test(a.href||'')&&!a.href.startsWith(base)&&(x.page||x.reading||/source|reference|citation/.test(a.class||''))).map(a=>a.href);
   if(sources.length)learning.citation=[...new Set(sources)];
   graph.push(learning);
  }else if(m.genre)page.mainEntity=listFor(catalog.exhibits.filter(x=>x.genre===m.genre));
@@ -133,7 +134,7 @@ for(const file of fs.readdirSync(root).filter(n=>n.endsWith('.html')).sort()){
 outputs.set(stateFile,JSON.stringify(state,null,2)+'\n');
 outputs.set('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+pages.map(p=>`  <url><loc>${esc(p.url)}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n')+'\n</urlset>\n');
 const manifest=JSON.parse(read('site.webmanifest'));manifest.description=homes['index.html'].description;outputs.set('site.webmanifest',JSON.stringify(manifest,null,2)+'\n');
-const release=JSON.parse(read('release.json'));Object.assign(release,{release:'2026-12-15-search-and-sharing',exhibits:total,basic:count('basic'),advanced:count('advanced'),genres:Object.keys(fields).length,seo:{pages:pages.length,exhibitPages:total,shareCards:fs.readdirSync(path.join(root,'assets/og')).filter(x=>x.endsWith('.png')).length}});outputs.set('release.json',JSON.stringify(release,null,2)+'\n');
+const release=JSON.parse(read('release.json'));Object.assign(release,{release:'2026-12-15-edition-216',exhibits:total,basic:count('basic'),advanced:count('advanced'),genres:Object.keys(fields).length,seo:{pages:pages.length,exhibitPages:total,shareCards:fs.readdirSync(path.join(root,'assets/og')).filter(x=>x.endsWith('.png')).length}});outputs.set('release.json',JSON.stringify(release,null,2)+'\n');
 const llms=['# Earth Number','',`> 数字から、地球を感じる。${total}の展示を動かして比べる日本語の科学図鑑。`,'','## 主要なページ','',`- [展示一覧](${base}exhibits.html) — 基本的知識${count('basic')}件・発展的知識${count('advanced')}件。分類は編集上の学習目安。`,`- [作者と作品](${base}author.html)`,`- [展示本文のテキスト](${base}llms-full.txt)`,'','## 数字を引用するときに','', '- 対象年、単位、計算条件、推定幅を本文の出典と一緒に確認してください。','- 動く値は表示された条件による計算であり、実況やライブ観測ではありません。','- 地球全体と地殻、元素と鉱物、総質量と回収可能な資源量は区別します。','- 同じサイトの案内を機械でも読めるようにした索引です。',''];
 for(const [g,n]of Object.entries(catalog.genres)){
  llms.push(`## [${n}](${base}genre-${g}.html)`,'');

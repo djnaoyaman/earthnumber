@@ -126,13 +126,19 @@
       label(161,286,'地球と大気',22,K),
       on?'地球全体の大気は約5,100兆トン。水蒸気の量などで少し変わります。青い層は模式図です。':'地球を包む空気を、すべて集めてはかりに載せると？ 青い層の厚さは強調しています。','大気だけを量る');
   scene[15]=on=>{
-    const strand=(flip)=>path('M40 135'+repeat(5,()=>`q27 ${flip*100} 54 0t54 0`),flip===1?B:K,5);
-    const knot=repeat(50,i=>{const y=50*Math.sin(i*Math.PI/5),x=40+10.8*i;return path(`M${x} ${135-y}v${y*2}`,G,3);})+strand(1)+strand(-1);
-    return flat(on?
-      globe(80,138,43)+sun(637,138,40)+label(80,222,'地球',23)+label(637,222,'太陽',23)+
-      repeat(33,i=>path(`M146 ${38+6*i}H565q3 1.5 0 3H146`,B,2))+path('M146 236h336',B,2)+label(356,284,'約33.4往復分',28):
-      group(knot,'translate(50 0)')+label(360,51,'細胞1個の核のDNA')+mark(90,223,540)+label(360,268,'伸ばすと約2 m',27),
-      on?'5兆個分なら約100億km。地球と太陽の間を約33.4往復する長さです。細胞数は仮定です。':'核に約2 mのDNAが入った細胞が、仮に5兆個あったら？ 全部つないでみましょう。','5兆個分をつなげる');
+    const nucleus=disk(150,128,100,L,B,3)+disk(150,128,92,N,B,1);
+    const loop=i=>{
+      const t=i*Math.PI/180,r=57+21*Math.sin(7*t)+6*Math.cos(13*t);
+      return [(150+r*Math.cos(3*t)).toFixed(1),(128+r*Math.sin(3*t)).toFixed(1)];
+    };
+    const coil=path('M'+repeat(360,i=>loop(i).join(' ')+' ')+'Z',B,3.5)+
+      repeat(18,i=>disk(...loop(i*20),5,W,B,2));
+    const strand=repeat(2,i=>path('M328 132'+repeat(4,()=>'q22 '+(i?77:-77)+' 44 0t44 0'),i?B:'#6692e5',5));
+    const km=repeat(20,i=>path('M'+(327+72*(i%5))+' '+(82+32*Math.floor(i/5))+'h61',B,9,N,draw));
+    return flat(nucleus+coil+mark(50,248,200)+label(150,288,on?'核の直径 6 cm':'核の直径 6 µm',26)+
+      (on?label(501,42,'1万倍に拡大',25,K)+km+label(501,218,'横線1本で 1 km',23,K)+label(501,283,'DNA 約20 km',42):
+        label(504,56,'核の中のDNA',25,K)+strand+mark(328,202,352)+label(504,267,'約2 m',46)),
+      on?'直径6 cmの球に、約20 kmのDNA。時速4 kmで端まで歩くと5時間です。核と横線は別の縮尺で描いています。':'ヒトの細胞の核を一つ。直径が6 µmの核に、全長約2 mのDNAが収まっています。図は核とDNAを別々の縮尺で描いた例です。','核とDNAを1万倍にする');
   };
   scene[16]=on=>{
     const icons=[
@@ -159,13 +165,17 @@
       on?'2020年ごろ、どちらも約1.1兆トンとの推定です。四角の面積は水分を除いた重さを表します。':'植物や動物、微生物を合わせた重さと、使われている建物や道路などの重さ。水分を除くと？','乾燥質量で比べる');
   };
   scene[19]=on=>{
-    const count=1538/100;
-    return flat(globe(145,142,103)+path('M41 142C41 206 249 206 249 142',B,8)+label(145,281,'赤道 約40,075 km',21,K)+
-      (on?repeat(16,i=>{const x=328+i%4*95,y=43+59*Math.floor(i/4);
-        return i<15?disk(x,y,22,N,B,5):disk(x,y,22,N,G,5)+path(`M${x} ${y-22}a22 22 0 0 1 ${22*Math.sin((count-i)*2*Math.PI)} ${22*(1-Math.cos((count-i)*2*Math.PI))}`,B,5);
-      })+label(471,281,'1つの輪で100周分',22):
-      repeat(9,i=>path(`M347 ${86+i*9}h214`,i===8?B:L,8))+disk(561,122,40,L,B,3)+mark(521,122,80)+label(469,220,'直径 10 cm',28)),
-      on?'赤道を約1,538周。2019年の世界使用量4.6億トンを密度950 kg/m³で換算した例です。':'2019年に世界で使ったプラスチックを、直径10 cmのすき間のない丸いひもにします。','赤道に巻きつける');
+    const rows=[['再生',9,B],['焼却',19,'#618edb'],['埋め立て',50,'#b9d4ff'],['管理外',22,'#354260']];
+    const grid=repeat(100,i=>{
+      const fill=on?rows[i<9?0:i<28?1:i<78?2:3][2]:(i<15?B:G);
+      return box(32+i%10*25,13+Math.floor(i/10)*25,21,21,fill);
+    });
+    return flat(grid+label(155,291,'1マスが重さの1％',23,K)+
+      (on?repeat(4,i=>{
+        const [name,pct,color]=rows[i],y=62+i*61;
+        return box(333,y-23,23,23,color)+label(376,y,name,28,i?K:B,'start')+label(676,y,pct+'％',i?33:48,i?K:B,'end');
+      }):label(495,77,'再生のために回収',30)+label(495,169,'約15％',70)+label(495,235,'世界全体・2019年',24,K)),
+      on?'再生できたのは約9％。集めた15マスのうち、約6マス分は選別などで取り除かれました。管理外には野焼きや不法投棄などが含まれます。':'2019年、世界のプラスチックごみの重さを100マスにすると、再生のために集めたのは約15マス。全部が再生できたでしょうか。','ごみの行方を見る');
   };
   scene[20]=on=>{
     const cube=(x,y)=>group(path('M0 -56L51 -28V30L0 58L-51 30V-28Z',B,2,L)+path('M-51 -28L0 0L51 -28V30L0 58V0',B,2,B)+

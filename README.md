@@ -2,7 +2,7 @@
 
 Interactive Japanese science atlas. Buildless static HTML/CSS/JavaScript in the repository root.
 
-- 208 exhibits, each with its own searchable and shareable HTML page. There are 223 indexable pages, including eight subject guides. The original 31 home-page experiments and three experiments in `discoveries.html` retain their fragment addresses.
+- 216 exhibits, each with its own searchable and shareable HTML page. There are 231 indexable pages, including eight subject guides. The original 31 home-page experiments and three experiments in `discoveries.html` retain their fragment addresses.
 - Author page: `author.html`. Profile/portfolio text adapted from the existing gooooooooood expression author page source available in the workspace.
 - Brand assets: supplied MINERALion JPEG and THEMAROX PDF; whitespace cropped, artwork and aspect ratio preserved. Footer links to official sites.
 - First view and projection use #0033AD on white, #E9F2FF, #DCE0E0 and black. Detailed experiments retain material and phenomenon colors.
@@ -31,7 +31,7 @@ Published with GitHub Pages from `main` / repository root. Every push to `main` 
 
 ## Exhibit catalog
 
-The [index](https://djnaoyaman.github.io/earthnumber/exhibits.html) lists 208 questions in eight fields. The two reading levels (132 basic, 76 advanced) are editorial recommendations. Keep established numbers and URLs stable. `catalog-data.js` feeds the menu, question screens, and generated static listing. Run `node scripts/build-exhibits.cjs` after catalog edits, followed by `node scripts/build-exhibits.cjs --check`.
+The [index](https://djnaoyaman.github.io/earthnumber/exhibits.html) lists 216 questions in eight fields. The two reading levels (138 basic, 78 advanced) are editorial recommendations. Keep established numbers and URLs stable. `catalog-data.js` feeds the menu, question screens, and generated static listing. Run `node scripts/build-exhibits.cjs` after catalog edits, followed by `node scripts/build-exhibits.cjs --check`.
 
 ## Search and sharing
 
@@ -63,7 +63,7 @@ The `Search and sharing review` workflow checks these contracts on pushes to
 ## Classroom view
 
 - Use `exhibits.html?show=87` to open the lake comparison. R changes the drawing, arrows move between questions in the current set, and Escape closes the view. A shared question reopens before the answer. Free text stays out of copied URLs.
-- Each number has a function in `en-scenes-1.js` through `en-scenes-6.js`. Ranges are 1–34, 35–69, 70–103, 104–138, 139–173 and 174–208. Supply both states as SVG geometry, a concise note and the action label. Preserve units, dates, estimates and scale. Reference data and citations stay in the full experiment.
+- Each number has a function in `en-scenes-1.js` through `en-scenes-7.js`. Ranges are 1–34, 35–69, 70–103, 104–138, 139–173 174–208 and 209–216. Supply both states as SVG geometry, a concise note and the action label. Preserve units, dates, estimates and scale. Reference data and citations stay in the full experiment.
 - `en-art.js` provides the drawing for both the index dialog and `en-plate.js`. Set `data-items` to the page's exhibit numbers. Load catalog, drawing helpers and matching scene script before the plate. Add any new scene script to the index too. Keep full content in the HTML for script-free browsers. Use `?detail=87` before the existing fragment to open the experiment directly.
 - Browser checks from the project root with Playwright and Chromium installed (optional `CHROME_PATH`): `node tests/classroom-index.cjs` and `node tests/classroom-pages.cjs`. These exercise the index, slides and all pages without sending analytics.
 
@@ -78,3 +78,7 @@ Native scrollbar-gutter reservation keeps menu open/close width stable.
 
 Regression checks: `node tests/stable-layout.cjs` and `node tests/menu-ux.cjs`.
 Browser checks are separate; source tests alone do not prove mobile correctness.
+
+## Editorial selection
+
+The first twelve questions link to their canonical pages from `index.html#selection`. The catalog stays in numerical order. Its `indexOrder` keeps related questions together and places three supplemental records last. The three sequences are 005/031/037, 041/042 and 208/175. All numbers remain searchable. Source notes for 209–216 live in `data/readings-209.json` and their two-state illustrations in `en-scenes-7.js`. Build with the commands above.

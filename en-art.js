@@ -1,4 +1,4 @@
-/* Only the six local, reviewed drawing modules supply SVG to these frames. */
+/* Only the seven local, reviewed drawing modules supply SVG to these frames. */
 (() => {
   'use strict';
   window.ENScenes = Object.create(null);

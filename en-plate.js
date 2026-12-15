@@ -27,7 +27,7 @@
     .details{font-weight:600;font-size:15px}
     .detailLink{border-bottom:1px solid var(--blue)}
     .main{text-align:center;align-self:center;padding:clamp(14px,2.6svh,46px) 0}
-    h1,h2{font:600 clamp(28px,min(3.3vw,5.2svh),53px)/1.45 Helvetica,Arial,"Yu Gothic",YuGothic,"Noto Sans CJK JP",sans-serif;letter-spacing:.005em;text-wrap:balance;max-width:26em;margin:auto}
+    h1,h2{font:600 clamp(28px,min(3.3vw,5.2svh),53px)/1.45 Helvetica,Arial,"Yu Gothic",YuGothic,"Noto Sans CJK JP",sans-serif;letter-spacing:.005em;text-wrap:balance;word-break:auto-phrase;max-width:26em;margin:auto}
     .picture{width:min(100%,106svh,1040px);margin:clamp(10px,2.4svh,40px) auto}
     .note{font-size:clamp(16px,min(1.65vw,2.7svh),25px);line-height:1.72;max-width:40em;margin:0 auto 2.4svh;color:#000;text-wrap:balance;overflow-wrap:anywhere}
     .act{font-size:clamp(16px,min(1.5vw,2.5svh),22px);font-weight:600;background:var(--blue);color:#fff;padding:12px 30px;line-height:1.5;min-width:208px;min-height:52px;gap:1em}
@@ -41,7 +41,7 @@
       .act{padding:9px 24px;min-height:46px}
     }
     @media(max-width:760px){
-      article{width:92%;min-height:clamp(490px,calc(100svh - 72px),820px)}
+      article{width:92%;min-height:clamp(490px,calc(100svh - 108px),820px)}
       .line,nav,.details{font-size:13px;gap:6px;padding:6px 0}
       .main{padding:24px 0}.number{font-size:16px}.label,.links{gap:9px}
       .picture{margin:clamp(24px,4.4svh,42px) auto}
@@ -81,7 +81,7 @@
        </div>
        <nav aria-label="展示${number(n)}の移動">
          <button type="button" class="details" aria-expanded="false">もっと詳しく・出典 ↓</button>
-         <div class="links"><a href="exhibits.html?page=${Math.ceil(n/12)}#results">展示一覧</a>
+         <div class="links"><a href="exhibits.html?page=${Math.ceil((EARTH_CATALOG.indexOrder ? EARTH_CATALOG.indexOrder.indexOf(n)+1 : n)/12)}#results">展示一覧</a>
          ${next?'<a class="forward" href="'+pageOf(next)+'">次の展示 '+number(n+1)+' →</a>':'<a href="index.html">地球の数字へ ↗</a>'}</div>
        </nav>
      </article>`;

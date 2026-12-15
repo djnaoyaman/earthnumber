@@ -304,7 +304,7 @@ for (const id of ['moon-recession', 'rain-volume', 'ocean-pressure']) expect(doc
 try {
   const catalog = JSON.parse(read('catalog-data.js').replace(/^\s*const\s+EARTH_CATALOG\s*=\s*/, '').replace(/;\s*$/, ''));
   const pages = new Set();
-  expect(catalog.exhibits.length === 208, 'catalog-data.js', 'expected the complete 208-exhibit catalog');
+  expect(catalog.exhibits.length === 216, 'catalog-data.js', 'expected the complete 216-exhibit catalog');
   for (const [i, item] of catalog.exhibits.entries()) {
     stats.exhibits++;
     expect(item.number === i + 1, 'catalog-data.js', `non-contiguous exhibit number ${item.number}`);

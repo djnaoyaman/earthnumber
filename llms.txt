@@ -1,10 +1,10 @@
 # Earth Number
 
-> 数字から、地球を感じる。208の展示を動かして比べる日本語の科学図鑑。
+> 数字から、地球を感じる。216の展示を動かして比べる日本語の科学図鑑。
 
 ## 主要なページ
 
-- [展示一覧](https://djnaoyaman.github.io/earthnumber/exhibits.html) — 基本的知識132件・発展的知識76件。分類は編集上の学習目安。
+- [展示一覧](https://djnaoyaman.github.io/earthnumber/exhibits.html) — 基本的知識138件・発展的知識78件。分類は編集上の学習目安。
 - [作者と作品](https://djnaoyaman.github.io/earthnumber/author.html)
 - [展示本文のテキスト](https://djnaoyaman.github.io/earthnumber/llms-full.txt)
 
@@ -94,6 +94,7 @@
 - [206 地球照とは？ 三日月の暗い部分までうっすら見える理由](https://djnaoyaman.github.io/earthnumber/earthshine-crescent-moon.html) — 地球から見える月の円盤の10％が明るいとき、月から見る地球は約90％が明るく見えます。太陽の光が地球で反射し、月の夜を照らす道のりを図でたどります。
 - [207 夜明け前の三角の光は何？ 黄道光と対日照の違い](https://djnaoyaman.github.io/earthnumber/zodiacal-light.html) — 夜明け前の地平線から斜めに伸びる黄道光と、太陽の反対側の空に淡く浮かぶ対日照。太陽を取り巻くちりが散らす光を、見る方向を変えて比べます。
 - [208 太陽面通過で見える水星の大きさは？ 黒い点を20倍に拡大](https://djnaoyaman.github.io/earthnumber/mercury-solar-transit.html) — 見かけの直径を太陽は約1,900秒角、水星は約10秒角とした例では、水星の幅は太陽の約190分の1。太陽全体の図で黒い点を探し、周りを拡大して見ます。
+- [214 月の軌道より遠くまで伸びる地球の磁気圏尾部](https://djnaoyaman.github.io/earthnumber/earth-magnetotail.html) — 月が地球の「しっぽ」の中を通ることがあります。月の軌道と、探査機ジオテイルが地球の磁気圏を調べた遠い場所を、地球の半径をものさしにして比べます。
 
 ## [大気・気象](https://djnaoyaman.github.io/earthnumber/genre-air.html)
 
@@ -124,6 +125,7 @@
 - [139 空はなぜ青く、夕焼けは赤い？ 光の波長とレイリー散乱](https://djnaoyaman.github.io/earthnumber/sky-light-scattering.html) — 空気の分子による散乱の起こりやすさは、波長450 nmの青い光が650 nmの赤い光の約4.35倍。昼と夕方で光が大気を通る道のりを比べます。
 - [141 オーロラの高さは何キロ？ 上空の巻雲と比べよう](https://djnaoyaman.github.io/earthnumber/aurora-height.html) — 緑のオーロラが光るのは地上約100〜200 km。空高く浮かぶ温帯の巻雲を同じ目盛りに置き、地表に近い部分を拡大して高さの差を見ます。
 - [195 富山湾の蜃気楼はなぜ起こる？ 魚津から見える逆さの街](https://djnaoyaman.github.io/earthnumber/toyama-bay-mirage.html) — 魚津から約8.5 km先の黒部市生地の港。いつもの景色と屋根の上に逆さの街が現れた日を比べ、温度の違う空気の層で光が曲がる様子を図でたどります。
+- [212 大気の川が運ぶ水蒸気はミシシッピ川の何倍？](https://djnaoyaman.github.io/earthnumber/atmospheric-river.html) — 細長い帯になって上空を移動する水蒸気。大気の川が運ぶ水の量を、同じ時間にミシシッピ川の河口を流れる水の量と比べます。特に強いときは何倍になるでしょう。
 
 ## [海洋・水循環](https://djnaoyaman.github.io/earthnumber/genre-water.html)
 
@@ -152,6 +154,7 @@
 - [092 水の密度が最大になるのは何度？4℃から氷までの体積変化](https://djnaoyaman.github.io/earthnumber/water-temperature-density.html) — 同じ1kgの真水でも、体積が最も小さくなるのは約4℃です。0℃まで冷やす間のわずかな膨張と、氷になったときの体積の差を二つの目盛りで比べます。
 - [093 海嶺から離れるほど海底は古くなる？海洋底拡大のしくみ](https://djnaoyaman.github.io/earthnumber/ocean-floor-age.html) — 海嶺で生まれた岩が、左右へ一定の速さで動く模型です。片側に年2cmと年5cmで広がる二つの海底で、2,000万年前の岩の位置を探します。
 - [130 世界の取水量はどれくらい？ 農業・工業・生活用水の割合](https://djnaoyaman.github.io/earthnumber/world-freshwater-withdrawals.html) — 2022年に世界で川や地下から取り出した水は約4,000 km³。そのうち農業用は72％です。自然に補われる水の量と比べ、取水量の内訳を拡大して見ます。
+- [213 海中の音を遠くに運ぶSOFAR層と1,450 kmの実験](https://djnaoyaman.github.io/earthnumber/ocean-sound-channel.html) — 深い海で鳴らした低い音を、約1,450 km先の水中マイクが捉えました。水温と水圧がつくる音の通り道「SOFAR層」をたどり、届くまでの時間を見積もります。
 
 ## [地形・地球内部](https://djnaoyaman.github.io/earthnumber/genre-geology.html)
 
@@ -191,6 +194,8 @@
 - [161 火星のマリネリス峡谷はグランドキャニオンの何倍？](https://djnaoyaman.github.io/earthnumber/mars-earth-canyons.html) — 火星の峡谷群の全長約3,870 kmと、地球の川に沿って測った約446 km。測り方の違いを押さえ、長さ、最大幅、深さを同じ目盛りで見比べます。
 - [193 砂漠の石がひとりでに動くのはなぜ？ デスバレーの薄氷](https://djnaoyaman.github.io/earthnumber/death-valley-sailing-stones.html) — 乾いた湖底に長い跡を残す石。冬の朝、浅くたまった水に張った厚さ数ミリの氷が、風や水の流れで石を押す様子を4枚の連続写真で追います。
 - [194 方位磁針の北と真北の違いは？ 磁気偏角と1 km先のずれ](https://djnaoyaman.github.io/earthnumber/true-north-magnetic-north.html) — 東京付近で磁北が真北より西に7°40′傾く例では、磁北へ1 km進むと真北の線から西へ約133 mずれます。場所や時期で変わる角度の差を距離に換算します。
+- [209 月の引力で地面が動く？ 地球潮汐と30 cmの定規](https://djnaoyaman.github.io/earthnumber/solid-earth-tide.html) — 潮の満ち引きは陸でも起きます。月と太陽の引力で足もとの地面はどれほど上下するのか。街ごと動く地面に、教室で使う30 cmの定規を重ねます。
+- [211 コラ半島の超深度掘削孔を直径1 mの地球儀に縮めると？](https://djnaoyaman.github.io/earthnumber/kola-borehole.html) — ロシアのコラ半島で、人が掘り進んだ深さは12,262 m。直径1 mの地球儀に同じ縮尺で穴をあけたら、どこまで届くでしょう。地表を拡大して確かめます。
 
 ## [元素・物質](https://djnaoyaman.github.io/earthnumber/genre-matter.html)
 
@@ -199,7 +204,7 @@
 - [031 地球の重さを100kgとすると鉄は何kg含まれる？](https://djnaoyaman.github.io/earthnumber/iron-in-earth.html) — 中心の核や岩の中にある鉄まで合わせると、地球100kgあたり約32.1kg。地球全体の組成モデルで、鉄やマグネシウムなどの割合を比べます。
 - [037 大陸の地殻と地球全体の元素組成は？鉄の割合を比較](https://djnaoyaman.github.io/earthnumber/crust-earth-elements.html) — 同じ100kgの中にある鉄は、大陸の地殻で約5.2kg、核まで含む地球全体で約32.0kg。酸素やケイ素、マグネシウムの量も比べられます。
 - [108 モース硬度の1段階は、どの鉱物でも同じ硬さの差？](https://djnaoyaman.github.io/earthnumber/mohs-hardness.html) — 蛍石と燐灰石をこすり、粉をぬぐうと、どちらに溝が残るでしょう。ひっかき傷で決まるモース硬度の順位を、押し込んで測った硬さと比べます。
-- [110 世界の鉱物は何種類？ 国際鉱物学連合の目録を比べる](https://djnaoyaman.github.io/earthnumber/mineral-species-count.html) — 国際鉱物学連合の目録に載る有効な鉱物は、2026年9月版で6,239種、11月版で6,252種。1粒を1種として並べた図で、二つの版の差を探します。
+- [110 鉱物の種類はどう数える？ 石墨とダイヤモンドの違い](https://djnaoyaman.github.io/earthnumber/mineral-species-count.html) — 石墨もダイヤモンドも炭素からできています。結晶構造が違うと、硬さはどう変わるでしょう。国際鉱物学連合の目録で鉱物種の数も確かめます。
 - [111 岩石の年代を測る「時計」とは？ ウランとトリウムの半減期](https://djnaoyaman.github.io/earthnumber/radiometric-half-life.html) — ウラン238、ウラン235、トリウム232。最初の量をそれぞれ100％とし、経過時間を動かして、もとの原子が半分になるまでの時間を比べます。
 
 ## [物理・エネルギー](https://djnaoyaman.github.io/earthnumber/genre-physics.html)
@@ -213,10 +218,11 @@
 - [133 水平線までの距離は何キロ？ 目の高さと地球の丸み](https://djnaoyaman.github.io/earthnumber/horizon-distance.html) — 海面から目の高さが1.5 mなら、水平線まで約4.4 km。光の屈折を省いた球形の地球で、見晴らしのよい場所に上がるとどこまで遠くが見えるか試します。
 - [135 ドップラー効果とは？ 列車の警笛が通過後に低く聞こえる理由](https://djnaoyaman.github.io/earthnumber/doppler-pitch.html) — 700 Hzの音を出し続ける音源を動かすと、前では音の波が詰まり、後ろでは広がります。速さを変えて、波の間隔と聞こえる音の高さを比べます。
 - [138 月面で羽とハンマーを落とすと？ アポロ15号の落下実験](https://djnaoyaman.github.io/earthnumber/lunar-feather-drop.html) — 軽い羽と重いハンマーを同じ高さから放したら、どちらが先に着くでしょう。空気抵抗を除いた模型で、地球と月での落下時間を比べます。
+- [215 GPS衛星と地上の時計は1日で何秒ずれる？](https://djnaoyaman.github.io/earthnumber/gps-clock-drift.html) — 地上とGPS衛星に同じ時計を置くと、1日でどれだけずれるでしょう。高度の違いで進む分と、高速で移動して遅れる分を、100万分の1秒刻みの目盛りで比べます。
 
 ## [生命・生態系](https://djnaoyaman.github.io/earthnumber/genre-life.html)
 
-- [015 細胞のDNAをつなぐと地球と太陽の間を何往復できる？](https://djnaoyaman.github.io/earthnumber/dna-length.html) — 核に約2mのDNAが入った細胞が、仮に5兆個あるとします。一本につなぐと約100億kmになる長さを、地球と太陽の間の往復回数で表します。
+- [015 細胞の核に収まるDNAの長さを、直径6 cmに拡大すると？](https://djnaoyaman.github.io/earthnumber/dna-length.html) — ヒトの細胞の核を、手のひらに乗る直径6 cmの球に拡大。中に収まったDNAも同じ倍率で大きくしたら、端から端まで歩いて何時間かかるでしょう。
 - [016 世界の哺乳類の重さは？人・家畜・野生の炭素量を比較](https://djnaoyaman.github.io/earthnumber/mammal-biomass.html) — 世界の哺乳類の体に含まれる炭素のうち、人と家畜が約95.8％。2018年の研究の推定値を使い、三つのグループの炭素の質量を面積で比べます。
 - [017 地球の生物は何割の種が記載済み？真核生物の推定種数](https://djnaoyaman.github.io/earthnumber/described-species.html) — 動物や植物などの真核生物は、どれだけの種が記録されていたのでしょう。2011年の研究による記載済みと未記載の割合を、葉100枚で表します。
 - [028 巨大なキノコの菌糸はどこまで広がる？オレゴンの森の例](https://djnaoyaman.github.io/earthnumber/largest-fungus.html) — 米国オレゴン州の森で、同じ菌の個体が約9.65km²の範囲で見つかりました。離れた場所に生えたキノコが地下の菌糸でつながる様子を図でたどります。
@@ -238,11 +244,13 @@
 - [125 葉の気孔は1平方ミリにいくつ？ シロイヌナズナの観察](https://djnaoyaman.github.io/earthnumber/leaf-stomata.html) — シロイヌナズナの2系統で、葉の表と裏を合わせて調べた結果を比較。二酸化炭素や水蒸気が通る気孔の数と、一つひとつの孔の大きさに注目します。
 - [126 極限環境の生き物、見つかることと増えることの違いは？](https://djnaoyaman.github.io/earthnumber/life-temperature-pressure.html) — 深海で撮影された魚と、高温・高圧の実験で増えた古細菌。深さや温度の記録を手がかりに、生き物の発見、代謝、増殖をどう確かめたかを読み解きます。
 - [127 木の根は樹高と同じくらい深い？ 海岸林のクロマツを測る](https://djnaoyaman.github.io/earthnumber/tree-root-depth.html) — 愛知の海岸林で調べた2本のクロマツ。掘り出した根は、深いほうでも地表から1.26 mでした。地表をそろえ、地上と地中を同じ縮尺で比べます。
+- [210 サハラ砂漠からアマゾンの森へ、砂ぼこりが運ぶリン](https://djnaoyaman.github.io/earthnumber/sahara-amazon-dust.html) — サハラ砂漠から風に乗ってアマゾン流域に降る砂ぼこり。衛星が追った7年間の記録から、森に届くリンの量を1年あたりの重さで見てみましょう。
 
 ## [環境・人間活動](https://djnaoyaman.github.io/earthnumber/genre-environment.html)
 
 - [008 森林面積の減少と陸・海のCO₂吸収量はどう違う？](https://djnaoyaman.github.io/earthnumber/forest-carbon-budget.html) — 2015〜2025年の世界の森林面積の年平均純減と、2025年の陸と海の二酸化炭素の純吸収量の推計を、面積と重さに分けて読み解きます。
 - [018 人工物と生き物、どちらが重い？世界の乾燥質量を比較](https://djnaoyaman.github.io/earthnumber/human-made-mass.html) — 使われている建物や道路などの固体人工物と、生き物全体の重さが並んだのは2020年ごろとの推計です。水分を除いた質量を面積で比べます。
-- [019 世界で1年に使うプラスチックをひもにしたら地球何周？](https://djnaoyaman.github.io/earthnumber/plastic-use.html) — 2019年に世界で使った4.6億トンのプラスチックを、密度950kg/m³の丸いひもにすると仮定。直径を変えると、赤道を何周できるでしょう。
+- [019 世界のプラスチックごみの行方と再生利用率｜2019年](https://djnaoyaman.github.io/earthnumber/plastic-use.html) — 2019年に世界で出たプラスチックごみは約3億5,300万トン。その重さを100マスに分け、リサイクルのために集めた量と、実際に再生できた量を比べます。
 - [128 世界人口約83億人が一か所に立つには、どれだけの面積が必要？](https://djnaoyaman.github.io/earthnumber/world-population-standing-area.html) — 2026年の世界推計人口に、1人ずつ50 cm四方を割り当てると、一辺約45.6 kmの正方形になります。1人分の広さを変えて、地図に重ねてみましょう。
 - [131 窒素固定は自然と人間の活動でどれくらい違う？](https://djnaoyaman.github.io/earthnumber/global-nitrogen-fixation.html) — 大気中の窒素が別の化合物に変わる量は、2010年ごろの世界の推計で自然の働きも人間の活動も年約2億トン。六つの内訳を見比べます。
+- [216 世界の農地に占める耕作地と牧草地の割合｜2024年](https://djnaoyaman.github.io/earthnumber/global-farmland.html) — 世界の農地を100マスにすると、田畑や果樹園が占めるのは何マスでしょう。国連食糧農業機関の2024年の統計から、耕作地と永年採草地・放牧地の広さを比べます。

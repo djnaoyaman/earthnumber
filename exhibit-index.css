@@ -192,3 +192,11 @@ body:not(.readings) :is(header,.hero,.catalog-row,#lesson,#genreFilters,#stage,#
 @media(prefers-reduced-motion:reduce){#picture *{animation:none!important}}
 
 #note,#prompt{text-wrap:balance}
+
+.edition-links{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 12px;border-bottom:1px solid var(--line)}
+.edition-links a{display:inline-flex;align-items:center;font-size:14px;min-height:44px;color:var(--blue)}
+.catalog-role{display:block;color:var(--blue);font-size:12px;letter-spacing:.03em;font-weight:500}
+.catalog-row[data-parent]{background:#f4f8ff;padding-inline-start:clamp(8px,1vw,16px);border-inline-start:2px solid var(--blue)}
+.catalog-row[data-parent] .q,.catalog-row[data-supplement] .q{font-weight:500;font-size:clamp(15px,1.1vw,18px)}
+.catalog-row[data-parent] a{padding-block:9px}
+.catalog-row[data-supplement]{background:#f6f7f8}

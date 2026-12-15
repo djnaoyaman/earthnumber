@@ -27,8 +27,8 @@
   for (const b of filters) if (b.dataset.genre) labels.genre[b.dataset.genre] = b.firstChild.textContent.trim();
   const rows = all('.catalog-row').map(el=>{
     const {level,genre,no,search}=el.dataset;
-    const question=el.querySelector('.q').textContent;
-    return {el,level,genre,no:Number(no),question,text:searchText(question+' '+search),link:el.querySelector('a')};
+    const question=el.querySelector('.q').lastChild.textContent;
+    return {el,level,genre,no:Number(no),question,text:searchText(question+' '+(el.querySelector('.catalog-role')?.textContent||'')+' '+search),link:el.querySelector('a')};
   });
   const field=$('catalogSearch'), dialog=$('stage');
   let level='all',genre='all',page=1,found=[],sequence=[],index=0,opened=false;

@@ -99,3 +99,41 @@
   .home-course-link { padding-inline: 2px; }
   .home-course-cards li+li .home-course-link { border-top: none; }
 }
+
+/* Twelve ways into the collection, with the same scenes as the exhibits. */
+#selection{padding:clamp(36px,5vw,78px) 5%;background:white;color:#0033ad;scroll-margin-top:76px;min-height:0}
+#selection .pick-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:clamp(14px,2vw,25px)}
+#selection h2{font-size:clamp(26px,3.2vw,50px);line-height:1.4;font-weight:600;letter-spacing:-.03em;margin:0;color:inherit}
+#selection a{color:inherit;text-decoration:none}
+#selection .pick-heading a{font-size:clamp(13px,1.3vw,17px);font-weight:600;line-height:2.5}
+#selection .pick-heading a:hover{text-decoration:underline}
+#selection ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 3%;padding:0;margin:0}
+#selection li{display:flex;border-top:1px solid #bed1ee;margin:0;padding:0;min-width:0}
+#selection li:nth-child(-n+3){border-top:2px solid #0033ad}
+#selection li a{padding:16px 4px 23px;width:100%;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+#selection li a:hover,#selection li a:focus-visible{background:#e9f2ff}
+#selection .pick-id{display:flex;justify-content:space-between;align-items:center;font-size:clamp(13px,1.1vw,16px);line-height:1.65;font-weight:600;letter-spacing:.035em;font-variant-numeric:tabular-nums}
+#selection .pick-id>span{font:normal 21px/1 Arial}
+#selection svg{width:100%;height:auto;aspect-ratio:12/5;display:block;fill:#0033ad;color:#0033ad;font-family:Arial,"Yu Gothic",sans-serif;font-weight:600;margin:3% auto}
+#selection strong{font-size:clamp(16px,1.4vw,22px);line-height:1.6;letter-spacing:0;font-weight:600;color:#0a1f5c;text-wrap:pretty}
+#selection li:nth-child(-n+3) strong{font-size:clamp(19px,1.9vw,30px);color:#0033ad}
+@media(max-width:760px){
+ #selection ol{grid-template-columns:1fr}
+ #selection li a{padding:14px 2px 18px;gap:5px}
+ #selection li:nth-child(-n+3) a{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);gap:8px 12px;align-items:center}
+ #selection .pick-id{grid-column:1/-1;font-size:12px}
+ #selection li:nth-child(-n+3) strong{grid-column:1;grid-row:2;font-size:clamp(16px,4.7vw,22px)}
+ #selection svg{grid-column:2;grid-row:2}
+}
+
+#selection .pick-id .pick-subject{display:inline;font:inherit;letter-spacing:inherit}
+#selection strong{word-break:auto-phrase}
+@media(max-width:760px){
+ #selection li:nth-child(-n+3) a{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+ #selection svg text{display:none}
+ #selection li:nth-child(3) svg{width:155%;max-width:none;justify-self:start;transform:translateX(8%);margin:0}
+ #selection li:nth-child(3) a{overflow:hidden}
+ #selection li:nth-child(3) svg>:not(g){display:none}
+}
+
+@media(max-width:760px){body .back-to-top.over-selection{display:none!important}}

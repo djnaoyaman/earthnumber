@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 
-// Static reading pages for the first 34 exhibits and the eight subject guides.
+// Static reading pages for selected exhibits and the eight subject guides.
 // The original experiments and their fragment addresses remain unchanged.
 // node scripts/build-discovery.cjs [--check]
 // build-seo.cjs owns the SEO and SEO:NAV blocks; this generator preserves them.
@@ -13,6 +13,7 @@ const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const catalog = JSON.parse(read('catalog-data.js').replace(/^const EARTH_CATALOG\s*=\s*/, '').replace(/;\s*$/, ''));
 const fields = JSON.parse(read('data/fields.json'));
 const search = {...JSON.parse(read('data/search-001.json')), ...JSON.parse(read('data/search-105.json'))};
+const readings = JSON.parse(read('data/readings-209.json'));
 const {exhibits, genres, levels} = catalog;
 const byNumber = new Map(exhibits.map(item => [item.number, item]));
 const base = 'https://djnaoyaman.github.io/earthnumber/';
@@ -24,6 +25,8 @@ const number = value => String(value).padStart(3, '0');
 const address = item => item.page || item.href.split('#')[0];
 const sceneContext = {window: {ENScenes: Object.create(null)}};
 vm.runInNewContext(read('en-scenes-1.js'), sceneContext, {filename: 'en-scenes-1.js', timeout: 1000});
+
+vm.runInNewContext(read('en-scenes-7.js'), sceneContext, {filename:'en-scenes-7.js',timeout:1000});
 
 // The catalog has stable exhibit identities. These editorial links connect a
 // particular comparison to its closest related experiments across subjects.
@@ -130,7 +133,7 @@ function originalReading(item) {
   const {file, html} = originalSection(item);
   const nodes = ranges(html);
   const inner = node => html.slice(node.open, node.close);
-  const methods = nodes.filter(node => node.tag === 'details' && !hasAncestor(node, 'details')).map(node => {
+  const methods = nodes.filter(node => node.tag === 'details' && !('data-extra-lab' in node.attrs) && !hasAncestor(node, 'details')).map(node => {
     const content = inner(node).replace(/<summary\b[^>]*>[\s\S]*?<\/summary>/gi, '');
     return safeMarkup(content, file);
   });
@@ -228,15 +231,21 @@ ${endMarker}
 
 function exhibitPage(item) {
   const info = search[item.number];
-  const science = originalReading(item);
+  const entry = readings[item.number];
+  const science = entry ? {
+    facts: ['<p><strong>'+esc(entry.answer)+'</strong></p>'],
+    methods: [entry.mechanism,entry.calculation].map(p=>'<p>'+esc(p)+'</p>'),
+    cautions: ['<p>'+esc(entry.caveat)+'</p>'],
+    sources: new Map(entry.sources.map(([label,url])=>[url,label]))
+  } : originalReading(item);
   const scene = sceneContext.window.ENScenes[item.number];
-  if (typeof scene !== 'function' || !item.page) throw Error('Missing dedicated page/scene ' + item.number);
+  if (typeof scene !== 'function' || (!item.page && !entry)) throw Error('Missing dedicated page/scene ' + item.number);
   const before = scene(false), after = scene(true);
   const prev = byNumber.get(item.number - 1), next = byNumber.get(item.number + 1);
   const method = science.methods.map(markup => '<div class="discovery-method">' + markup + '</div>').join('\n');
   const factMarkup = science.facts.length ? '<div class="discovery-facts">' + science.facts.join('\n') + '</div>' : '';
   const sourceMarkup = [...science.sources].map(([url, label]) => `<li><a href="${esc(url)}">${esc(label)} ↗</a></li>`).join('\n');
-  const neighbors = related[item.number].map(no => card(byNumber.get(no))).join('\n');
+  const neighbors = (entry?.related || related[item.number]).map(no => card(byNumber.get(no))).join('\n');
   const body = `<main id="main">
 <article class="discovery-reading" aria-labelledby="discovery-title">
   <header class="discovery-title">
@@ -248,13 +257,13 @@ function exhibitPage(item) {
     <svg viewBox="-4 -4 728 308" role="img" aria-labelledby="static-title-${item.number}"><title id="static-title-${item.number}">${esc(item.question)}</title>${after.art}</svg>
     <figcaption>${esc(after.note)}</figcaption>
   </figure>
-  <section class="discovery-compare" aria-labelledby="compare-heading">
+  ${entry ? '' : `<section class="discovery-compare" aria-labelledby="compare-heading">
     <h2 id="compare-heading">比べてみよう</h2>
     <p>${esc(before.note)}</p>
     <p><a class="discovery-launch" href="${esc(experimentLink(item))}">本編で条件を変えてみる ↗</a></p>
-  </section>
+  </section>`}
   <section class="discovery-science" aria-labelledby="method-heading">
-    <h2 id="method-heading">本編の計算と条件</h2>
+    <h2 id="method-heading">${entry ? '数字の読み方' : '本編の計算と条件'}</h2>
     ${factMarkup}
     ${method}
     ${science.cautions.length ? '<aside class="discovery-cautions" aria-label="数字を読むときに">' + science.cautions.join('\n') + '</aside>' : ''}
@@ -264,11 +273,11 @@ function exhibitPage(item) {
   <nav class="discovery-sequence" aria-label="前後の展示">${prev ? '<a href="' + esc(address(prev)) + '">← ' + number(prev.number) + ' ' + esc(prev.question) + '</a>' : '<a href="exhibits.html">展示一覧へ</a>'}${next ? '<a href="' + esc(address(next)) + '">' + number(next.number) + ' ' + esc(next.question) + ' →</a>' : ''}</nav>
 </article>
 </main>`;
-  const scripts = `<script src="catalog-data.js?v=seo-20261215" defer></script>
+  const scripts = `<script src="catalog-data.js?v=edition216" defer></script>
 <script src="en-art.js?v=class15" defer></script>
-<script src="en-scenes-1.js?v=class15" defer></script>
-<script src="en-plate.js?v=seo-20261215" data-items="${item.number}" defer></script>`;
-  return pageFrame({file: item.page, title: info.title, description: info.description, body, scripts, isExhibit: true});
+<script src="en-scenes-${entry ? 7 : 1}.js?v=edition216" defer></script>
+<script src="en-plate.js?v=edition216" data-items="${item.number}" defer></script>`;
+  return pageFrame({file: address(item), title: info.title, description: info.description, body, scripts, isExhibit: true});
 }
 
 function guidePage(genre, field, index) {
@@ -279,9 +288,18 @@ function guidePage(genre, field, index) {
     throw Error('Invalid guide membership ' + genre);
   }
   const menu = Object.keys(groups).map((heading, i) => `<a href="#field-${i + 1}">${esc(heading)} <span>${groups[heading].length}</span></a>`).join('\n');
+  function groupCards(numbers) {
+    return numbers.filter(no=>!numbers.includes(byNumber.get(no).partOf)).map(no=>{
+      const item = byNumber.get(no);
+      const follow = (item.follows||[]).filter(n=>numbers.includes(n)).map(n=>byNumber.get(n));
+      if (!follow.length) return card(item);
+      const links = follow.map(y=>'<a href="'+esc(address(y))+'">'+number(y.number)+'　'+esc(y.question)+' ↗</a>').join('<br>');
+      return card(item).replace('</li>','<p class="discovery-continuation">続けて見る<br>'+links+'</p></li>');
+    }).join('\n');
+  }
   const sections = Object.entries(groups).map(([heading, numbers], i) => `<section class="discovery-group" id="field-${i + 1}" aria-labelledby="field-heading-${i + 1}">
   <div class="discovery-section-heading"><h2 id="field-heading-${i + 1}">${esc(heading)}</h2><span>${numbers.length} 展示</span></div>
-  <ul class="discovery-cards">${numbers.map(no => card(byNumber.get(no))).join('\n')}</ul>
+  <ul class="discovery-cards">${groupCards(numbers)}</ul>
 </section>`).join('\n');
   const more = Object.entries(fields).filter(([key]) => key !== genre).map(([key, value]) =>
     `<li><a href="genre-${key}.html"><span>${esc(value[0])}</span><span>${exhibits.filter(item => item.genre === key).length} 展示 ↗</span></a></li>`).join('\n');
@@ -308,7 +326,7 @@ function contentRegion(value) {
 }
 
 const output = new Map();
-for (const item of exhibits.filter(item => item.number <= 34)) output.set(item.page, exhibitPage(item));
+for (const item of exhibits.filter(item => item.number <= 34 || item.reading)) output.set(address(item), exhibitPage(item));
 for (const [i, [genre, field]] of Object.entries(fields).entries()) output.set('genre-' + genre + '.html', guidePage(genre, field, i));
 const stale = [];
 for (const [file, html] of output) {
@@ -318,4 +336,4 @@ for (const [file, html] of output) {
   } else fs.writeFileSync(target, html);
 }
 if (stale.length) throw Error('Run node scripts/build-discovery.cjs; stale content: ' + stale.join(', '));
-console.log((check ? 'Checked ' : 'Generated ') + output.size + ' discovery pages (34 exhibits, 8 subject guides).');
+console.log((check ? 'Checked ' : 'Generated ') + output.size + ' discovery pages (reading pages and subject guides).');
