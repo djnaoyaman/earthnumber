@@ -38,7 +38,12 @@ const {pathToFileURL}=require('node:url');
         query(row.dataset.no.padStart(3,'0'));
         test(visible().length===1&&visible()[0]===row,'number '+row.dataset.no);
         row.querySelector('.present').click();
-        test($('stage').open&&$('visit').href===row.querySelector('a').href,'projection');
+        test($('stage').open&&new URL($('visit').href).searchParams.get('detail')===row.dataset.no && $('picture').querySelector('svg') && !$('model').hidden,'projection');
+        const first=$('picture').innerHTML;
+        $('reveal').click();
+        test(first!==$('picture').innerHTML && !!$('note').textContent,'change '+row.dataset.no);
+        $('reveal').click();
+        test(first===$('picture').innerHTML,'reset '+row.dataset.no);
         $('dismiss').click();
       }
       for(const [q,n] of [['０３３',33],['つき',39],['すいあつ',34],['かせい 砂嵐',165],['鉄',31],['みずうみ',87]]){

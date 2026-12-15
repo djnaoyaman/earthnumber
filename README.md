@@ -2,10 +2,10 @@
 
 Interactive Japanese science atlas. Buildless static HTML/CSS/JavaScript in the repository root.
 
-- Main experience: 34 exhibits across the main page (31) and discoveries.html (3), each with source links, scientific assumptions and units.
+- 208 exhibits in 176 documents. The home page contains 31, `discoveries.html` contains three, and 174 standalone pages contain one each.
 - Author page: `author.html`. Profile/portfolio text adapted from the existing gooooooooood expression author page source available in the workspace.
 - Brand assets: supplied MINERALion JPEG and THEMAROX PDF; whitespace cropped, artwork and aspect ratio preserved. Footer links to official sites.
-- Colors: primary #0033AD; headings #0A1F5C; panels #EEF2FB; rules #BFC8E0; white. Supporting scientific colors identify compared materials.
+- First view and projection use #0033AD on white, #E9F2FF, #DCE0E0 and black. Detailed experiments retain material and phenomenon colors.
 - Scientific objects use SVG/CSS. Conceptual geometry, playback speed and estimated counters are labelled. No live scientific data APIs are represented.
 - Global motion pause and reduced-motion support. Numeric fitting handles small viewports and growing counters.
 
@@ -25,22 +25,28 @@ Published with GitHub Pages from `main` / repository root. Every push to `main` 
 
 - Website: https://djnaoyaman.github.io/earthnumber/
 - Author: https://djnaoyaman.github.io/earthnumber/author.html
-- Additional ideas: [100 visualization candidates](CONTENT_BACKLOG.md), not yet implemented.
+- Original ideas and backlog: [100 visualization candidates](CONTENT_BACKLOG.md).
 - GA4 tag: G-BRYWJ6L872 on both pages; receiving data in the Analytics account has not been verified.
 
 
 ## Exhibit catalog
 
-All 34 exhibits are listed at `exhibits.html`, grouped first by learning level (17 basic / 17 advanced), then by eight genres. This is an editorial learning guide, not an official syllabus mapping. Catalog data is maintained in `catalog-data.js`; the main-page menu consumes the same data. The catalog supports level, genre and keyword filtering, shareable query parameters and a no-JavaScript static listing. A keyboard-accessible back-to-top control is available on all four pages.
+The [index](https://djnaoyaman.github.io/earthnumber/exhibits.html) lists 208 questions in eight fields. The two reading levels (132 basic, 76 advanced) are editorial recommendations. Keep established numbers and URLs stable. `catalog-data.js` feeds the menu, question screens, and generated static listing. Run `node scripts/build-exhibits.cjs` after catalog edits, followed by `node scripts/build-exhibits.cjs --check`.
+
+## Classroom view
+
+- Use `exhibits.html?show=87` to open the lake comparison. R changes the drawing, arrows move between questions in the current set, and Escape closes the view. A shared question reopens before the answer. Free text stays out of copied URLs.
+- Each number has a function in `en-scenes-1.js` through `en-scenes-6.js`. Ranges are 1–34, 35–69, 70–103, 104–138, 139–173 and 174–208. Supply both states as SVG geometry, a concise note and the action label. Preserve units, dates, estimates and scale. Reference data and citations stay in the full experiment.
+- `en-art.js` provides the drawing for both the index dialog and `en-plate.js`. Set `data-items` to the page's exhibit numbers. Load catalog, drawing helpers and matching scene script before the plate. Add any new scene script to the index too. Keep full content in the HTML for script-free browsers. Use `?detail=87` before the existing fragment to open the experiment directly.
+- Browser checks from the project root with Playwright and Chromium installed (optional `CHROME_PATH`): `node tests/classroom-index.cjs` and `node tests/classroom-pages.cjs`. These exercise the index, slides and all pages without sending analytics.
 
 ## Stable reading and navigation
 
 The optional site-wide liquid design was withdrawn at the user's request on
-2026-10-25. The original page palette and exhibit layouts are preserved; no
+2026-10-25. The full experiments remain available under もっと詳しく・出典. No
 background canvas, liquid input listeners, or liquid controls are loaded.
 
-Independent search/dialog improvements remain. Foreground entrance animations
-stay disabled because restoring them on resume caused a verified 25px jump.
+Search and dialog improvements remain. The full experiments keep foreground entrance animations disabled to avoid a jump on resume.
 Native scrollbar-gutter reservation keeps menu open/close width stable.
 
 Regression checks: `node tests/stable-layout.cjs` and `node tests/menu-ux.cjs`.

@@ -1,0 +1,39 @@
+/* The question comes first. Existing experiments keep their own scoped layout. */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&display=swap');
+body.en-single{background:#fff;color:#000;margin:0;font-family:Helvetica,Arial,"Yu Gothic",YuGothic,"Hiragino Kaku Gothic ProN","Noto Sans CJK JP",sans-serif}
+body.en-single>header{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#0033ad;width:min(90%,1280px);margin:auto;min-height:72px;padding:4px 0;border:0;border-bottom:1px solid #0033ad;box-sizing:border-box}
+body.en-single>header a{color:#0033ad;display:inline-flex;align-items:center;font-size:14px;font-weight:600;min-height:44px;text-decoration:none}
+body.en-single>header a:hover{text-decoration:underline}
+body.en-single>header .brand-lockup{display:block;width:156px;height:auto;aspect-ratio:360/154;object-fit:contain}
+body.en-single>footer{color:#0033ad;background:white;border-top:1px solid #dce0e0}
+body.en-single>footer a{color:#0033ad}
+body .en-has-plate:not(.en-unfold){background:#fff!important;display:block!important;width:100%!important;max-width:none!important;min-height:0!important;padding:0!important;margin:0!important;overflow:visible!important;border:0!important}
+body .en-has-plate:not(.en-unfold) > :not(en-plate){display:none!important}
+body .en-has-plate:not(.en-unfold)::before,body .en-has-plate:not(.en-unfold)::after{display:none!important}
+body .en-has-plate > en-plate{display:block;width:100%;min-width:0;background:white;border-bottom:1px solid #dce0e0;grid-column:1/-1;scroll-margin-top:0}
+body .en-has-plate.en-unfold > en-plate{margin:0 auto clamp(24px,4vw,54px)}
+body.en-single .en-unfold :is(.rd-hero,.f-card,.f-section,.f-intro,.intro,.micro-card,.rd-notes){background:#fff;border:0;border-radius:0;border-top:1px solid #dce0e0;box-shadow:none;color:#000}
+body.en-single .en-unfold :is(h1,h2,h3){color:#0033ad;font-weight:600;letter-spacing:0;text-wrap:balance}
+body.en-single .en-unfold a{color:#0033ad}
+body.en-single .en-unfold :is(.rd-notes,.f-section,.f-intro,.f-card){padding-inline:0}
+body .catalog-entry{background:#e9f2ff;color:#0033ad;font-size:clamp(15px,1.6vw,21px)}
+.en-course{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:24px 5%;color:#fff;background:#0033ad}
+.en-course a{font:600 clamp(15px,1.6vw,21px)/1.7 Helvetica,Arial,"Yu Gothic",sans-serif;color:#fff;min-height:44px;display:inline-flex;align-items:center}
+.en-course span{font-size:15px;color:white}
+@media(max-width:740px){
+  body.en-single>header{width:92%;min-height:60px}
+  body.en-single>header .brand-lockup{width:125px}
+  body.en-single>header a{font-size:13px}
+}
+@media print{body .en-has-plate > en-plate{break-inside:avoid}}
+
+/* Dark fields in the original experiments carry light chart labels. */
+body.en-single .en-unfold .rd-panel{background:#0033ad;color:white;border-radius:0;box-shadow:none;border:none}
+body.en-single .en-unfold .rd-panel :is(h1,h2,h3,a),body.en-single #gas-pulse.en-unfold :is(h1,h2,h3){color:white}
+body.en-single .en-unfold .rd-panel :is(.os-chart,.sc-sheet,.mh-sheet) h3{color:#0033ad}
+body.en-single #gas-pulse.en-unfold{background:#0033ad}
+body.en-single #gas-pulse.en-unfold :is(.sim,.details){background:#082867;border:0;border-radius:0}
+body .en-unfold .time-display>span,body .en-unfold .species-grid .unknown{color:#435986}
+body.en-single .en-has-plate[tabindex="-1"]:focus,body .en-has-plate>.en-context[tabindex="-1"]:focus{outline:none}
+body.en-single main.en-has-plate{scroll-margin-top:90px}
+body .en-has-plate:not(.en-unfold)+.en-has-plate:not(.en-unfold){border-top:1px solid #0033ad!important}

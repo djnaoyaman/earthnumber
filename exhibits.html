@@ -11,7 +11,7 @@
 <link rel="mask-icon" href="assets/safari-pinned-tab.svg?v=20261031-c" color="#0033AD"/>
 
 <link rel="stylesheet" href="brand.css?v=20261031-c">
-<link rel="stylesheet" href="exhibit-index.css?v=20261215">
+<link rel="stylesheet" href="exhibit-index.css?v=class15">
 </head>
 <body id="top">
 <a class="skip" href="#results">検索結果へ移動</a>
@@ -62,7 +62,7 @@
     </aside>
     <section id="results" tabindex="-1" aria-labelledby="resultTitle">
       <details id="lesson" hidden><summary>授業で使う<span>問いを映す</span></summary>
-        <p>各行の四隅のマークで、問いを大きく映せます。みんなの予想が出たら「展示を開く」へ。次の4問では、その場で図を動かせます。</p>
+        <p>各行の四隅のマークを押すと、問いと図が大きく映ります。みんなの予想が出たら、青いボタンで答え合わせ。左右の矢印キーで前後の問いへ移れます。まずは次の4問からどうぞ。</p>
         <div id="samples"><button data-example="33">033　雨と屋根</button><button data-example="87">087　二つの湖</button><button data-example="208">208　水星の影</button><button data-example="13">013　地震の尺度</button></div>
       </details>
       <div class="summary"><h2 id="resultTitle">すべての展示</h2><span role="status" id="catalogCount"></span></div>
@@ -289,16 +289,23 @@
 </main>
 <dialog id="stage" aria-labelledby="prompt">
   <div class="slide">
-    <div class="toolbar"><span id="lessonNo"></span><button id="dismiss" autofocus>閉じる ×</button></div>
+    <div class="toolbar"><span id="lessonNo"></span><div class="stage-tools"><button id="copyQuestion">この問いを共有</button><button id="dismiss" autofocus>閉じる ×</button></div></div>
     <div class="question"><h2 id="prompt" aria-live="polite"></h2>
       <div id="model" hidden><div id="picture"></div><p id="note" role="status"></p><button id="reveal"></button></div>
     </div>
-    <div class="controls"><button id="before">← 前の問い</button><a id="visit">展示を開く ↗</a><button id="after">次の問い →</button></div>
+    <div class="controls"><button id="before">← 前の問い</button><a id="visit">詳しく・出典 ↗</a><button id="after">次の問い →</button></div>
   </div>
 </dialog>
 <div class="brand-strip"><span>EARTH NUMBER</span><div class="brand-logos"><a aria-label="MINERALion公式サイト（別タブで開く）" href="https://mineralion.jp/" rel="noopener noreferrer" target="_blank"><img alt="MINERALion" height="162" loading="lazy" src="assets/mineralion-logo.png" width="888"/></a><a aria-label="THEMAROX公式サイト（別タブで開く）" href="https://themarox.jp/" rel="noopener noreferrer" target="_blank"><img alt="THEMAROX™" height="300" loading="lazy" src="assets/themarox-logo.png" width="273"/></a></div></div>
 <footer><a class="footer-brand" href="index.html"><img class="brand-lockup" src="assets/earth-number-logo-reversed.svg?v=20261031-c" width="360" height="154" alt="Earth Number"></a><a href="author.html">作者と作品 ↗</a><a href="#top">上に戻る ↑</a><span class="brand-updated">最終更新 <time datetime="2026-12-15">2026.12.15</time><br>ブランド表示改訂 <time datetime="2026-10-31">2026.10.31</time></span></footer>
-<script src="catalog.js?v=20261215"></script>
+<script src="en-art.js?v=class15"></script>
+<script src="en-scenes-1.js?v=class15"></script>
+<script src="en-scenes-2.js?v=class15"></script>
+<script src="en-scenes-3.js?v=class15"></script>
+<script src="en-scenes-4.js?v=class15"></script>
+<script src="en-scenes-5.js?v=class15"></script>
+<script src="en-scenes-6.js?v=class15"></script>
+<script src="catalog.js?v=class15"></script>
 <script src="reading.js?v=3"></script>
 <script src="interaction-events.js?v=wave79" defer></script>
 </body></html>

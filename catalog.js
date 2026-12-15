@@ -105,7 +105,14 @@
     page=params.get('page')||history.state?.page||1;
     render();
     const n=Number(params.get('show'));
-    if(n && typeof dialog.showModal==='function' && !dialog.open && rows.some(r=>r.no===n)) start(rows,n);
+    if(n && typeof dialog.showModal==='function' && !dialog.open && rows.some(r=>r.no===n)){
+      const list=found.some(r=>r.no===n)?found:rows;
+      if(!history.state?.terms && !params.has('page')){
+        page=Math.floor(list.findIndex(r=>r.no===n)/size)+1;
+        render();
+      }
+      start(list,n);
+    }
   }
   function reset() {level=genre='all';field.value='';page=1;render();field.focus();}
   $('catalogFilters').addEventListener('submit',e=>{e.preventDefault();render(true);});
@@ -130,49 +137,26 @@
   window.addEventListener('popstate',restore);
 
   function showModel(no) {
-    const on=opened;
-    let picture='',note='',action='';
-    const label=(x,y,t)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle">'+t+'</text>';
-    const circle=(x,y,r,fill,cls='')=>'<circle class="'+cls+'" cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"/>';
-    const blue='#0033ad',pale='#e9f2ff';
-    if(no===33) {
-      picture=Array.from({length:100},(_,i)=>{
-        const x=191+i%10*22,y=2+Math.floor(i/10)*22;
-        return '<rect x="'+x+'" y="'+y+'" width="19" height="19" fill="'+pale+'"/>'+
-          (on||i===0?'<rect class="grow" style="animation-delay:'+i*4+'ms" x="'+x+'" y="'+y+'" width="19" height="19" fill="'+blue+'"/>':'');
-      }).join('');
-      note=on?'100 L。1 Lが100マスぶん。雨をすべて集めたときの量です。':'1マスは1 m²。雨が1 mm降ると、青い1マスで1 L。';
-      action='屋根全体に雨を降らせる';
-    } else if(no===87) {
-      const values=on?[12100,23000]:[82100,31500];
-      const unit=on?' km³':' km²';
-      values.forEach((n,i)=>{
-        const x=i?442:158,r=83*Math.sqrt(n/Math.max(...values));
-        picture+=circle(x,87,r,blue,'appear')+label(x,202,i?'バイカル湖':'スペリオル湖');
-      });
-      note=(on?'水量':'水面の広さ')+'　スペリオル湖 '+values[0].toLocaleString('ja-JP')+unit+' ／ バイカル湖 '+values[1].toLocaleString('ja-JP')+unit+'。円の面積で比べます。';
-      action='水量に切り替える';
-    } else if(no===13) {
-      picture=circle(155,90,2.65,blue)+circle(445,90,on?2.65*Math.sqrt(1000):2.65,blue,'appear')+
-        label(155,204,'M6')+label(445,204,on?'M8':'M6');
-      note=on?'約1,000倍。円の面積は放出エネルギーの比です。震度は地点ごとの揺れの強さを表します。':'同じM6の地震を二つ。右だけM8にすると、円の面積はどうなる？';
-      action='右をM8にする';
-    } else if(no===208) {
-      picture=circle(179,109,105,pale)+circle(215,93,105/190,'#000');
-      if(on) picture+='<path d="M217 93L360 60" fill="none" stroke="currentColor"/>'+circle(440,106,90,pale,'appear')+circle(440,106,105/190*20,'#000','appear')+label(440,221,'20倍');
-      note=on?'右は黒い点の周りを20倍に拡大。見かけの直径は、太陽の約190分の1です。':'淡い青の円は太陽の模式図です。画面の中で黒い点を探そう。';
-      action='黒い点を拡大する';
-    }
-    $('model').hidden=!picture;
-    $('picture').innerHTML=picture?'<svg viewBox="0 0 600 234" aria-hidden="true">'+picture+'</svg>':'';
-    $('note').textContent=note;
-    $('reveal').textContent=on?'もとに戻す':action;
+    const picture=$('picture');
+    const result=window.ENArt?.frame(no,opened,picture);
+    $('model').hidden=!result;
+    if(!result) return;
+    picture.replaceChildren(result.svg);
+    $('note').textContent=result.note;
+    $('reveal').textContent=opened?'もとに戻す':result.action;
+    $('reveal').setAttribute('aria-pressed',String(opened));
   }
   function slide() {
     const item=sequence[index];
     $('lessonNo').textContent=String(item.no).padStart(3,'0')+'　'+labels.level[item.level]+' ／ '+labels.genre[item.genre];
     $('prompt').textContent=item.question;
-    $('visit').href=item.link.href;
+    const source=new URL(item.link.href);
+    source.searchParams.set('detail',String(item.no));
+    $('visit').href=source.href;
+    $('copyQuestion').textContent='この問いを共有';
+    const u=classification();
+    u.searchParams.set('show',String(item.no));
+    try{history.replaceState({terms:field.value,page},'',u.href)}catch{}
     $('before').disabled=index===0;
     $('after').disabled=index===sequence.length-1;
     opened=false;showModel(item.no);dialog.scrollTop=0;
@@ -185,6 +169,14 @@
   function move(step) {
     if(sequence[index+step]){index+=step;slide();}
   }
+  $('copyQuestion').onclick=async()=>{
+    const u=classification();u.search='';u.searchParams.set('show',String(sequence[index].no));
+    try {
+      await navigator.clipboard.writeText(u.href);
+      $('copyQuestion').textContent='コピーしました';
+    } catch { window.prompt('この問いのURL',u.href); }
+  };
+  dialog.addEventListener('close',()=>{if(!dialog.open)save()});
   if(typeof dialog.showModal==='function') {
     rows.forEach(r=>{
       const b=r.el.querySelector('.present'); b.hidden=false;
@@ -198,6 +190,7 @@
     $('reveal').onclick=()=>{opened=!opened;showModel(sequence[index].no);};
     $('before').onclick=()=>move(-1);$('after').onclick=()=>move(1);
     dialog.onkeydown=e=>{
+      if(e.code==='KeyR' && !e.ctrlKey && !e.metaKey && !e.altKey){e.preventDefault();if(!$('model').hidden)$('reveal').click();}
       if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1);}
     };
   }

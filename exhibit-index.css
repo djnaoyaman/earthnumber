@@ -99,13 +99,9 @@ dialog::backdrop{background:white}
 .question:has(#model:not([hidden])) #prompt{font-size:clamp(24px,min(3.9vw,5vh),68px);max-width:26em}
 #picture{margin:2vh auto;width:min(100%,90vh);max-width:1100px}
 #picture svg{display:block;width:100%;height:auto}
-#picture text{fill:var(--blue);font-size:21px;font-weight:600}
+
 #note{font-size:clamp(16px,1.55vw,30px);margin:1vh auto 2vh;max-width:42em}
 #reveal{font-size:clamp(16px,1.4vw,26px)}
-#picture .grow{transform-box:fill-box;transform-origin:bottom;animation:up .64s cubic-bezier(.2,.7,.25,1) both}
-#picture .appear{animation:fade .55s both}
-@keyframes up{from{transform:scaleY(0)}to{transform:scaleY(1)}}
-@keyframes fade{from{opacity:0}to{opacity:1}}
 @media(min-width:961px) and (min-height:930px){aside{position:sticky;top:16px}}
 @media(max-width:960px){
   .wrap{width:92%}.layout{grid-template-columns:minmax(0,1fr);gap:22px;padding:22px 0 44px}
@@ -120,7 +116,7 @@ dialog::backdrop{background:white}
   .kind{grid-row:2;grid-column:1;font-size:11px;align-self:start}.serial{font-size:13px}.q,.go{grid-row:1/3}.q{grid-column:2}.go{grid-column:3}
   .layout{padding-top:12px}.controls{font-size:13px}#visit{padding:.7em}.slide{padding-inline:4vw}
   #levels button:not([data-level=all]){padding:8px 6px;gap:7px;min-height:56px}
-  #picture text{font-size:24px}footer{font-size:12px}#pages{gap:4px}
+  footer{font-size:12px}#pages{gap:4px}
 }
 @media(max-width:385px){
   #genreFilters{column-gap:6px}#genreFilters button{font-size:13px;padding-inline:4px}
@@ -151,3 +147,48 @@ body:not(.readings) :is(header,.hero,.catalog-row,#lesson,#genreFilters,#stage,#
   #stage .toolbar{font-size:13px}
 }
 @media(max-width:370px){header .brand-lockup{width:107px}header nav,header #kana{font-size:11px}}
+
+/* Projection surface. Explicit SVG attributes take precedence over defaults. */
+
+    
+    
+    :where(#picture svg){display:block;width:100%;height:auto;overflow:visible;fill:var(--blue);color:var(--blue);font-variant-numeric:tabular-nums}
+    :where(#picture text:not([fill])){fill:var(--blue)}
+    :where(#picture text:not([text-anchor])){text-anchor:middle}
+    :where(#picture text:not([font-size])){font-size:24px}
+    :where(#picture text:not([font-weight])){font-weight:600}
+    @keyframes en-rise{from{transform:scaleY(.001)}}
+    @keyframes en-pop{from{transform:scale(.08);opacity:.2}}
+    @keyframes en-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes en-soft{from{opacity:.32}}
+    @media(prefers-reduced-motion:no-preference){
+      #picture:is(:not([data-paused])) svg{animation:en-soft .32s ease-out}
+      #picture:is(:not([data-paused])) .en-rise{transform-origin:center bottom;transform-box:fill-box;animation:en-rise .65s cubic-bezier(.22,.72,.26,1) both}
+      #picture:is(:not([data-paused])) .en-pop{transform-origin:center;transform-box:fill-box;animation:en-pop .6s cubic-bezier(.22,.72,.26,1) both}
+      #picture:is(:not([data-paused])) .en-draw{stroke-dasharray:1;animation:en-draw .85s ease-out both}
+    }
+.stage-tools{display:flex;align-items:center;gap:clamp(18px,3vw,50px)}
+#copyQuestion{font-size:.87em}
+#picture{width:min(100%,100svh,1200px);margin:1.5svh auto;overflow:visible}
+#picture svg{display:block;width:100%;height:auto}
+#note{font-size:clamp(16px,min(2vw,2.8svh),30px);line-height:1.6;color:#000;margin:1.4svh auto}
+.question{padding:1.4svh 0}
+#reveal{min-width:196px;min-height:48px}
+#reveal[aria-pressed=true]{background:#e9f2ff;color:#0033ad}
+#visit{background:white;color:#0033ad;min-height:44px;padding:.6em .4em}
+#visit:hover{text-decoration:underline}
+@media(max-height:820px) and (min-width:761px){
+ .slide{padding-block:1vh}.controls,.toolbar{padding-block:4px}
+ .question:has(#model:not([hidden])) #prompt{font-size:clamp(24px,min(3.5vw,4.6svh),46px)}
+ #picture{width:min(100%,90svh)}
+}
+@media(max-width:710px){
+ .slide{padding:1vh 4vw}.toolbar{gap:6px;font-size:13px}
+ .stage-tools{margin-left:auto;gap:14px}.question{padding:1.5svh 0}
+ .controls{font-size:13px;padding:6px 0}#picture{margin:3.5svh auto}
+ #visit{padding-inline:2px}#note{margin:2.5svh auto}#reveal{font-size:16px}
+}
+@media(max-width:450px){.toolbar{flex-wrap:wrap;justify-content:center}#lessonNo{text-align:center;width:100%}.stage-tools{width:100%;justify-content:space-between}.toolbar button{font-size:13px}}
+@media(prefers-reduced-motion:reduce){#picture *{animation:none!important}}
+
+#note,#prompt{text-wrap:balance}
