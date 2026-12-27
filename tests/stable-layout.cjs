@@ -37,10 +37,28 @@ require('./rain-volume.cjs');
 require('./ocean-pressure.cjs');
 require('./orbit-distance.cjs');
 require('./water-clarity.cjs');
+require('./dna-plastic.cjs');
 for(const p of ['index.html','discoveries.html']){
  const old=previous(p),now=fs.readFileSync(p,'utf8');
  const sections=s=>[...s.matchAll(/<section\b[^>]*class="[^"]*exhibit[^"]*"[\s\S]*?<\/section>/g)].map(x=>x[0]);
- assert.equal(sections(now).length,p==='index.html'?31:3);
- assert.deepEqual(sections(now),sections(old),p+' published scientific exhibit blocks unchanged');
+ const actual=sections(now),expected=sections(old);
+ assert.equal(actual.length,p==='index.html'?31:3);
+ assert.equal(expected.length,actual.length);
+ if(p==='index.html'){
+  // Edition 216 explicitly revised only 015 and 019, retaining the original experiments.
+  const edition216='21cfedcee197f9c9d57b9a3af0f1b2e0f4bdcd18';
+  const published=sections(cp.execFileSync('git',['show',edition216+':index.html'],{encoding:'utf8'}));
+  assert.equal(published.length,31);
+  const sectionId=block=>block.match(/^<section\b[^>]*\sid="([^"]+)"/)?.[1];
+  for(const [number,id] of [[15,'dna'],[19,'plastic']]){
+   const i=number-1;
+   for(const list of [expected,published,actual]){
+    assert.equal(sectionId(list[i]),id,'exhibit '+number+' retains its ID and position');
+    assert.equal(list.filter(block=>sectionId(block)===id).length,1,id+' appears once');
+   }
+   expected[i]=published[i];
+  }
+ }
+ assert.deepEqual(actual,expected,p+' published scientific exhibit blocks unchanged');
 }
 console.log('PASS liquid removal, four-page loaders, stable catalog identities, published science/models, stable text and gutter');
