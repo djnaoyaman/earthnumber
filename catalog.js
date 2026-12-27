@@ -127,10 +127,11 @@
   $('next').onclick=()=>{page++;render(true);};
   $('page').onchange=e=>{page=Number(e.target.value);render(true);};
   $('jump').onclick=()=>render(true);
-  $('copy').onclick=async()=>{
+  $('copy').onclick=async event=>{
     const url=classification().href;
     try {
       await navigator.clipboard.writeText(url);
+      if (event?.isTrusted) { try { window.minaTrack?.('share', {method:'copy_link'}); } catch {} }
       $('copied').textContent=field.value?'分類をコピーしました。入力した言葉は含みません。':'分類のURLをコピーしました。';
     } catch { $('copied').textContent='分類のURL　'+url; }
   };
@@ -169,11 +170,12 @@
   function move(step) {
     if(sequence[index+step]){index+=step;slide();}
   }
-  $('copyQuestion').onclick=async()=>{
+  $('copyQuestion').onclick=async event=>{
     const u=new URL(sequence[index].link.getAttribute('href'),document.querySelector('link[rel="canonical"]')?.href||location.href);
     u.search='';u.hash='';
     try {
       await navigator.clipboard.writeText(u.href);
+      if (event?.isTrusted) { try { window.minaTrack?.('share', {method:'copy_link'}); } catch {} }
       $('copyQuestion').textContent='コピーしました';
     } catch { window.prompt('この問いのURL',u.href); }
   };

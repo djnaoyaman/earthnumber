@@ -1,41 +1,41 @@
-# Earth Numberの操作イベント
+# Earth Numberのアクセス解析
 
-2026年11月23日更新。送信先は `G-BRYWJ6L872`。
+2026年12月28日更新。MINA共通の計測先を使い、サイトは `site_id=earthnumber` で識別します。
 
-| イベント | 発火条件 | パラメータ |
+ページ末尾の「アクセス解析の設定」から許可した場合に限り、Google タグ マネージャーを読み込みます。初期状態はオフです。許可の変更はいつでも可能です。拒否時は送信を止め、再許可が次の表示から有効になる場合は画面に明示します。端末のトラッキング拒否や内部作業用の除外設定を優先します。
+
+| イベント | 条件 | 固有の項目 |
 |---|---|---|
-| select_content | メニューや一覧で、登録済みの展示を選択したとき | content_type=exhibit、item_id=登録済み展示ID |
-| content_filter | 展示一覧の学習段階・分野を変更、または分類をリセットしたとき | filter_type=level/genre/reset、filter_value=既定の分類値 |
-| simulation_interact | トップページ・追加展示ページ内の各展示のボタン、スライダー、選択欄をそのページ表示で初めて操作したとき | item_id=登録済み展示ID、control_type=button/range/select |
+| page_view | 登録済みの公開ページでの初回表示または初回許可時に1回 | なし |
+| select_content | 対応する展示リンクを選んだとき | content_type=exhibit、item_id |
+| content_filter | 展示一覧で学習段階や分野を変更、または分類をリセットしたとき | filter_type、filter_value |
+| art_interaction | 計測に対応する展示を操作したとき。許可後、1ページ表示で展示ごとに初回のみ | item_id、control_type |
+| share | システム共有が正常終了したとき、または共有用URLをクリップボードにコピーできたとき | method=native / copy_link |
 
-`simulation_interact` は同じ展示で1回だけ送ります。スライダーの連続値は送らず、changeで操作の確定を扱います。単に展示へ移動したことと、展示の操作を区別します。理解度や学習完了を示すイベントではありません。
+再描画、戻る操作、同じ分類の選び直し、検索語、自由入力、数値、URLのクエリやハッシュ、参照元は独自イベントに含めません。展示の操作は学習完了を意味しません。共有先への到達も判定しません。
 
-初期描画、URLからの絞込復元、戻る操作、合成イベントでは発火しません。同じ分類の再クリックも送信しません。検索入力の操作、検索語、自由入力、数値入力値は計測しません。
+## 更新と検査
 
-`interaction-events.js` をトップ・追加展示ページ・展示一覧で1回ずつ読み込みます。再読込時の二重bind防止、サイトパスの限定、GA無効フラグの尊重、クエリ・ハッシュを除いたページ情報を実装しています。展示IDは `catalog-data.js` の34件を正本とします。展示を追加した場合はこの許可リストも更新してください。
+- 公開ページでは `mina-measure.js` を1回だけ読み込み、フッターの後に `data-mina-consent` の設定欄を置きます。404とサイネージは対象外です。
+- ページ追加時は `mina-measure.js` の公開パス一覧を更新してください。操作の追加時は `interaction-events.js` とローダー側の両方の許可リストを確認してください。
+- `node tests/seo.cjs` は `node tests/mina-measure.cjs` を含みます。ローカルの疑似環境で送信条件を確認します。Googleへの実送信や管理画面での受信確認は行いません。
 
-## 送信範囲
+## 個別展示の操作条件
 
-計測先はこのサイトの既存GA4ストリームに限定します。新しいGoogleタグやconfigは追加していません。自由入力、検索語、回答本文、氏名、URLのクエリやハッシュを追加イベントのパラメータに含めません。自動page_view・scroll・外部リンク計測と同義のイベントも追加しません。
+- 展示44 `daylight`：季節・緯度プリセット、または緯度スライダーの実操作で初回のみ `art_interaction`。緯度値・入力値は送らない。
 
-## 確認方法
+- 展示45 `irradiance`：地軸の傾き・緯度プリセット、または緯度スライダーの実操作で初回のみ `art_interaction`。緯度値・入力値は送らない。
 
-Googleへの実送信を伴わない局所検証と、既存CIを使います。公開後の確認は変更した資産と代表ページに限定します。送信コードの確認と、GA4管理画面での受信確認は区別します。
+- 展示46 `precession`：年数ボタンまたはスライダーの初回実操作だけを `art_interaction` として記録。選択年数は送信しない。
 
-- 展示44 `daylight`：季節・緯度プリセット、または緯度スライダーの実操作で初回のみ `simulation_interact`。緯度値・入力値は送らない。
+- 展示47 `surface-area`：比較窓の拡大率ボタンを本人が操作したとき、初回のみ `art_interaction`。倍率の値は送信しない。
 
-- 展示45 `irradiance`：地軸の傾き・緯度プリセット、または緯度スライダーの実操作で初回のみ `simulation_interact`。緯度値・入力値は送らない。
+- 展示48 `land-ocean-area`：並べ方のボタンで表示を変更したとき、初回のみ `art_interaction`。並べ方の値は送信しない。
 
-- 展示46 `precession`：年数ボタンまたはスライダーの初回実操作だけを `simulation_interact` として記録。選択年数は送信しない。
+- 展示49 `earth-flattening`：差の倍率を実際に切り替えたとき、初回のみ `art_interaction`。倍率の値は送信しない。
 
-- 展示47 `surface-area`：比較窓の拡大率ボタンを本人が操作したとき、初回のみ `simulation_interact`。倍率の値は送信しない。
+- 展示50 `geoid-height`：地点または表示倍率を実際に切り替えたとき、初回のみ `art_interaction`。地点や倍率の値は送信しない。
 
-- 展示48 `land-ocean-area`：並べ方のボタンで表示を変更したとき、初回のみ `simulation_interact`。並べ方の値は送信しない。
+- 展示51 `earth-escape`：軌道を実際に切り替えたとき、初回のみ `art_interaction`。速さや方向の値は送信しない。
 
-- 展示49 `earth-flattening`：差の倍率を実際に切り替えたとき、初回のみ `simulation_interact`。倍率の値は送信しない。
-
-- 展示50 `geoid-height`：地点または表示倍率を実際に切り替えたとき、初回のみ `simulation_interact`。地点や倍率の値は送信しない。
-
-- 展示51 `earth-escape`：軌道を実際に切り替えたとき、初回のみ `simulation_interact`。速さや方向の値は送信しない。
-
-- 展示52 `normal-gravity`：緯度または高さを変更したとき、初回のみ `simulation_interact`。値や位置情報は送信しない。
+- 展示52 `normal-gravity`：緯度または高さを変更したとき、初回のみ `art_interaction`。値や位置情報は送信しない。

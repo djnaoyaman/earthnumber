@@ -29,7 +29,7 @@
       url:url.href
     };
   }
-  document.querySelectorAll('[data-share]').forEach(button=>button.addEventListener('click',async()=>{
+  document.querySelectorAll('[data-share]').forEach(button=>button.addEventListener('click',async event=>{
     const scope=button.closest('main,section,article,footer')||document;
     const status=scope.querySelector('.share-status')||document.querySelector('.share-status');
     const announce=message=>{if(status)status.textContent=message;};
@@ -37,9 +37,11 @@
     try{
       if(navigator.share){
         await navigator.share(data);
+        if (event?.isTrusted) { try { window.minaTrack?.('share', {method:'native'}); } catch {} }
         announce('共有しました。');
       }else{
         await navigator.clipboard.writeText(data.url);
+        if (event?.isTrusted) { try { window.minaTrack?.('share', {method:'copy_link'}); } catch {} }
         announce('URLをコピーしました。');
       }
     }catch(error){

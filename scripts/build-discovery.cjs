@@ -173,17 +173,8 @@ function footer() {
   <p class="share-status" role="status" aria-live="polite"></p>
   <small>数字から、地球を感じる。<span>ブランド表示改訂 <time datetime="2026-10-31">2026.10.31</time></span></small>
 </footer>
-<script src="share.js?v=seo-20261215" defer></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BRYWJ6L872"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-BRYWJ6L872', {
-    page_location: location.origin + location.pathname,
-    page_referrer: (document.referrer || '').split(/[?#]/)[0]
-  });
-</script>`;
+<div data-mina-consent></div>
+<script src="share.js?v=mina-20261228" defer></script>`;
 }
 
 function card(item, options = {}) {
@@ -208,13 +199,15 @@ function pageFrame({file, title, description, body, scripts = '', isExhibit = fa
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0033AD">
-${seo}
 <link rel="icon" href="favicon.ico?v=20261031-c" sizes="any">
 <link rel="icon" href="icon.svg?v=20261031-c" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png?v=20261031-c" sizes="180x180">
 <link rel="manifest" href="site.webmanifest">
 <link rel="stylesheet" href="brand.css?v=20261031-c">
 ${isExhibit ? '<link rel="stylesheet" href="en-plate.css?v=class15">\n' : ''}<link rel="stylesheet" href="discovery.css?v=20261215">
+<link rel="stylesheet" href="mina-consent.css">
+<script defer src="./mina-measure.js"></script>
+${seo}
 </head>
 <body class="discovery-page${isExhibit ? ' discovery-exhibit' : ' discovery-guide'}">
 ${header()}
@@ -276,7 +269,7 @@ function exhibitPage(item) {
   const scripts = `<script src="catalog-data.js?v=edition216" defer></script>
 <script src="en-art.js?v=class15" defer></script>
 <script src="en-scenes-${entry ? 7 : 1}.js?v=edition216" defer></script>
-<script src="en-plate.js?v=edition216" data-items="${item.number}" defer></script>`;
+<script src="en-plate.js?v=mina-20261228" data-items="${item.number}" defer></script>`;
   return pageFrame({file: address(item), title: info.title, description: info.description, body, scripts, isExhibit: true});
 }
 

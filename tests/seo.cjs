@@ -1,5 +1,7 @@
 'use strict';
 
+require('./mina-measure.cjs');
+
 // Verify the files actually published by GitHub Pages, without a browser or npm.
 // This deliberately parses HTML before following links: JavaScript strings that
 // happen to contain <a> or <img> are not documents or static crawlable links.

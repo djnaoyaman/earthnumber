@@ -26,7 +26,7 @@ Published with GitHub Pages from `main` / repository root. Every push to `main` 
 - Website: https://djnaoyaman.github.io/earthnumber/
 - Author: https://djnaoyaman.github.io/earthnumber/author.html
 - Original ideas and backlog: [100 visualization candidates](CONTENT_BACKLOG.md).
-- GA4 tag: G-BRYWJ6L872 on both pages; receiving data in the Analytics account has not been verified.
+- Analytics uses the MINA consent loader on canonical pages only. See [event rules](docs/analytics-events.md) and run `node tests/mina-measure.cjs` before publishing.
 
 
 ## Exhibit catalog

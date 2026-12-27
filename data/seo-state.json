@@ -2,927 +2,927 @@
   "version": 1,
   "pages": {
     "aging-snow-albedo.html": {
-      "hash": "be01ea17b812e9db469abda8f69d1c93ab2d6e10c5c7a5726c1bef5c03ec3da7",
+      "hash": "ef3c55de571fe0248d629858d24f3c41f1c72f0cb5af8f948627d05688566940",
       "lastmod": "2026-12-15"
     },
     "air-composition.html": {
-      "hash": "3b8b4990b03b791cb58749008ecf75a12976d07964529227cc8b31cf2875a9ca",
+      "hash": "864d45f5bec1ccce0f94ba8339fd14f22dfe519534a316a29b85a9f7b276115e",
       "lastmod": "2026-12-15"
     },
     "air-density.html": {
-      "hash": "9304bfafff3396fc4cdd077bffb6e66fe6dff8c6380d801b7b1f8cafe11df379",
+      "hash": "d3c5939ba0e123bb68b5c43b8ba7e055ca38800a993f4d8f3f8b0f1947dd4bc9",
       "lastmod": "2026-12-15"
     },
     "air-scale-height.html": {
-      "hash": "912e77d8115599ce958c007c8d84681de385199651a717414f91822aaf068761",
+      "hash": "a422c2ed7a5924e50adabb90db458263a5d7e33d6b962385212701479baa42a4",
       "lastmod": "2026-12-15"
     },
     "altitude-pressure.html": {
-      "hash": "d78e4eae932e5610cd85739ca12bb910b5e1d303f30ada77f9ae18c9e9188415",
+      "hash": "9bafd289840ab9a9d41e06b80663477bd2a157268ac4dc8ed38f40964cf20d2a",
       "lastmod": "2026-12-15"
     },
     "annual-water-cycle.html": {
-      "hash": "ca0fcdee9dcbe8c5eb5afe8bf110a4cbe123fe3387e166ba2676d7644ffe2094",
+      "hash": "c3c4c83ba73fe8db925626d4b6f87def769200cdb8d7f4319808152a640cec21",
       "lastmod": "2026-12-15"
     },
     "ant-population.html": {
-      "hash": "fadf79f02ecfd21ba3cb746af5441d6a5e1bf5f5b81ff4f4946c2a5a033b787a",
+      "hash": "611d976abb2c477945e3475712f892a0482766c8847d7b3307bdc5b650d8d00a",
       "lastmod": "2026-12-15"
     },
     "antarctic-ice-thickness.html": {
-      "hash": "24810f4931f0460de90e1a679dcf7b8aadbe2b0f525504b8d27f84aa234064c8",
+      "hash": "b42cd9df61c68aee33db9213d476500ec92a8f40355c747c66a438e3af1f42e4",
       "lastmod": "2026-12-15"
     },
     "asteroid-occultation-chords.html": {
-      "hash": "e95e5d96167b6231f9cccdc5afcac80978d1933ca69e65eb1d799451d0f2d249",
+      "hash": "03712412b10a80e377b0f53a8c78ddeeb80f46df10baa1d58f15840314ced1f4",
       "lastmod": "2026-12-15"
     },
     "atmosphere-scale.html": {
-      "hash": "ac3575f4fd9292f84675ba1f5dc7ff33fb6059d1d554b09d3731220b298b3b4e",
+      "hash": "b941747da41364109ef03e73f827de59460e8a114b79586b63322588eed859c7",
       "lastmod": "2026-12-15"
     },
     "atmospheric-mass.html": {
-      "hash": "3c5e50b2cb907077c304d39b6abefd654196e0a4868efba3c47b6d8050e291ca",
+      "hash": "942091dbaa189cb42050233b06888ad0b3e5097cbdadc2bae11304b156c23212",
       "lastmod": "2026-12-15"
     },
     "atmospheric-river.html": {
-      "hash": "dda2a75b737437e243fbbc2b113d79dde94b7604c5b81e587decf33cc83e4f5d",
+      "hash": "8c3b601ce9c099705637775e0fa2ffd5d38e5201aae6b84590de7b89cdbaf372",
       "lastmod": "2026-12-15"
     },
     "aurora-height.html": {
-      "hash": "ab2cae3dc90abb0a9d5dc012470a7b6c254cc71e4eefbe1a0dda0346d293eaa3",
+      "hash": "5c4114b1f4fc348cfeff74f394b351456ab29da2386aa1c1abd3fc01792654aa",
       "lastmod": "2026-12-15"
     },
     "author.html": {
-      "hash": "94b3556d4ad445903cd69d986832c585d8814b93c65256896bb8884fb3d1503c",
+      "hash": "c6bb9080de5958e69be4f8df87e36a181e8bde277b11df146ff2259eab7da052",
       "lastmod": "2026-12-15"
     },
     "carbon-stores.html": {
-      "hash": "595ecc30291a1283f27ff900f65f652884f78a12886a13b75e3ef02ee036b3e2",
+      "hash": "d40a25a404c1c542c95f42720433124de5c69f7516d31d0a965a0be9fc33a730",
       "lastmod": "2026-12-15"
     },
     "cloud-weight.html": {
-      "hash": "e07aad9f5a4cfa7d5443bb42bac9500a0da5e4a6fe66a78de207ea52d5ee43a4",
+      "hash": "d673f5fec64ee11696570e0ba01f05cbdc159f5b8cc4997dd4b4d959eae3229d",
       "lastmod": "2026-12-15"
     },
     "co2-history.html": {
-      "hash": "0ebe77bb464080f276e9a189beb34cf977c2700b984b628bc7211ac729bf2773",
+      "hash": "5fb762c9193aafb8bf5bfed7ae885a32869b12e660ed679512f065523db0b4c5",
       "lastmod": "2026-12-15"
     },
     "comet-tail-direction.html": {
-      "hash": "85e33e72dc3391346f3ca6eec7fba90ecc482dd843c6d79eec5801544648e9b6",
+      "hash": "fde4966b92b7d07c2bf5eae7423da3e0d55601ad22043b41d99615e86d4f0a79",
       "lastmod": "2026-12-15"
     },
     "core-temperature.html": {
-      "hash": "0818d1eeda0d4b0c2352f15506ff59fc1140c66c0bdb3ced99a96069e5cf36bf",
+      "hash": "950c9b664fe138603252796a760abb7bd89ffa165fa052017d9d62356e87c508",
       "lastmod": "2026-12-15"
     },
     "cosmic-dust.html": {
-      "hash": "656124e0914c06422bc8fe353e4b0e7edef0d1ce2258c4d42d2c197e4cf1d7f3",
+      "hash": "a786f4457e432c3ecf0175e565ac8b36d81726dd6d8e7c3f63dbf6fb49b5021c",
       "lastmod": "2026-12-15"
     },
     "crust-earth-elements.html": {
-      "hash": "c82b47e1438fa5aec8788db87048e2a3e4a209948efb330472b44e65d4d3bad5",
+      "hash": "ef3ed052aa6b23f42a795e6b72a8da2a4a855a0fd7060e60e8eb8095c8249af5",
       "lastmod": "2026-12-15"
     },
     "day-length.html": {
-      "hash": "22082bc08d03a716cb3e4eef89cd4e82f62186be014c8c637a435b0b4f246058",
+      "hash": "81b6dc32f570c7f08300c3309ce9a7bb9e6c02e47c0f0a61e9e3266ff836e16c",
       "lastmod": "2026-12-15"
     },
     "daylight.html": {
-      "hash": "86bde8a7868763aafccac3bf1bacc9fc212229deef662822b993754eda316bad",
+      "hash": "de06481b5e609ba53b1c04a317fcbd979b3d770bf6db185ec0663a85e8c6c3f5",
       "lastmod": "2026-12-15"
     },
     "death-valley-sailing-stones.html": {
-      "hash": "319f1f7fb9ef3f4bf5c74cb796185342b7ab14ecf7dfc476a27b69da228f10ee",
+      "hash": "ecb43e319040ea33666eb61e7cf42061322da01d469c6e631940a36d509a0356",
       "lastmod": "2026-12-15"
     },
     "deep-biosphere-size.html": {
-      "hash": "b72a7b531d03496f2fe54153dbabbaad31ce0658f8b4d6fa986207f9bef7cef8",
+      "hash": "85968c074d56833f7b87cbb5b3d2d9eeb3379a8b95b8b05bc4fe4479c76f8bf0",
       "lastmod": "2026-12-15"
     },
     "deep-life-below-surface.html": {
-      "hash": "1f2672bfdac827c18a6e8b0e1e3a2b3cf8adf884144f25f5dee39ce96d888cef",
+      "hash": "b9d48a6a418a98b679d8fde42412526772285a0a079918ba8f63accd8c493415",
       "lastmod": "2026-12-15"
     },
     "deep-ocean-age.html": {
-      "hash": "5b7928e95863e17fad1f2a561f8618a6e2814a2b733d822007f7f044d3f50d32",
+      "hash": "649c184f58543bff7961f43ae347e0bbc0cac00fcf8068322eb6939719689924",
       "lastmod": "2026-12-15"
     },
     "described-species.html": {
-      "hash": "b59012da22bf369466aeff5fa4a237176629ed142aeecbbaf864046f7a040372",
+      "hash": "adb327c74d4512fd85e042a7e409019e55e38eae14476f5dcf254799bbd4d807",
       "lastmod": "2026-12-15"
     },
     "dew-point.html": {
-      "hash": "bf2d47d381dd8ac0172aa1a3749b2d9a87f322bbf438342f9eb7abbfb842eb7f",
+      "hash": "32d58ca3e169c54735b7570807081c701841b7efd0bb7864601741778f6396dd",
       "lastmod": "2026-12-15"
     },
     "discoveries.html": {
-      "hash": "3add41fd44b34473884ed074924597cf9539dfe5e5933980e44ec6afc5cd3bb0",
+      "hash": "c06231e827d59aeb51bd52cfac44129deb10ef30795b01bcdb65c26e04db5bf5",
       "lastmod": "2026-12-15"
     },
     "dna-length.html": {
-      "hash": "6197f0414062c2c1378a47f41f7177ef432f5b1e9e1fe002717a8c3e67956a35",
+      "hash": "ad47025f38119cd88551bceab0b91fa76d38af39fb677af91c31faa9deb63fc5",
       "lastmod": "2026-12-15"
     },
     "doppler-pitch.html": {
-      "hash": "4827cd8068249996410eddfd1c7d878fcd5127da659025ff5b53fa7674563564",
+      "hash": "51c62a6f0bf21aebe37ca672f95644ac1d16e478b2a89f6e1f5587aa19f28064",
       "lastmod": "2026-12-15"
     },
     "earth-behind-phobos.html": {
-      "hash": "eb72026d1e08e9c7f914304097e70c2e4ba8b972b97de3b090c0c0c8003320a5",
+      "hash": "14aade7829eb19bf5d270fa329e6d3cf2bcc5cf84ba8486a6fe7753502000c6a",
       "lastmod": "2026-12-15"
     },
     "earth-composition.html": {
-      "hash": "e5e4118477f098e250bb3c40666cc12cdbfd5fb4a7b293b021800a8c4bae1a2f",
+      "hash": "bb168fda3384874656c6c3f08d400a16d1478f809dafc76a1f0eb3a029e13bd8",
       "lastmod": "2026-12-15"
     },
     "earth-density.html": {
-      "hash": "58d187230eaf4684e73296c9d31a0530da4020f03ed04b03ad67d051b8b9a69c",
+      "hash": "75d0a4d0807716e6aee53a897166211c3b41501586a12588b90744aa7b339cda",
       "lastmod": "2026-12-15"
     },
     "earth-elevation-histogram.html": {
-      "hash": "50fa863a4417e82e3a9130e3e9a23b481fda026243981d3b3656b1eec542dff8",
+      "hash": "79fd111c181e70af16939870e95c361801668e2bfddbaa81d4646e695945f551",
       "lastmod": "2026-12-15"
     },
     "earth-escape.html": {
-      "hash": "12f4a704c1dd6de7faef204be7d6a4c5d452f9eda43f3336dcea341b6e7ed1d6",
+      "hash": "5220c1fb493adbe87986c04c7393c3dda9727086e7e6862530fe55811353c594",
       "lastmod": "2026-12-15"
     },
     "earth-flattening.html": {
-      "hash": "804f2c784421bc022cf482ea31453fa97735577e47ad87d5dd901c03262dfea2",
+      "hash": "7f30c12087c4a80bdf525b8a875a19b48adaaf863c9ef61c57497622abe0b22f",
       "lastmod": "2026-12-15"
     },
     "earth-heat-flow.html": {
-      "hash": "3366d4913bce07cd75ed2e0226363446c05b2dedab7e1de4051ee4338b019e71",
+      "hash": "8a43bb1c75d3d17b70c6c69f9227cf2707a5c7af27dc4208eb81c0d4407642ed",
       "lastmod": "2026-12-15"
     },
     "earth-history-clock.html": {
-      "hash": "bbc5c5d08edd1240d932edfe9fc0468cbe608fb62e6c5d57fd036a0d582b747c",
+      "hash": "a96f9bb0a5b816fa1e67101a671894330b383dd16a55616cfd10e56792a2590c",
       "lastmod": "2026-12-15"
     },
     "earth-layers.html": {
-      "hash": "bcf729a59a0df90f52260b33aeebf707ef7aeea87b5e4e0aafa315897d455215",
+      "hash": "f0ff97335848ba9331e52beaa1a5ae7d3d50f57189b5d94212cde7c0d616d560",
       "lastmod": "2026-12-15"
     },
     "earth-magnetotail.html": {
-      "hash": "45fe4a85b5a0a9f3d7e7130fbbcbe7261de51dcdc7861ef1a8c0d9618a5a46ad",
+      "hash": "09eb5d42fe672242084e88b0d1385ee9bfca06a7a782156d1fbfb633c4ebb88a",
       "lastmod": "2026-12-15"
     },
     "earth-mars-distance.html": {
-      "hash": "fd136468b098c5abaa4a38e4a2effb06040a981b80f2d6608595126e333a7bd1",
+      "hash": "5025d6f4b8ef029fd4753715306a2e013f14396802b8db74056213590f5c31c0",
       "lastmod": "2026-12-15"
     },
     "earth-moon-barycenter.html": {
-      "hash": "f3cf04465f287d9878e85d230fd62180cfd84cbe8b54f6c6b1d4953a9a745b62",
+      "hash": "fc8d1b3132f66dc8f7cd1616fc6ec485cb31f095a9460d2385ca60d705c3a97d",
       "lastmod": "2026-12-15"
     },
     "earth-moon-from-mars.html": {
-      "hash": "cbee160faee8f53a925885ff0cdafaeda43b9d5dc6001c1644b71323a1b9770a",
+      "hash": "df263efaae839f1054f70dd0f5cea2c64ad706adfd7d4d7c155a7f37eacdd876",
       "lastmod": "2026-12-15"
     },
     "earth-motion-speed.html": {
-      "hash": "bc4c1e29dbdfdcc9c3857b7359416e4703dac851686ed6a27570e15d34cc7942",
+      "hash": "9bf09f524555be6a5367415ea0e2eed5e5ba008c7dad8723f982498095829841",
       "lastmod": "2026-12-15"
     },
     "earth-water-spheres.html": {
-      "hash": "a9309ae08fca5ba9bf7cd8ea29a305f44af5bcf6f1520c1611b297c8ed5752b6",
+      "hash": "7f8740905a3c72ca6679eaa90c0a1e86a72a68e0c94fe51d9fdc92ebf5ab9b40",
       "lastmod": "2026-12-15"
     },
     "earthquake-energy.html": {
-      "hash": "4f7572e40a7e944d32c4fd050040a6c4692653d68ab3c8c826d557f2bd27fc0d",
+      "hash": "deb25b9b5fc8855bf5bee2384e38dc79522e3e401453342c0eb0d5179bc00675",
       "lastmod": "2026-12-15"
     },
     "earthshine-crescent-moon.html": {
-      "hash": "5aadc7484845d8238fd586f149991758433a4cd2033cc46349b61b34c0c51060",
+      "hash": "1af63f0a006cec303a8057c7774ff5e6b90cd784cb71a16ecb2e78bccb0169c1",
       "lastmod": "2026-12-15"
     },
     "enceladus-water-plume.html": {
-      "hash": "5418baf2d1137cafc104e8e0db4f194f26ba1b6c9d59a2020865ec8c417776e7",
+      "hash": "95e9961ab1ace0b603cddb35794b79be49c1b0ba746a0a20a0a4ab2611f6ead3",
       "lastmod": "2026-12-15"
     },
     "europa-ocean-volume.html": {
-      "hash": "2ed424ba41b0e5aaa7881bd1563ac15f8050560b54e4150db70be728d1cebec8",
+      "hash": "e8aa849172d8d29a00074e9653ef93e6bf9f3a15828f58ca002164c3561d03d4",
       "lastmod": "2026-12-15"
     },
     "europa-oxygen-production.html": {
-      "hash": "7b056012f54442b00b4f8cef2b2a49047b55bcc0600d7e394f5f9f47bf3b7c43",
+      "hash": "5447c847fd77928c0993ca0ee03f6dbf5320868fca46c9488bc6202ef5e9ba68",
       "lastmod": "2026-12-15"
     },
     "europa-ridged-plains.html": {
-      "hash": "11281a82f8d005dba568a5c2c3594020aa6ddbbbf786d63d8be42d051da545f8",
+      "hash": "78f6f8fadc0a523309c29a1b8207588919229da92c381351efc1d626aeaaf4b0",
       "lastmod": "2026-12-15"
     },
     "everest-chimborazo.html": {
-      "hash": "b6deb80e72b698c7eb14f16255da7fb4b561fd6a5da34f770092e9b577c22865",
+      "hash": "5e8e1ab9371957cded781b10de0a0cf0b10510d01e7f0957410e6f0fbbfb8347",
       "lastmod": "2026-12-15"
     },
     "exhibits.html": {
-      "hash": "303c12945ce0bca049082623efd42ea9efb27776d0ee6b21bbefd9c7e21e4f10",
+      "hash": "46388f3ef249665b68b8bafaaf1b87ea24ddc4dc129230aa81e84cfbbb4f7472",
       "lastmod": "2026-12-15"
     },
     "exoplanet-transit-depth.html": {
-      "hash": "e4341002879e5aabbee159688088e129c83c4003bac59c4289d5bbf43b4e572b",
+      "hash": "91a8ef99a894e3d7fd87f2dfb0585bd092aef6248d1b53ca76336d58ac088e4e",
       "lastmod": "2026-12-15"
     },
     "fault-rupture-scale.html": {
-      "hash": "34003f66ef8b07e093526c271bb5d5bd1cf85be7c3cd49dcdf3f7c640446fe37",
+      "hash": "8f4c481e960475bc4a2906d05a7d211c853dd02732988ad4ffe0c1f5eb261af5",
       "lastmod": "2026-12-15"
     },
     "food-web-energy-transfer.html": {
-      "hash": "7dde350d254743eeffeb9d9943d80db4154de1e0206428bb449fe4707f3a053f",
+      "hash": "0cdac8f57a33a91a43fe5f41b7204feb3bf96d16c1ef4be9aa251f8240e818b0",
       "lastmod": "2026-12-15"
     },
     "forest-carbon-budget.html": {
-      "hash": "766a2adb85063a62cb5e1db5cdd71e7c63518f6b2240e46b41ea489069af0188",
+      "hash": "7e34cc9b59f4dd8337de8e86fe2d52ddcfd6982ce1c25199a125dbf37189e213",
       "lastmod": "2026-12-15"
     },
     "foucault-pendulum.html": {
-      "hash": "1af7ed3b7abc743f93568699a7e5725fc2fd90641bd3d5055f521f4c1abca353",
+      "hash": "3bf37cc60bbbca3e2c64d8bb3f92712cfeb71136c6f46ea28b44f263f63138f2",
       "lastmod": "2026-12-15"
     },
     "gas-pulse.html": {
-      "hash": "31894ab785a7e3de2aedb3bb2e299108658948acbdba70b89ae01eddb8da1631",
+      "hash": "475f7749388d32d6ac86a568a4d56fa6d03905f2c6044b224c70b659428983cb",
       "lastmod": "2026-12-15"
     },
     "genre-air.html": {
-      "hash": "baded6369bf3ce606029a35179ab6d761a824f53ec7485651c3dd22375396bca",
+      "hash": "b61e025236a984232638433ef986bc745b891e49ea907d85138c73108d8c672f",
       "lastmod": "2026-12-15"
     },
     "genre-environment.html": {
-      "hash": "6982e3fdad05d470194a67dabf3eef7ec717bbafb9ed3042a34fc17ecc1820d2",
+      "hash": "f58246260340f00dd25982d02517443f5a19520c85b4bcd1ebc06823fcd78332",
       "lastmod": "2026-12-15"
     },
     "genre-geology.html": {
-      "hash": "8a961b57b31d4c4dd81b07e45ee212bdc5294b0664f3dc964998287d719e7007",
+      "hash": "138520e0514ac2e2cfabe6f396125f1b2ff0121f6d68c52c3a9393f14bf00ef5",
       "lastmod": "2026-12-15"
     },
     "genre-life.html": {
-      "hash": "afa41cbcb57e26492274b8fd96e7b06c1e627d5f074e76de36c607e14c70bc34",
+      "hash": "252bdd7a96359e726d1cdc984050b234ab14ec57ffbf9cd4a56d19f181bdabd8",
       "lastmod": "2026-12-15"
     },
     "genre-matter.html": {
-      "hash": "6aba7e7b710bf04582a752b21f555bd79e33e10651260f7c65c256e642565631",
+      "hash": "a901915229642314aadb1029d1f42ea653118b52f4214dbc46f100bc314b8bb1",
       "lastmod": "2026-12-15"
     },
     "genre-physics.html": {
-      "hash": "cadf351b029abf7fe65c7aa799863b391c428512e1e665b8bb618716a3228729",
+      "hash": "c06ef1e49117a1159386b85ed218da71bdc95a19bcc69c53b2c2e549ad70f7c6",
       "lastmod": "2026-12-15"
     },
     "genre-space.html": {
-      "hash": "eb10bfa606bc619a18f03fe998dffb5a68593521634fa0e93ffcf3a37886cff4",
+      "hash": "b47f60e35024fcf7a057f426b4b54ac840c7a6764bb5b2cfb1c3dd4dd28ec056",
       "lastmod": "2026-12-15"
     },
     "genre-water.html": {
-      "hash": "f73c16b11ed945c78ae3ae57468268576e6e252d67b7e9f367decfce07822eb9",
+      "hash": "a024d968ee31456c36d7d647681f2c1d5b111bd8b7885df307a42381d3ebe685",
       "lastmod": "2026-12-15"
     },
     "geoid-height.html": {
-      "hash": "8f8ea6d0bbd6521dbb967e55a9ba2fbee394cc6706b66de6875579b75d843b19",
+      "hash": "b1817e1a4326cfed03e8819d34cf17be3d27581d19884488d6570e97be233657",
       "lastmod": "2026-12-15"
     },
     "geothermal-gradient.html": {
-      "hash": "aab64d6a171edf13c28d379518fa90a036f0ece321b24267395b612d82508ec4",
+      "hash": "32aefad255e358c8302133e0b42e2dbf897592b280bc55fb11697708b8617e5b",
       "lastmod": "2026-12-15"
     },
     "global-biomass.html": {
-      "hash": "67137f1249f30cdaf074dc8d04086de5d3272e96abd409eca2f745e385772db1",
+      "hash": "31b5a5f03a404ab8f3c236fbd2a425f817b44fcebbe5326215cff9499a5b1bcc",
       "lastmod": "2026-12-15"
     },
     "global-farmland.html": {
-      "hash": "8e3ec3dd87676c238ea29d3a7626f6474fc2bb83ebc027ed159b3c27e1230856",
+      "hash": "1a8483fdd3d2f5382bb764d93cccae10a2cd6ac29783b171f8f39d77e8ebdb1f",
       "lastmod": "2026-12-15"
     },
     "global-nitrogen-fixation.html": {
-      "hash": "fd771789d5c38c67d5540f1ab4a34fdce4c7b210ac6e14557f38eaf439a1bac4",
+      "hash": "addca025004d7640301e7aee1d02a5a93af32ecc360555f4e091047c19501522",
       "lastmod": "2026-12-15"
     },
     "gps-clock-drift.html": {
-      "hash": "06e6d9621ef8e94b2d8c0692e309d266f069fa4b37f4fd94f709c8c5bbe48991",
+      "hash": "d8a1214768d3d5ac9481a7c6e3cc943a4ff43aabaeca23df62956b140a23a5a6",
       "lastmod": "2026-12-15"
     },
     "great-circle-route.html": {
-      "hash": "8f60f6e29f18f1c8beb877fe850714e0540eeae41602032ef1a837e7fe99e2bc",
+      "hash": "14c1cf7bcb97490bb0b5814cc48bf83000c4eeaa3cc13063c24f1f4f7d3180cf",
       "lastmod": "2026-12-15"
     },
     "greenhouse-layer.html": {
-      "hash": "6055094d334742679f0e53fc1c382765a969bcfe48dfdeb367091f9772096a1a",
+      "hash": "86a49389e469ea7612b33b5ad2aaed81d766ba0c6727aa53124fc6f1cb62e570",
       "lastmod": "2026-12-15"
     },
     "greenland-sea-level.html": {
-      "hash": "b5bbf24e1c9d8ebe196bb3d3010cc4015a88ca01ae2aa9d584d781e13c40a83d",
+      "hash": "65ecfe5116b2dc6486d16967cf41374885835c53dc16caec5f6fcb024180ed5a",
       "lastmod": "2026-12-15"
     },
     "groundwater-age.html": {
-      "hash": "769772f8a6663a9b35c145bc5564765d9e2c38f16010db4426a610cbf671fe34",
+      "hash": "d6371a7a146ebb0352c507ac85f03761da97e5d567ff8baace482e2902271d6d",
       "lastmod": "2026-12-15"
     },
     "heat-storage.html": {
-      "hash": "5d8f76642552968aad951c9f8a7fa1f128f6c70186b4c2331b0ac787bb4272fe",
+      "hash": "4ba7f4c0fd1df1bd6f4f49d8d7b011628fc32a4f3adf13f9f123038ed63b83be",
       "lastmod": "2026-12-15"
     },
     "horizon-distance.html": {
-      "hash": "d4463df4d90af31736b1fb7977d7e2dda9a1ad493e335237dcaee12c3e8f50f1",
+      "hash": "77e7aacee025ed2fa37a82034ec59f6c2a21e9b00a7ece1324ce49c933bfdde6",
       "lastmod": "2026-12-15"
     },
     "hubble-extreme-deep-field.html": {
-      "hash": "20798057ea86bbcd23b24301ca5ed1e9c434dc3afe5b7e547419c72931cf2061",
+      "hash": "a4d351809b5ddd1590cf109cc12bc31b38d1e3d33d7bc4a98d2e6b45e9d071d7",
       "lastmod": "2026-12-15"
     },
     "human-cells-bacteria.html": {
-      "hash": "f19639fb9eb10deee11e2f8c4a17dd52de04f1ee68bedd2aa07488664cd286c7",
+      "hash": "acdaa8465f4014039096d3610525bcebb6d14b867b24126521b8e8b65f5e8809",
       "lastmod": "2026-12-15"
     },
     "human-made-mass.html": {
-      "hash": "3a78af5c03536f32dc157c234cedfa3367b163f9a6f9443fb758ea4fc3992fc2",
+      "hash": "1dc881dbb09f723871a30e123dd990be9bd4d0dcebca05bb2a0d762773ef2297",
       "lastmod": "2026-12-15"
     },
     "iapetus-equatorial-ridge.html": {
-      "hash": "7cf087a703e443101f70407ca217ddea95e335c75475c0d2fcec196a8581794d",
+      "hash": "33c68b21a0ba24543e8e33e651256da5a81b7007762443357ce3e2c452d56098",
       "lastmod": "2026-12-15"
     },
     "index.html": {
-      "hash": "17726368ee5364252c53022e1835bbb415a52e53c0240430f48c43b84b166b1f",
+      "hash": "749f00af4d88d9b86788c32b224d3b97860f6632d6bd8fafbc52b7495c7e2698",
       "lastmod": "2026-12-15"
     },
     "ingenuity-first-flight.html": {
-      "hash": "610af06ef9aefffd36fa5bca7646807ba097a2f3020718520f08fb01ae69efa8",
+      "hash": "2d069419071641baf9c7b6f83b22da53a6827be8a0d13e290fea4905ac941629",
       "lastmod": "2026-12-15"
     },
     "international-date-line.html": {
-      "hash": "fd8b65d6a42401d2adb063b4b9e32bc071fe8194286a6ac0602b31970676fa2f",
+      "hash": "6d9be9635e2012096213c5f9c087c52840debd80719d80032658a27d62ac7aea",
       "lastmod": "2026-12-15"
     },
     "io-eclipse-light-delay.html": {
-      "hash": "44cd3c40ca0dc32573c89cc6ba4cb2518fd0cd11c10db07a772a731656950dcb",
+      "hash": "33fa4a8b81e9c189a7d1d5798a59af144b6ddee2efe57dc1b239c1e900f37414",
       "lastmod": "2026-12-15"
     },
     "io-pele-plume-height.html": {
-      "hash": "6748b8731908e602b5519cab67288cdd9b0cc54cc6548a2f6f98b9d42c417d22",
+      "hash": "e8daa898848f86bd7f48c96ffd0493252202f0cdb37042523e9b8fbfad575648",
       "lastmod": "2026-12-15"
     },
     "iron-in-earth.html": {
-      "hash": "bb88544d2a35ddce5a2f39898b72490b066abcd631f8b43b7ebef7564dfe4480",
+      "hash": "24e0d72b2f2508a3ae7ccb39892f413f4f0ab050d9294422863531bd494a7a13",
       "lastmod": "2026-12-15"
     },
     "irradiance.html": {
-      "hash": "70b546b6c409dd2941270ee89de30550d8d5ff3f29384635c9b3098c301e69a8",
+      "hash": "ae0f94c4965df2fb16d25c4d6381a91242cc9b8f2a006f2ef7c8628e8a0d768d",
       "lastmod": "2026-12-15"
     },
     "jezero-ancient-lake.html": {
-      "hash": "cf8fdfdef2a3f34f83ad21a7744100e62ec30a3d149d96ac32f197b0a7977011",
+      "hash": "1bca4826a6800ffe8c1e9220279ba261a5e90accfd1e0881cfe54e46b1b14bfc",
       "lastmod": "2026-12-15"
     },
     "jupiter-flattening.html": {
-      "hash": "211ea40182069f2e05376671bb9edf4d280894cbde5f834cfa62e3fb0f3143a4",
+      "hash": "a4e51e8ce12999a214a6393182b91e1a910c843b5b6aa8d9b32fb1be2b472c41",
       "lastmod": "2026-12-15"
     },
     "jupiter-great-red-spot.html": {
-      "hash": "1bf6be668cb964bffb4a549d7744ab13744fcd81a9c8951b0c1a27e210ffdf6a",
+      "hash": "c48f1d4c59b02ed8cdd301e70cb98cda01f050afe92a38051dd7c63e986cfb34",
       "lastmod": "2026-12-15"
     },
     "jupiter-moon-resonance.html": {
-      "hash": "2ba401eb06a731315591e0cc1f9ca056398990429a2624880ee12fade118b156",
+      "hash": "23471216a90f3159134db021bb6b56fbc69cc24d29ec2ba5007e8a0ba3dff4bf",
       "lastmod": "2026-12-15"
     },
     "kola-borehole.html": {
-      "hash": "af9b0db47c4554c73e2c9949f22dd2fd7be4e167808f76c138021c9a5eef4a90",
+      "hash": "ccc45feea9f22422f1b9250f81e5d9617ff7fec891277858a8281d1426eb285b",
       "lastmod": "2026-12-15"
     },
     "lake-size-and-volume.html": {
-      "hash": "c77a35559fbe9f99862b323683e1886e31ede39770ba0f5050b3b2085ddbcc57",
+      "hash": "6083cd8204d4975c7f9ffbfb3b79dc9cf6a876b1e0b36c1004c3edf6a3d7a0c9",
       "lastmod": "2026-12-15"
     },
     "land-elevation-area.html": {
-      "hash": "03a481b14e971dcd7f96b8323c71357520d6b9b1f1e14dff83e98867ae1d035e",
+      "hash": "8fa47330c4161b76fb87081ec218eb159851fa99f2719e16421153d41f9ce181",
       "lastmod": "2026-12-15"
     },
     "land-ocean-area.html": {
-      "hash": "82fe3a4c411b0b56229c884e2bde53938e8ce5d3ad2f73ece10adf118b347c12",
+      "hash": "b264f4d07abbebfef60c605855074f2826f5bada32fac21c9dc7f475052e1905",
       "lastmod": "2026-12-15"
     },
     "land-ocean-primary-production.html": {
-      "hash": "ab3cfcec35c54840f7d929c0b44c435cb266ea794ced82cdb524363d84b5129a",
+      "hash": "8bd4d3af96d85d162ecd6bbcf27f9344b57618f84b218eb6acf6bdaecdeaf7f3",
       "lastmod": "2026-12-15"
     },
     "largest-fungus.html": {
-      "hash": "fddf0fe02d917a792b4c9b6655c971bcfba332637b217105132c1d2f5990efe5",
+      "hash": "f0bee3d2e30a58f3371406aa487e3f5578bd755ac18829e8856ef1fabf805092",
       "lastmod": "2026-12-15"
     },
     "leaf-stomata.html": {
-      "hash": "ab7b10bf88a556a3610091b19fcf2974e69652f935174a6d019237bd1cd60666",
+      "hash": "b31a426dc5c98eb39248f388efd2e5820300aca89609ecf6c9ea5a738d44e513",
       "lastmod": "2026-12-15"
     },
     "life-temperature-pressure.html": {
-      "hash": "f619ee372b0e3086c1316c33c1313bd6d80840fff78e92047593845c3123358e",
+      "hash": "3351b48a6e9404b0afc4167a5b9de487340ce962822912b1a8eaeacd9de4369f",
       "lastmod": "2026-12-15"
     },
     "lifespan-and-generations.html": {
-      "hash": "bacf376b9dc4fb6f143f5cf4fd962a41eab3348b3df9e90d1be612a4531bcb37",
+      "hash": "5d34dfec4f4eb164985208c4c5d26d92b0b10562806929ef94a108e4e7bf5ec5",
       "lastmod": "2026-12-15"
     },
     "lightning-flashes.html": {
-      "hash": "0160ada1a51ab82abff4891916d344de2c9a438e04af682ceaa769a0c824faf8",
+      "hash": "911b7b156a086eefb31cd98a32b8b387f7cb53d32427ac908570a847126af27b",
       "lastmod": "2026-12-15"
     },
     "lunar-eclipse-orbit.html": {
-      "hash": "a9951b0b06bcfc6a136c41429af235566315138b87766e59c15f0c0f77dcf5e8",
+      "hash": "9edf74aa34b91fa2a6585a0a8327bcc0240967295adf41ad92612cfd584e1107",
       "lastmod": "2026-12-15"
     },
     "lunar-feather-drop.html": {
-      "hash": "153285fbcc40739b6b8c0c047f691187feafe03a00c4a8a42081031d3e4211e1",
+      "hash": "0670df06d45ca59dbf83dccf4cca8c9892240779bc05693217dcecbfd9f946ed",
       "lastmod": "2026-12-15"
     },
     "lunar-impact-seismogram.html": {
-      "hash": "aa4f36f9c7c543a74f7f6b0af146f80c02326322e1bf27623b71737a323354b5",
+      "hash": "0a2a9fdf95e297393c2c1465ba85f781477e661689c748010d2558f089e55e88",
       "lastmod": "2026-12-15"
     },
     "lunar-recession.html": {
-      "hash": "bf650f5da982d03f84a00f0891f4b92f268a776950de9608236afbe51f1137aa",
+      "hash": "7a6d8ea06c7b1f7a8fdc253dd57bcec88407612d99c57bbbecc16cee5c5eab02",
       "lastmod": "2026-12-15"
     },
     "mammal-biomass.html": {
-      "hash": "800e251b7b4daba46f5f6a2c87c27f34950c32d2b876b2d94c44613dc252212b",
+      "hash": "be20633ccfbccd248a8b5f2b481c4fd6452d4b8b0364e008b29b172f63cf9e0b",
       "lastmod": "2026-12-15"
     },
     "mammal-metabolic-scaling.html": {
-      "hash": "45881210261fa34bac2ab1b10bf1ca013d5dfbb18c59c968bd581346c7aa7717",
+      "hash": "23052857531c80aac9f8315d9a7f8b5b9968dac572bb6ac4a5e38e3f95ee8517",
       "lastmod": "2026-12-15"
     },
     "mantle-travel-time.html": {
-      "hash": "ea0fb027c959ad85d32190fad6536542b5696def2bef503e4eb78deb03467f80",
+      "hash": "06e8e00c9037104984fe72a7b6c2b4cffab7a1af2706d6eb15fe86159aa9f056",
       "lastmod": "2026-12-15"
     },
     "map-equal-area.html": {
-      "hash": "5bb764fab0c31de611fabc306806e6e28e72369bcf8bfce5cf6ff5289e41cd91",
+      "hash": "7407e701bbd80334edee414ac1efdef1b8d750e97635ec5ee25d9a513e4f565a",
       "lastmod": "2026-12-15"
     },
     "mars-dust-devil.html": {
-      "hash": "e5ac6f7cfa4c2898e5abc2d1015fdeeabd478ffc146838e43aae3d9089fbd969",
+      "hash": "b6d81794bf7f7ea0a53bdf95ebdc42cf4f0b111b579065e0e6befba5929af7a2",
       "lastmod": "2026-12-15"
     },
     "mars-dust-storm.html": {
-      "hash": "158ba1dd131214983602ea5c39b8ec8098d26617a9df3008dc700fa61096a928",
+      "hash": "ff9e727afab011d745e1771986dd963c36ac656dc1dc16336595c4bc009a2bd8",
       "lastmod": "2026-12-15"
     },
     "mars-earth-canyons.html": {
-      "hash": "9843097274fd3a468b4a91e0478979af5389879ca5e99059d30358cb131ece18",
+      "hash": "f91d3bc15444e37975be78d6cabea1179e05be4bd59c72979ab4ca368d4f8b37",
       "lastmod": "2026-12-15"
     },
     "mars-jump.html": {
-      "hash": "10599601ab2a35a93654b466a3b5e60035601c597846718a48673fc2a7bc71b5",
+      "hash": "885ff93cedfe2d6797342333ed2cfc920d7547e71650adba0982326b0025b327",
       "lastmod": "2026-12-15"
     },
     "mars-polar-ice.html": {
-      "hash": "181bc45442ce54adbcddcc27fc6c5827410a5244d4351a6f3d99c25fd7d23800",
+      "hash": "9381404dace9004180453a3e73eb1d448244d1a6519d395ccb90dc794656fdfb",
       "lastmod": "2026-12-15"
     },
     "mars-seasons.html": {
-      "hash": "77884dcc98f59e15672055f100b909cab09216b9742afa0b9166567be93370b9",
+      "hash": "0969530b3b5ffcbaad5a3fb04ef744f0e772e37df7f71e492a7d9577c9d0ca6a",
       "lastmod": "2026-12-15"
     },
     "mars-sound-speed.html": {
-      "hash": "c89fe7894be64fda0b42b8400a36913dfd61d76d074a4525dc0558f149f0178d",
+      "hash": "359410940c28f2d723e109d4014faa7c176d01bf01582f482ab5f543639b2d75",
       "lastmod": "2026-12-15"
     },
     "mars-sun-size.html": {
-      "hash": "6c080db66a59dc8745652774da7cf8010f303de9ea75fc9e6f9617dca297022a",
+      "hash": "74cd737824ff07d4d0dda9ed983e7bc23f260fe607d7a395d613a6d6c4c218a0",
       "lastmod": "2026-12-15"
     },
     "mars-sunset.html": {
-      "hash": "a011755bf9104fe168b8d3b030500d6095dcb6da3d1156c10cc7c2cc9fcf0ebc",
+      "hash": "181be117f60fee1cabfc003626039bddfebd1af4a032c5b4826ede1c8c01c8e7",
       "lastmod": "2026-12-15"
     },
     "mars-surface-pressure.html": {
-      "hash": "ce4a63141ada2a60a74ea2775a3368b651ae7988e6fc3bcf1479f20b74761f1a",
+      "hash": "3fb607ab9bf82ad5f7a18fdf33c861fbe4c4db5e0a3f00b3fb2ebe50bd822f25",
       "lastmod": "2026-12-15"
     },
     "mars-two-moons.html": {
-      "hash": "235a913e461eee90c58b806ad92b3c096dcf97a28c3b3f69fd3902794bbec05d",
+      "hash": "9f0cbd1764b15f370c01a87d4498b787f19ee5fe1e2f77f584094e3102f57513",
       "lastmod": "2026-12-15"
     },
     "mars-year-length.html": {
-      "hash": "5ec8f57384d3d98a3e3ee844066a51866ad0f7d39ac722c71ffc3ecff144eaa0",
+      "hash": "d38ef8a23d6252e7e67af95c922ffcfe3e35283d17c2acdc84c723e431353f08",
       "lastmod": "2026-12-15"
     },
     "mercury-polar-ice.html": {
-      "hash": "2337c686439989a4e6ce51ccd0b2e72c287188eca0768e02955fd93364674649",
+      "hash": "b3543326d167c9a688f44b211388508dbfeb4a74111851ca31a4c35adde3c99e",
       "lastmod": "2026-12-15"
     },
     "mercury-solar-day.html": {
-      "hash": "9c73ad7dbd5f327346f84220bce1acd66d8e272ce39c0f62fb4961c0b5b12dae",
+      "hash": "eceb0ca2fbbedcbcdddb1b16c753ba0cfec1b1b04be33d456a82dc6ac97d1c5c",
       "lastmod": "2026-12-15"
     },
     "mercury-solar-transit.html": {
-      "hash": "06a297b39e495ec2a30f0cb5f23d621e069c2a0db0ab8106965b1e5129519cf2",
+      "hash": "68cba11bfca32067826ca0e623057c9ba0fca670d9b4a85e1c8b736128e23613",
       "lastmod": "2026-12-15"
     },
     "mercury-sunlight.html": {
-      "hash": "fba9f847266b319ca26b6102d3a44fa031c3322bda27e00d8bea3068b344407a",
+      "hash": "9eb742e85e00f8ca330198e0d6f14c17c9120b0370b84173887e26adb1661dd7",
       "lastmod": "2026-12-15"
     },
     "mercury-transit.html": {
-      "hash": "5784f33cc1fed4e4654b5ae0f9651ac23b573ab39ba80623adcbd5fcba9324a6",
+      "hash": "7fc7dd24d265cbacf98a603a3331165c09dcfbfa415b26e2c3919ca4b05ba23d",
       "lastmod": "2026-12-15"
     },
     "meteor-shower-speed.html": {
-      "hash": "2469a2b79fddb64323746d1bba9ef243e8f20e46ffc6be1c499931cfd81215c9",
+      "hash": "3e2f4bf373f3e9a5921b7e807eb107dd8d047e494ee9621eced8327145c05264",
       "lastmod": "2026-12-15"
     },
     "mid-ocean-ridge.html": {
-      "hash": "ffb9ed18d9c185a1221a0c7489739bbb63d49a012ed50c309b86b5b65f675287",
+      "hash": "ec18ba93a0e29c3e58fb98f5bb93cdfa6045eba7a351f1fdadf382248bec94fd",
       "lastmod": "2026-12-15"
     },
     "mineral-species-count.html": {
-      "hash": "643623ea39608ad342c50669de03f23495d94da95a1bab807de4009b5d3b33f2",
+      "hash": "b153bdd26a4289a152a02d1bbc981f1bc29c4e7d3478e3b6d48fc4cc7a9651a6",
       "lastmod": "2026-12-15"
     },
     "mohs-hardness.html": {
-      "hash": "623918ce974aca2c9a37c59aee2ca51675b9f10e4307a51479d4795af27c9c07",
+      "hash": "c36f2a20380e1867934af05f9690764519f573354cd5c238fb991334bcb8c799",
       "lastmod": "2026-12-15"
     },
     "moon-earth-distance.html": {
-      "hash": "473e42d3e3b03069be603e2067ca7c83a1493968c51e2f65c756f03517575c49",
+      "hash": "9a41a67cae9bebd5bfe97424fd2973aa8ec12a851709545970adfeac77b9b722",
       "lastmod": "2026-12-15"
     },
     "moon-earth-scale.html": {
-      "hash": "1dc0915eee1765dbfb66518b06dc943b461cb904a9fb6744d3f2dbb66d9b1b9b",
+      "hash": "41b3364e6eaa809f189df25e7e8c3b338785c3dd4b1d29a2eaffb64f9e913ca2",
       "lastmod": "2026-12-15"
     },
     "moon-illusion.html": {
-      "hash": "28ff61ee69a5188b9a1623ffdca2d2300f55a3f39de5c38b67e2749ff5ba0bbd",
+      "hash": "f76e2e42590722f35c9c91fb0f1a3e783912836ac3af6b64f1231a402a2c5574",
       "lastmod": "2026-12-15"
     },
     "moon-libration.html": {
-      "hash": "64ff9604dfae3a1b013376d1a5ef58adfb2a2d6cff5d06ec387623437be4266e",
+      "hash": "2d7301a776cce5e680cf28503752796555b7c5247dd9bfbb5bce39ae00bdfe13",
       "lastmod": "2026-12-15"
     },
     "moon-orbit-day.html": {
-      "hash": "10e19127e52be5f6dd03658d50158d0ff725957e211703a2e099bcf596906fbe",
+      "hash": "0a21e07ee6a7ee8d00415e5bbbd188132c8833368bc4e0fa3738d072bdd06449",
       "lastmod": "2026-12-15"
     },
     "moon-phases.html": {
-      "hash": "4d12d5b6fb50c9c261b77da350623f70d2f87fe1c19ab7425e3b1cf48d111a56",
+      "hash": "58af26f20a94a584c4f7bfba7c76d448c69c7c0c97805a0ed6cbda42a7e9bb0a",
       "lastmod": "2026-12-15"
     },
     "moon-synchronous-rotation.html": {
-      "hash": "81cb8ec3fc0bd084043802ee4a2e0ee85af7e037e0e84651aa534bb87fa5e2ff",
+      "hash": "869bbf3a2e6d762785cb23494e1bc5d8ccdbaf26d41f1ca6d63d71f53c6255ac",
       "lastmod": "2026-12-15"
     },
     "moon-two-months.html": {
-      "hash": "339cbb20b72486781d782dd27cb161a8d5571abd6dd77e1e424995cb6a185ef5",
+      "hash": "c17bc533b73ec1cf927eef72723143d71c8bafc9bd304a14ce870bba5739847d",
       "lastmod": "2026-12-15"
     },
     "moon.html": {
-      "hash": "613b263c7b3da2ceded6613caa2f4ff481323f15ba5e293f8643be1713ac41db",
+      "hash": "be1a58f4da301205f7d09a9e25ca8222d8ce8700fd93d492c57670d95dc33f3c",
       "lastmod": "2026-12-15"
     },
     "moonlight-daylight-street-lux.html": {
-      "hash": "c3bbc2e88932647db3bc6c163f8591abaa78649c05f15c276724c557431e5189",
+      "hash": "04f657ae9514d05d29d14a1f3398399a0c4df45e7b88242aa4400a3e2a654d97",
       "lastmod": "2026-12-15"
     },
     "mountain-erosion-rates.html": {
-      "hash": "3b38a4b8c015a4037030445eab86e93779dd3b605c69abaa5172f656fbc6302e",
+      "hash": "49a63b54ccb1ee3cd77526eb1d41a053e06e017bbcb83d8e55e530fd31755f28",
       "lastmod": "2026-12-15"
     },
     "neptune-winds.html": {
-      "hash": "7580da86b8bae1f7592254df471274b5484c4ccf642e427e9c76787773db1de0",
+      "hash": "1e3ac2189c2502a1bcd1e89786282a76d72fd6298d60ecd6e7337695b3dd311f",
       "lastmod": "2026-12-15"
     },
     "normal-gravity.html": {
-      "hash": "981706699060a5e8b97b5f38fd41eda527e4a90a86bae209ff715316f8a4cf27",
+      "hash": "849feb43d2beee92c0ff2c964c18abcd19b05c912efd145a81e18f28820015e0",
       "lastmod": "2026-12-15"
     },
     "observable-stars.html": {
-      "hash": "97085b2d3c272c11a553a5f9b04c653a6cae72f9b1f922aae4c5c29b0f9d78b2",
+      "hash": "09797518a303f7d63f325fe26f28d0f6c5a7175c14eda18452a5376ccaca6d60",
       "lastmod": "2026-12-15"
     },
     "ocean-average-depth.html": {
-      "hash": "5f4aef38b4c17cb7f425250b662190c448c28acf1c7da2a756d11a18ce09dd13",
+      "hash": "1557745da807f31055eb5b3107c51f290aecd60fd19c03f45b4440bfdd144e45",
       "lastmod": "2026-12-15"
     },
     "ocean-depth-pressure.html": {
-      "hash": "4ef19b2a2ee8afe8dcd762e2d05af1248cfcb29215188ca0c8511dacb5b59097",
+      "hash": "847b90db61ddc01e947485fd16f414685b6dcb81f3ab4fc062744aaf765b67bb",
       "lastmod": "2026-12-15"
     },
     "ocean-floor-age.html": {
-      "hash": "36919908c889873880947db4eb421fbc8ba9394bee2158613a70fee3d56450fc",
+      "hash": "b0a16bb1d7cf75895e4704758f11815b7c33760d2c03ff311e9930ae091758ae",
       "lastmod": "2026-12-15"
     },
     "ocean-gold.html": {
-      "hash": "4fc8e89a9541e211094139ac52face8d350aa0836230b2eadc1fe4ce95e08707",
+      "hash": "e83c2cdb69e5c4b64966be820101d0ea1ce3d93745d881bf78c5667eb9ba9142",
       "lastmod": "2026-12-15"
     },
     "ocean-oxygen-balance.html": {
-      "hash": "59acc3bfcc71bd133090e2d8dc41cceed663a0741ce9a9847f60a548c1905496",
+      "hash": "528ec5e06385dd58dd18ad7752763363ab2550ebc93369847e7107e843086bff",
       "lastmod": "2026-12-15"
     },
     "ocean-shelf-depth.html": {
-      "hash": "2f8c041ece382faf05ba0a1cdbfe5a20d8699a719127e860cd0244d714ac05f7",
+      "hash": "aff78b4d576430c648997be292edf521f77fd1f524ff8db2880c66b903646f9c",
       "lastmod": "2026-12-15"
     },
     "ocean-sound-channel.html": {
-      "hash": "b301939083a0b1d0bcf449d1a133c8c4638bf5dd3770b70ea04ca5d7c2950d72",
+      "hash": "da428c61dc78c78a206d953d2a79b999f5cf884506dfb37ee745e647eec7c3dc",
       "lastmod": "2026-12-15"
     },
     "ocean-volume-cube.html": {
-      "hash": "3e2fb9ff0da9861a5b96dd09ec27482674c5d939d3d5791d3ad06d5685f8934c",
+      "hash": "3d947abf784563baf621487a014d71def87d52881c556d03f5c0f6cef5eeb4d2",
       "lastmod": "2026-12-15"
     },
     "olympus-mons-height.html": {
-      "hash": "ef9f6dabb5f475b3d8b294905c343a9907039157a06fbc282ad2d24f47a61368",
+      "hash": "63eb3b464dbd447134384d1f5155285c949514446bd1ea8c33b6a01a4029bdea",
       "lastmod": "2026-12-15"
     },
     "oxygen-history.html": {
-      "hash": "71d6876f69266753a97fae73180cdb299ef299da75af68709807d62c6b50dc01",
+      "hash": "4b2885e17d9c352e8613c188179fe12644877327b9d68f8b8ce09b92bd33a334",
       "lastmod": "2026-12-15"
     },
     "ozone-column.html": {
-      "hash": "7a3f21db963d0c006ccec3125e83770d74b8863dead44887e235d3cc4e2c7146",
+      "hash": "e0baae3989cf91dfb1c3f4b1189241d085d960d31269b033b3b17b612817b302",
       "lastmod": "2026-12-15"
     },
     "ph-hydrogen-ion.html": {
-      "hash": "2d0bc210923901b45087ec74026d122602111e97ffe8f12752c5bdfbac82c411",
+      "hash": "d5de46f547210b68f9b127deb16c461d8bbcee39afdb4e1da166b7584a4369b9",
       "lastmod": "2026-12-15"
     },
     "phobos-solar-transit.html": {
-      "hash": "30c64fc23c671770934ce86aa6a6d4ac86b93416084301880d2433f54d389b9a",
+      "hash": "d59eeef81fad7db0b3a23972c33a6e1c7f8cb7805ba7b3ee560c51663ebd0c2f",
       "lastmod": "2026-12-15"
     },
     "plastic-use.html": {
-      "hash": "89bfe16fe13711444a5ef8faccae4f8e0186dfe04461edc65bc99aafcb46c306",
+      "hash": "0043ea9db56ef7b0dae32378bd64e26e14b5902e93bde3f429b70226337f5200",
       "lastmod": "2026-12-15"
     },
     "pluto-blue-haze.html": {
-      "hash": "43f51e792404d7e91cca20acd617890a8c6a4a8b035dbe1b4f916d26b5693f52",
+      "hash": "0e867760539223b0d91f391f958caecd06b18e743c5f2b9b1b53dd7b700f345a",
       "lastmod": "2026-12-15"
     },
     "polaris-latitude.html": {
-      "hash": "4e2ebebf4a09a60d84af19d7a3fffb6f14890610749cb5c0e0afec5b1078da0e",
+      "hash": "83432059e7f057f445b3739a52c0a2d4cc6e2b82e4d0e005b99af14b2d3e4f8a",
       "lastmod": "2026-12-15"
     },
     "pollen-blood-hair-scale.html": {
-      "hash": "400666dda0766177052b6c99d7ebafcba6a421b6a4f0998c69a8c976f75d1a50",
+      "hash": "578628bae54d6bc81b27f18dbed74f70b89079ec72c5889d402c4fbb9f2b8576",
       "lastmod": "2026-12-15"
     },
     "postglacial-uplift.html": {
-      "hash": "719630063d8e196c8391c182c9a941386f749ebc40a29347a1e35ee0b940b4bc",
+      "hash": "960c39d476eb3d6b783e672db82a2c2896cba81790609373baa3ff985aa57420",
       "lastmod": "2026-12-15"
     },
     "potential-energy.html": {
-      "hash": "0bd5b091d6555c4e8f5456a35dfee84c1642cb185be85a38ce46871b6a779ab6",
+      "hash": "9952342bb755d02f93eb5be86ba7c3197847cbb523c9feefa032254fd1893263",
       "lastmod": "2026-12-15"
     },
     "precession.html": {
-      "hash": "fc6d320cd7ed7526edd93ced5e6b7a552f34e21ba402ee31fb1a86cf94389246",
+      "hash": "17e9ee5ede78407c3e521b7fec92d6af5cf6f3087a87fbb67c6fbcd1df44c4b8",
       "lastmod": "2026-12-15"
     },
     "precipitable-water.html": {
-      "hash": "f2e43e75b30415d7fdca748a444979bec4e1af47f629349006feba443ef2f5e0",
+      "hash": "94b08691c4095bd0fc08289ec19b33252ce29ceb7d692ef529ced0ea8d312788",
       "lastmod": "2026-12-15"
     },
     "radiation-budget.html": {
-      "hash": "62bf344ed0dc009836ee191239c48f22b0578eca4561dd445e378a962f25c30a",
+      "hash": "cded95e5962df2752908a87d678337560ad91c7efc025750953e139fd41435b5",
       "lastmod": "2026-12-15"
     },
     "radiometric-half-life.html": {
-      "hash": "8180e398ef48f9c6c439e179e373f809422b03341da96e1df6b8a65200275eca",
+      "hash": "3a26ebfeaa9e89ff6bd71bd59c2838f72a35bcc18f4a760ee076915f4967efef",
       "lastmod": "2026-12-15"
     },
     "rain.html": {
-      "hash": "08e361eeeaf01c5dba50612b88d4bd14c691ee4349c7db00bd404b7327c78ff2",
+      "hash": "baa7d28fbc027410c50a1f0a17ed4c888aae17a8511c098d80caa48452be9640",
       "lastmod": "2026-12-15"
     },
     "rainbow-height.html": {
-      "hash": "36d785befeb6456043a8088d6d2c2d774bde3dd29ec9a3c8e277d4bb46e2ff30",
+      "hash": "accd3859a384a2d3ddb1e2b5017e9daa5dfd3502315f8c26ba32932fa3a8b026",
       "lastmod": "2026-12-15"
     },
     "raindrop-speed.html": {
-      "hash": "2814d1b71a3f8a744b9dcfb34696cdcac8b9a5e25e5ee4a5de9f03e990320c00",
+      "hash": "6c259fae9e9c7814b0eb69b00a961d9c2d739c1bf86dedf9ae8e2a5419f9d263",
       "lastmod": "2026-12-15"
     },
     "rainfall-volume.html": {
-      "hash": "0e83fd9447822257581b981c36986367108585906f9e189c2a2ddc78081c5e5a",
+      "hash": "6785d1dce1f25c4c1554846b2911acc10e3b5d7aa35070ef6e675f7ee4cdc438",
       "lastmod": "2026-12-15"
     },
     "red-moon-lunar-eclipse.html": {
-      "hash": "cc080509a7418c21cb468b95c41110adf967f0bb4a19e4bf7b5712a61d707e2e",
+      "hash": "b23d14f37a063f2ed9f961fba91265cf5f0b64b8ae1db9fb0db92eac3d36671b",
       "lastmod": "2026-12-15"
     },
     "river-discharge.html": {
-      "hash": "04e6d8d88a280add5fe3a2332a7112229d7d374355fbf64189cd9a5e81369286",
+      "hash": "07511beea4c34d0ad4d087a0a51a64279cf2ef898c1c03460def945107a32ffa",
       "lastmod": "2026-12-15"
     },
     "rock-cycle-time.html": {
-      "hash": "2428ba09406a14cc989def4ca37071ce21ca43aa4372756f64e86c9e33936c04",
+      "hash": "05f35c6d8514e26dd7feb8372a9c2e5d23efbc88bd027a5adcafeb9611387e38",
       "lastmod": "2026-12-15"
     },
     "rotation-centrifugal.html": {
-      "hash": "d807f1b028799343b30f6d310339924d6818bf84f8743e9efd7bd84c296ad69c",
+      "hash": "9b87614dd22a2412350d8c66dd828bee5b8ebf1e13ec3623cca85b2b1a3ca60e",
       "lastmod": "2026-12-15"
     },
     "sahara-amazon-dust.html": {
-      "hash": "05092a8100f552977588a43d11150efd42991d704a8d3b247b06d5fe77a1a54a",
+      "hash": "4238e28d80431e4cd1de0381f415213706f62a1764bb50aafc3d81e0a926b5d6",
       "lastmod": "2026-12-15"
     },
     "saturn-polar-hexagon.html": {
-      "hash": "d82a748d88932a20b609b9f7733553d99f1273f249a31afe627cb40c9617dc69",
+      "hash": "11a151c0f8a9b86c08e688ce6795d79493ec3165d9b1121e024964a68cbf9a72",
       "lastmod": "2026-12-15"
     },
     "saturn-ring-plane.html": {
-      "hash": "3b5970057ccad31e8bd57ecd1b2e0cb56244ccba01aa4fadd7a5d7fac38ca3bc",
+      "hash": "912e2a31a605f9ad6f8a49288b8b3192864d751beb9d0951b3257c7a6281ba55",
       "lastmod": "2026-12-15"
     },
     "sea-ice-land-ice.html": {
-      "hash": "4cb476449a62027e0cae779143f345ab299ddcd00fb4b86b3578b2c7a3272868",
+      "hash": "9b200a7a66d24e57c30ccb83728b77d78cb4272a5fd7c989fe3647be0dd2be9a",
       "lastmod": "2026-12-15"
     },
     "sea-water-density.html": {
-      "hash": "9239722496dff2baeb8fe8fa93f42519d51b349ec79e352a0e496de633962ad6",
+      "hash": "c2c0a672a827237b631f1e1055ec5a99d302d4a5347f26f519078e8267a641c3",
       "lastmod": "2026-12-15"
     },
     "sea-water-freezing.html": {
-      "hash": "093d8aac600351ea02cd96c12e405b4904eefb6c7ad5e2eae7ca3b4812b0f5c2",
+      "hash": "ab3618cea167efdc434220dc21d8e2660ec4874237e9fd2fb4a9537de1075086",
       "lastmod": "2026-12-15"
     },
     "seafloor-mapping.html": {
-      "hash": "6bae1b6d6f62d7b61df3bed7c7f4b644799ab22cc3b117a68fed0ab07328ab05",
+      "hash": "cfc101cc1bbc34b5ae4df255c1db2dba71f10e1555034b3ab6ea029ee8231454",
       "lastmod": "2026-12-15"
     },
     "seawater-microbial-cells.html": {
-      "hash": "eca113f189c6576979438804ba67b4de9efb675b1da17855e839dd53a138f065",
+      "hash": "e0a0b058cfd605af4b0b0979d90513172af8c70c7f3c5a62ec180fe773c54c9d",
       "lastmod": "2026-12-15"
     },
     "sedimentation-thickness.html": {
-      "hash": "d0bb31627fad7d0735a1864a437021d951426ebaf25b4eae49275c328cdb2812",
+      "hash": "84d5c1723b22767240127e1e0b4647bf8f58af8d413d90994d0bd34e43c331fa",
       "lastmod": "2026-12-15"
     },
     "seismic-wave-paths.html": {
-      "hash": "d6e4195ce92930f2be1b2debc9a0fd5f9465924f408ec0b1e01b449accdfbc11",
+      "hash": "a4d40f24600f3dab77b75634bc621b1b06702a148c07f6bd1d966e76c3ac148d",
       "lastmod": "2026-12-15"
     },
     "shadow-earth-circumference.html": {
-      "hash": "64bd6b705361fefac39905e8f7e9395346ab4de483fb6216d0ee04fa00ae0a4a",
+      "hash": "2da7f90a76f1001f9fb1a74f0b71e5ba753dc1eec85df4586f340f5a17096f5d",
       "lastmod": "2026-12-15"
     },
     "sky-light-scattering.html": {
-      "hash": "c2d9886c7fcadadeeb6b3ac5f5444295b853571f05ec349325f17fe35622234d",
+      "hash": "f6e797e240b1120cb8a3cc5b4e4f26f022c3d79dfc2992fde20c0703ce70acde",
       "lastmod": "2026-12-15"
     },
     "soil-carbon-depth.html": {
-      "hash": "eb36846058f1f912699c27b435bc5ac042a22981074e902af3d7b2de17ebd90c",
+      "hash": "42d4e93179d1c1445dac160d973111e42e4055480d04337ec83b786ba24e1eb1",
       "lastmod": "2026-12-15"
     },
     "soil-formation-rate.html": {
-      "hash": "67dd81947d1fa5d0b243193faf1e8c3ba136f7d55c03650c31865034a1b40757",
+      "hash": "c1d4c330188ed03e64b4cc5c1ca7064be443c3f28c475d97668c25fce2b9e8b5",
       "lastmod": "2026-12-15"
     },
     "solar-day.html": {
-      "hash": "6548658338d34f45704df627162ff5436cc74cbd9627c9622468b3a24a51cfbf",
+      "hash": "83197e9cbeb4ffd5c806952725f3187ad481a075ab5925658c803c38c48a993d",
       "lastmod": "2026-12-15"
     },
     "solar-eclipse-diameters.html": {
-      "hash": "0ff0e13b4e8fc98f8690291202d23e4f58aaf906a41f6490e864bbd4b427fa32",
+      "hash": "d09eccd4b84e552461847ed47254e3a871f3e8f0b0e07d2ec5fb2afa76bf8b55",
       "lastmod": "2026-12-15"
     },
     "solar-energy-hour.html": {
-      "hash": "658caff05a0abc5d92d0c9c8608f884df644511db254dbc19af0b8b95acd2b36",
+      "hash": "72b9fa23d3b742f65fc49612ebc054668a36c77e64c1b663d762627c94a359f5",
       "lastmod": "2026-12-15"
     },
     "solar-limb-darkening.html": {
-      "hash": "0085186402d5ed921d3d4517aea887c6ab5cfd48e1002e16c16db20e8eaa1bc6",
+      "hash": "66aabe5987eb679c3dac7a1ffc5a1dcfd5ed875fa811b9fb49a03bc637cad8bb",
       "lastmod": "2026-12-15"
     },
     "solar-noon.html": {
-      "hash": "81b27c123f89f2def97e9738621e4b35caf6236c7205039067082cae76ed49f7",
+      "hash": "c56b338fe03fcff79754f7bddf390cfa856ba3e60cf8ac9901c38e151cb3b7df",
       "lastmod": "2026-12-15"
     },
     "solid-earth-tide.html": {
-      "hash": "ccb70cd0a65423a1de84d09c99c81d91571792848d271395a9fa4894d22381a0",
+      "hash": "12c43420a484e7273934388ac5cb34ab6af34dfda6e1bdbbaa1991e5fc3ffd7c",
       "lastmod": "2026-12-15"
     },
     "sound-speed.html": {
-      "hash": "da4b047b293e0642f72aef4b623e3c264bd46e22dc6756d1f992df30db86fb5d",
+      "hash": "f63e7512c214403bfd00ab1837a1414fac8fae1db7677e0c08dbd39f0dc80caa",
       "lastmod": "2026-12-15"
     },
     "speed-of-light-earth.html": {
-      "hash": "21966d050d25874b3c24b8d5b6c44ff11d7f99b7d2d7f2fdfee37a73b8173c5b",
+      "hash": "033441ef719acc03ced69b75047f2cec701a0118895247289a1bcd4426c6bfeb",
       "lastmod": "2026-12-15"
     },
     "stellar-parallax.html": {
-      "hash": "a86e32c343b714fdd42331716a95ee09d825e6193d8ad4119f593a3ef957b50b",
+      "hash": "99092d1e2bb3f27df8c930e49331f9c786d490296a0ad40e944c32e19ba5e074",
       "lastmod": "2026-12-15"
     },
     "sun-absorption-lines.html": {
-      "hash": "2ed85dc1ecdbb2674e56d31522572c1c73f20ef250f0c375876dde5735496af5",
+      "hash": "2ff662c556acf68bcf5deebd3ea7c8d3200315375eb7aae4b175f5cb942b2c4d",
       "lastmod": "2026-12-15"
     },
     "sun-differential-rotation.html": {
-      "hash": "c889e1f43a3be212fbcc8c70225741eaf8edb1bbb0ec8d304957854d152c4882",
+      "hash": "924c10b0382138913e74f7cff0c2c3bc6ec599cc747d5907dae94494890dce51",
       "lastmod": "2026-12-15"
     },
     "sun-earth-scale.html": {
-      "hash": "21835a005367d404058b3be2ba69ab253dab5cda9c623417f1a5e6630ef029f5",
+      "hash": "0719fab82f91f4f2abfa3bd3a7105bb8b0fe6a761dd0b56645b79cc9ae88d77a",
       "lastmod": "2026-12-15"
     },
     "sun-moon-apparent-size.html": {
-      "hash": "33c515d091a49d99cd9000d088f01f5c811742e3c12970cf97545ad30e32b648",
+      "hash": "6f284f11b5f4bb4252b641ff89a8160f4eeaff00cbf3f050691458ff66511151",
       "lastmod": "2026-12-15"
     },
     "surface-albedo.html": {
-      "hash": "1063e928aa6d6487d3952d0b66bdd4728db101f0152a6dfb11549736de6f6a55",
+      "hash": "2acfa08390c364a3f6e7339ff09e57b99048090ee83d63852f3503977dee95a2",
       "lastmod": "2026-12-15"
     },
     "surface-area.html": {
-      "hash": "ce39677deb492d9f3a191817fc00e8620cea3ad0f2f11560facf765803936041",
+      "hash": "a87d5cb5773f259c305a82bf1cee545994fe1211a178ffd2c973789d522e3511",
       "lastmod": "2026-12-15"
     },
     "tectonic-plate-speed.html": {
-      "hash": "bd74c4082d55bdfa36ab5319b4d3bfcbc3f9409ee809429d2e771fb199a6125d",
+      "hash": "b649ea28272e69ba8b5dc06c18dd9b61fcf182d646622769cc93a44da90c8298",
       "lastmod": "2026-12-15"
     },
     "temperature-baseline.html": {
-      "hash": "a1302dc129e4b4a3efbeb432f1801ae3b3ab90303aef0e27befca6d84a427a88",
+      "hash": "2d28f3b2fd0b1296fbd02a5bdfba56618cbcb1075e72e8519857e8768bc13696",
       "lastmod": "2026-12-15"
     },
     "thunder-distance.html": {
-      "hash": "f4f59c9aefb51e2feddc4b1cffcfb619dec785ebf8e972391f76938252d34867",
+      "hash": "26b8ca2a166786a5721897b2494f01de7167bbe33da4369b81040a154e0d0203",
       "lastmod": "2026-12-15"
     },
     "tidal-range.html": {
-      "hash": "39d6e8addbc67d1f7367fe6d0761c98eb3017c585589f01767198726c81170f0",
+      "hash": "3a0fdf5ff8627945e3a3f1d54878b566f68155c5d360e164d347d254a10f31c0",
       "lastmod": "2026-12-15"
     },
     "titan-methane-lakes.html": {
-      "hash": "9536d348596dbee667d1d712e23a74c45cf2bc5695dc5350a9779c2d049eaf4d",
+      "hash": "04777e4cf2ec061b4ac2eb49ce24011f0f9117aa0587653c11892273b64042cd",
       "lastmod": "2026-12-15"
     },
     "toyama-bay-mirage.html": {
-      "hash": "bd2aa99da5329a847183f426d5514030910464d894956ff85de7bc4545b2e1a4",
+      "hash": "21528fa8a513bc2fc3a991dfc1f861686f0b07b028f8342c7016a2af309114a1",
       "lastmod": "2026-12-15"
     },
     "tree-height-crown.html": {
-      "hash": "156c5f6670b103045af3014e5b3d45b8fd89195208a8aa3fbc264310f53e158b",
+      "hash": "f08d59ee5111fea4f13fc39bb3c1c15f94f6e1f5260af1931632838eb0d70a1f",
       "lastmod": "2026-12-15"
     },
     "tree-root-depth.html": {
-      "hash": "e87ba2458cbb72a614d9e514bed38026ca04937b335bf460dd37c5758055ea6b",
+      "hash": "e0164c2fd465b8bb8fcadcbd9659ebbb599bd8e1e5f90aba5937ff77d1419c61",
       "lastmod": "2026-12-15"
     },
     "true-north-magnetic-north.html": {
-      "hash": "38b976edcc33be9cd3b54654869927a0d18eb92149a1fe666f3b6be11384c94d",
+      "hash": "21418e9d0355b911db9a6a3106c6505727f00aa0012db8bafb70e03db110227f",
       "lastmod": "2026-12-15"
     },
     "tsunami-speed-depth.html": {
-      "hash": "14356a1a22bb78bb1b392bc6b4565e5f8bf8e169b42adba71918c399a0b11474",
+      "hash": "e16fd88b6871a0712bd6339dba0b27a998e6347ce10e71b3751d600010d643f3",
       "lastmod": "2026-12-15"
     },
     "uranus-seasons.html": {
-      "hash": "936ac03fbade8b62ef376e8ac1918a2b792f1fc50ed0d3e22244a54a5272b021",
+      "hash": "aa5f2b210ad7601ee2d9c8160ad268adb1ae4314886dd4c894f23c8a97b04c3c",
       "lastmod": "2026-12-15"
     },
     "venus-cloud-superrotation.html": {
-      "hash": "d5e5871c978981fdb364c2d813b025fb4f3510e635c945ea05a3848b5c59114f",
+      "hash": "1721bbe455c233d9c0d0434441f2b282544f118fa662ec68dd40267f3ccc87f7",
       "lastmod": "2026-12-15"
     },
     "venus-phases.html": {
-      "hash": "b20765751022b83ff81018a53e01369ad0c165713c73dc271488cd110efdf4ec",
+      "hash": "02075447a6a67062f41fa2cfb7b315301e52a29eff4570d601665467d504083a",
       "lastmod": "2026-12-15"
     },
     "water-phase-heat.html": {
-      "hash": "71fba68959e489907372ee7b0cb7bf61ba0469434b9c4442ed25a5a1977347a3",
+      "hash": "d63e071d9385fd5b89f58cd3fc2579314163eb9c00e60795421862e4092380aa",
       "lastmod": "2026-12-15"
     },
     "water-temperature-density.html": {
-      "hash": "010e25443e50715044f9b3d9aa7fb16cf27603a255aa7da6c4b38fa6eb811b6b",
+      "hash": "4f91ad6d7cf18cbe786f2c5f0b3f10aa96f1ba9a114152ca93e631056c16306f",
       "lastmod": "2026-12-15"
     },
     "water.html": {
-      "hash": "ef7688fd3f07b0fa89b65f34ec6817f6119c0555a905a4867663141a638fb014",
+      "hash": "a78acc84015e6bf3aa708696f0e2bf57675b2197164c6822f919542393fdb773",
       "lastmod": "2026-12-15"
     },
     "wave-period-power.html": {
-      "hash": "1a2801cd52349ec24a835a879168072ef708dbfeed81c4a6a59891edb4468bb1",
+      "hash": "52fdd2f87f36fee3dee7550e7036dc07ba3fcfb04bb73e2da747a410a65995c7",
       "lastmod": "2026-12-15"
     },
     "wind-chill.html": {
-      "hash": "194521227966902301fc3b3c9555c32dab1dda1afbcc7b1d7e543630c6a6e61d",
+      "hash": "2cb324fd3fcf16a40ae2ec2ac3595d9a47543f673f82f08c01b8491c6a9ca4cd",
       "lastmod": "2026-12-15"
     },
     "world-freshwater-withdrawals.html": {
-      "hash": "cc795e2f655e284d13ccaeb59de9d1b76e7b4469abf9b10a36cb22e2a261b249",
+      "hash": "f5e5841f9d2846322be9a6c6663a9cd61dae1bdacb59a89d5f8be34568941584",
       "lastmod": "2026-12-15"
     },
     "world-population-standing-area.html": {
-      "hash": "1ad4c7c262e3c20a79e1b3b4d687b6cd789616f2f0f40a6f9a67761fa5097982",
+      "hash": "47471295288478bb869cea0da7de2ea6b5ef27198b2282babd6e983fac285247",
       "lastmod": "2026-12-15"
     },
     "zodiacal-light.html": {
-      "hash": "de75749e9ac727a5b4dabda5d9007f6af2ae85b04ff448315c3e2ddd83370832",
+      "hash": "2fe5395a832e1059e4393041d78643ccec2ba3152007d0323abc34f30c938a8d",
       "lastmod": "2026-12-15"
     },
     "zooplankton-body-water.html": {
-      "hash": "8a9bfd6e11d84cab297786c3f1aa708179862755e05817edb3dd29663cd713f4",
+      "hash": "70678dda8c7a877793ce1fc4a1f832a252f6081ce80d6de8266e25abff33d6ee",
       "lastmod": "2026-12-15"
     }
   }
