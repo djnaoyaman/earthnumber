@@ -1,0 +1,29 @@
+/* Keep analytics controls outside the experiment and its navigation. */
+[data-mina-consent]:empty, [data-mina-consent] [hidden] { display: none !important; }
+[data-mina-consent] {
+  box-sizing: border-box;
+  color: #0033ad;
+  background: #fff;
+  padding: .6rem 1rem;
+  text-align: center;
+  font: 14px/1.7 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+[data-mina-consent] .mina-choice {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  min-height: 44px;
+  padding: .4rem .7rem;
+  color: inherit;
+  background: inherit;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font: inherit;
+  letter-spacing: normal;
+  white-space: normal;
+  cursor: pointer;
+}
+[data-mina-consent] .mina-choice:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+[data-mina-consent] .mina-choice:disabled { color: #535966; cursor: default; }
+[data-mina-consent] .mina-details { display: block; max-width: 44em; margin: .6rem auto; }

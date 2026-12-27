@@ -89,10 +89,11 @@
     find('#q').textContent=item.question;
     const send=find('.send'),feedback=find('.share-feedback');
     let shareReset;
-    send.onclick=async()=>{
+    send.onclick=async event=>{
       const url=new URL(address,document.querySelector('link[rel="canonical"]')?.href||location.href).href;
       try{
         await navigator.clipboard.writeText(url);
+        if (event?.isTrusted) { try { window.minaTrack?.('share', {method:'copy_link'}); } catch {} }
         send.textContent='コピー済';
         feedback.textContent='展示'+number(n)+'のURLをコピーしました。';
         clearTimeout(shareReset);

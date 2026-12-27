@@ -94,7 +94,7 @@ for(const file of fs.readdirSync(root).filter(n=>n.endsWith('.html')).sort()){
  let html=stripBlock(stripBlock(original,'SEO:NAV'),'SEO:RELATED');
  html=html.replace(/<head\b([^>]*)>([\s\S]*?)<\/head>/i,(_,a,h)=>'<head'+a+'>'+cleanHead(h)+'</head>');
  // Refresh shared navigation code without touching the discovery-owned body.
- if(!m.exhibit?.page&&!m.exhibit?.reading&&!m.genre)html=html.replace(/(<script\b[^>]*\bsrc=["'])(app|catalog|share|en-plate|catalog-data)\.js(?:\?[^"']*)?(["'])/gi,(_,a,name,z)=>a+name+'.js?v='+(['index.html','exhibits.html'].includes(file)?'edition216':'seo-20261215')+z);
+ if(!m.exhibit?.page&&!m.exhibit?.reading&&!m.genre)html=html.replace(/(<script\b[^>]*\bsrc=["'])(app|catalog|share|en-plate|catalog-data)\.js(?:\?[^"']*)?(["'])/gi,(_,a,name,z)=>a+name+'.js?v='+(['share','catalog','en-plate'].includes(name)?'mina-20261228':['index.html','exhibits.html'].includes(file)?'edition216':'seo-20261215')+z);
  // Preserve historical brand dates; visible catalog counts are current.
  html=html.replace(/全(?:31|34|35|43|52|\d+)展示を見る/g,'全'+total+'展示を見る');
  if(!m.exhibit?.page&&!m.exhibit?.reading&&!m.genre){
