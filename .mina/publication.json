@@ -1,0 +1,119 @@
+{
+  "version": "2.1.0",
+  "site_url": "https://djnaoyaman.github.io/earthnumber/",
+  "source_mode": "generated",
+  "public_root": ".",
+  "analytics_mode": "consent",
+  "loader": "mina-measure.js",
+  "exclude": [
+    "tests",
+    "tools",
+    "scripts"
+  ],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "robots.txt",
+    "404.html",
+    "mina-measure.js",
+    "mina-consent.css",
+    "exhibits.html",
+    "discoveries.html",
+    "signage/index.html",
+    "signage/sw.js",
+    "catalog-data.js",
+    "earth-motion-speed.html"
+  ],
+  "required_repo_files": [
+    ".github/workflows/brand-review.yml",
+    ".github/workflows/profile-review.yml",
+    ".github/workflows/seo-review.yml",
+    "scripts/build-discovery.cjs",
+    "scripts/build-exhibits.cjs",
+    "scripts/build-seo.cjs",
+    "signage/tools/approve.mjs",
+    "signage/tools/build-sw.mjs",
+    "signage/tools/sw-body.js",
+    "tests/menu-ux.cjs",
+    "tests/mina-measure.cjs",
+    "tests/not-found.cjs",
+    "tests/seo.cjs",
+    "tests/stable-layout.cjs"
+  ],
+  "live_samples": [
+    "robots.txt",
+    "mina-measure.js",
+    "exhibits.html",
+    "catalog-data.js",
+    "discoveries.html",
+    "earth-motion-speed.html",
+    "signage/index.html",
+    "signage/sw.js"
+  ],
+  "samples": [
+    "exhibits.html",
+    "discoveries.html",
+    "earth-motion-speed.html"
+  ],
+  "source": [
+    "catalog-data.js",
+    "data/",
+    "scripts/",
+    "index.html",
+    "discoveries.html",
+    "signage/tools/"
+  ],
+  "build_commands": [
+    [
+      "node",
+      "scripts/build-discovery.cjs"
+    ],
+    [
+      "node",
+      "scripts/build-exhibits.cjs"
+    ],
+    [
+      "node",
+      "scripts/build-seo.cjs"
+    ],
+    [
+      "python3",
+      "signage/tools/sync-artwork.py",
+      "."
+    ],
+    [
+      "node",
+      "signage/tools/build-sw.mjs"
+    ],
+    [
+      "node",
+      "scripts/build-discovery.cjs",
+      "--check"
+    ],
+    [
+      "node",
+      "scripts/build-exhibits.cjs",
+      "--check"
+    ],
+    [
+      "node",
+      "scripts/build-seo.cjs",
+      "--check"
+    ],
+    [
+      "node",
+      "tests/seo.cjs"
+    ],
+    [
+      "node",
+      "signage/tools/build-sw.mjs",
+      "--check"
+    ],
+    [
+      "python3",
+      "signage/tools/sync-artwork.py",
+      ".",
+      "--check"
+    ]
+  ]
+}
