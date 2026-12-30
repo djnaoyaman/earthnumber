@@ -48,6 +48,26 @@ if level>=2:
         from PIL import Image
         with Image.open(p) as im: im.verify()
         with Image.open(p) as im: im.load()
+# This binary is fetched by land-elevation-area.mjs; a successful HTML response
+# alone cannot detect damaged map data because the script hides the controls.
+def validate_elevation_rle(raw, width, height):
+    assert type(width) is int and type(height) is int and width > 0 and height > 0
+    assert raw and len(raw) % 2 == 0, 'land elevation RLE must contain complete pairs'
+    runs, codes = raw[::2], raw[1::2]
+    assert all(runs) and max(codes) <= 39, 'invalid land elevation RLE pair'
+    assert sum(runs) == width * height, 'land elevation RLE pixel count mismatch'
+
+metadata=json.loads((root/'data/etopo-2022-land-elevation.json').read_text())
+width,height=metadata['map']['width'],metadata['map']['height']
+elevation=(root/'assets/land-elevation-map-rle.bin').read_bytes()
+validate_elevation_rle(elevation,width,height)
+for bad in [elevation[:-1], b'\x00'+elevation[1:], elevation[:1]+b'\x28'+elevation[2:], elevation[:-2]]:
+    try:
+        validate_elevation_rle(bad,width,height)
+    except AssertionError:
+        continue
+    raise AssertionError('damaged land elevation map passed validation')
+print(f'Land elevation RLE PASS: {len(elevation)} bytes, {width*height} pixels, four corruption cases rejected')
 print('Policy and targeted checks passed',level,len(plan['html']),len(plan['images']))
 
 def catalog(ref):
