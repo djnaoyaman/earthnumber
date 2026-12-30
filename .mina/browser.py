@@ -26,7 +26,45 @@ def controls(page):
     page.wait_for_function("document.querySelector('#catalogCount').textContent.includes('／') && !document.querySelector('#catalogCount').textContent.includes('216 件')",timeout=8000)
     field.fill('')
     page.wait_for_function("document.querySelector('#catalogCount').textContent.includes(' 件') && !document.querySelector('#catalogCount').textContent.startsWith('0 ')",timeout=8000)
-pages=set(['index.html']+cfg['samples'])
+def elevation_controls(page):
+    # Failed or corrupt map requests intentionally fall back to the static image.
+    # Require the interactive experience, not merely a successful document load.
+    # The enhanced exhibit deliberately collapses its detailed experiment.
+    # Follow the actual visitor's disclosure route through the open shadow root.
+    disclosure=page.locator('en-plate[data-number="105"] button.details')
+    disclosure.wait_for(state='visible', timeout=10000)
+    assert disclosure.get_attribute('aria-expanded')=='false'
+    disclosure.click()
+    assert disclosure.get_attribute('aria-expanded')=='true'
+    page.locator('#le-controls').wait_for(state='visible', timeout=10000)
+    assert page.locator('#le-map').is_visible() and page.locator('#le-static').is_hidden()
+    def blue_pixels():
+        return page.locator('#le-map').evaluate("""canvas => {
+            const pixels=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data;
+            let count=0;
+            for(let i=0;i<pixels.length;i+=4)
+                if(pixels[i]===0 && pixels[i+1]===51 && pixels[i+2]===173 && pixels[i+3]===255) count++;
+            return count;
+        }""")
+    def verify(index, fraction):
+        assert page.locator('#le-range').input_value()==str(index)
+        assert page.locator('#le-share').inner_text().strip()==fraction
+        assert page.locator(f'[data-le-row="{index}"]').evaluate("el => el.classList.contains('is-current')")
+        assert page.locator(f'button[data-le-target="{index}"]').get_attribute('aria-pressed')=='true'
+        return blue_pixels()
+    initial=verify(5,'26.2%')
+    page.locator('button[data-le-target="8"]').click()
+    high=verify(8,'5.1%')
+    page.locator('button[data-le-target="0"]').click()
+    land=verify(0,'100.0%')
+    page.locator('button[data-le-target="5"]').click()
+    # Independently decoded counts from the current published RLE dataset.
+    assert (initial,high,land)==(33893,8472,85070), (initial,high,land)
+    assert verify(5,'26.2%') == initial
+    print('Land elevation blue pixels:',initial,high,land,flush=True)
+    print('Land elevation interactive map PASS: 1000m / 3000m / all land / restored', flush=True)
+
+pages=set(['index.html','land-elevation-area.html']+cfg['samples'])
 for p in (tree('HEAD') if plan['level']==4 else plan['html']):
     path=Path(p).resolve()
     if path.is_relative_to(root) and path.suffix.lower() in HTML:
@@ -46,6 +84,7 @@ with sync_playwright() as pw:
             response=page.goto(url,wait_until='load',timeout=20000)
             assert response and response.ok,(p,response)
             if p=='exhibits.html':controls(page)
+            if p=='land-elevation-area.html':elevation_controls(page)
             assert page.title().strip() and page.locator('body').count(),p
             if p=='index.html' or p in cfg['samples']:
                 assert page.locator('body').inner_text().strip(),p
