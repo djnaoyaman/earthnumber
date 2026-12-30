@@ -1,5 +1,5 @@
 """Render local release files at their canonical URLs, with external traffic blocked."""
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 from urllib.parse import urlsplit,unquote,quote
 from pathlib import Path
 import json,os
@@ -29,7 +29,23 @@ def controls(page):
 def elevation_controls(page):
     # Failed or corrupt map requests intentionally fall back to the static image.
     # Require the interactive experience, not merely a successful document load.
-    page.locator('#le-controls').wait_for(state='visible', timeout=10000)
+    try:
+        page.locator('#le-controls').wait_for(state='visible', timeout=10000)
+    except PlaywrightTimeoutError:
+        print('Elevation diagnostic:', page.evaluate("""async () => {
+            const sources=[...document.scripts].filter(s=>s.src.includes('land-elevation'));
+            const output={scripts:sources.map(s=>[s.src,s.type]),mapHidden:document.querySelector('#le-map').hidden};
+            for (const name of ['land-elevation-area.mjs','data/etopo-2022-land-elevation.json','assets/land-elevation-map-rle.bin']) {
+                try {
+                    const r=await fetch(new URL(name,location.href));
+                    output[name]=[r.status,r.headers.get('content-type'),(await r.arrayBuffer()).byteLength];
+                } catch(e) { output[name]=String(e); }
+            }
+            try { await import(sources[0].src); output.module='imported'; }
+            catch(e) { output.module=String(e); }
+            return output;
+        }"""), flush=True)
+        raise
     assert page.locator('#le-map').is_visible() and page.locator('#le-static').is_hidden()
     def blue_pixels():
         return page.locator('#le-map').evaluate("""canvas => {
@@ -69,6 +85,9 @@ with sync_playwright() as pw:
         page=ctx.new_page()
         errors=[]
         page.on('pageerror',lambda err:errors.append(str(err)))
+        page.on('console', lambda msg: print('Browser console:', msg.type, msg.text, flush=True) if 'land-elevation' in page.url and msg.type=='error' else None)
+        page.on('requestfailed', lambda req: print('Elevation request failed:', req.url, req.failure, flush=True) if 'land-elevation' in req.url or 'etopo-2022' in req.url else None)
+        page.on('response', lambda res: print('Elevation response:', res.status, res.url, res.headers.get('content-type'), flush=True) if 'land-elevation' in res.url or 'etopo-2022' in res.url else None)
         for p in sorted(pages):
             url=prefix+quote(p.removesuffix('index.html') if Path(p).name=='index.html' else p)
             response=page.goto(url,wait_until='load',timeout=20000)
